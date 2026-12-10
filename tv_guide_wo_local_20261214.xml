@@ -1,0 +1,716 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C111.api.telerama.fr">
+    <display-name>Arte</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-111.png" />
+  </channel>
+  <programme start="20261213230500 +0100" channel="C111.api.telerama.fr" stop="20261214000500 +0100">
+    <title>Sean Connery vs James Bond</title>
+    <desc lang="fr">En 1963, Sean Connery, jeune premier jusque-là cantonné à des seconds rôles, crève l'écran dans "James Bond 007 contre Dr No". Dès lors, le personnage de James Bond apporte à Sean Connery gloire et fortune, mais il sera aussi son fardeau. Ce film au montage virevoltant et sans voix-off revient, grâce à des intervenants et de nombreuses archives et extraits de long-métrages, sur le parcours iconique et éclectique du plus écossais des derniers monstres sacrés d'Hollywood, qui finit par mener la plus brillante des carrières.</desc>
+    <credits>
+      <director> Grégory Monro </director>
+      <writer> Grégory Monro </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/05/3bba7af06e48424cb3956db6e6fe45b3.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214000500 +0100" channel="C111.api.telerama.fr" stop="20261214010000 +0100">
+    <title>Cordes vitales : Voyage sonore avec Abel Selaocoe</title>
+    <desc lang="fr">Violoncelliste sud-africain, Abel Selaocoe associe avec audace technique classique, chant traditionnel, percussions corporelles, improvisation et musique contemporaine. L'instrumentiste, qui a vu le jour dans un township de Johannesbourg, quitte son pays natal à 18 ans après avoir obtenu une bourse qui lui permet d'étudier en Angleterre. Seize ans plus tard, il vit toujours à Manchester, d'où il a conquis le monde comme soliste et compositeur. Si sa carrière l'a conduit jusqu'aux Etats-Unis et en Australie, il se produit rarement dans son pays d'origine. Mais en 2025, c'est en Afrique du Sud qu'il interprète le premier concerto pour violoncelle de sa composition, lors d'une tournée de trois semaines. Effectué en compagnie de sa fille, ce retour aux sources émotionnel et musical est au centre de ce documentaire.</desc>
+    <credits>
+      <director> Catharina Kleber </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/393554ab850a4bc1841c12e0046345ed.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214010000 +0100" channel="C111.api.telerama.fr" stop="20261214020500 +0100">
+    <title>Abel Selaocoe au Festival de musique du Rheingau</title>
+    <desc lang="fr">Le violoncelliste sud-africain Abel Selaocoe fait découvrir son univers mêlant à la musique classique des éléments traditionnels et contemporains.</desc>
+    <credits>
+      <director> Andreas Morell </director>
+      <actor>Abel Selaocoe</actor>
+      <actor>Rakhi Singh</actor>
+      <actor>Sidiki Dembele</actor>
+      <actor>Nicolaus von Below</actor>
+    </credits>
+    <category lang="fr">concert</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/27/733d02943d1b430aa3afdc72839bcb7a.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214020500 +0100" channel="C111.api.telerama.fr" stop="20261214023500 +0100">
+    <title>Et après</title>
+    <desc lang="fr">Une soirée dans un bar. Edu tombe sur Alex, son ex-petit ami, qui a quelque chose à lui annoncer. Après, rien ne sera plus comme avant.</desc>
+    <credits>
+      <director> Carla Simón </director>
+      <actor>Berner Maynés</actor>
+      <actor>Cristina Colom</actor>
+      <actor>Lluís Marquès</actor>
+      <actor>Núria Prims</actor>
+      <actor>Laia Artigas</actor>
+      <actor>Paula Robles</actor>
+      <actor>Enric Auquer</actor>
+      <actor>Marta Prims</actor>
+      <actor>Clàudia Pellisé</actor>
+      <actor>Mari Carmen Saladié</actor>
+      <writer> Aina Clotet</writer>
+      <writer>Carla Simón</writer>
+      <writer>Valentina Viso </writer>
+    </credits>
+    <category lang="fr">film</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/f869fc580b7b416e8265cae1abd3face.jpg" />
+    <country lang="fr">Espagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214023500 +0100" channel="C111.api.telerama.fr" stop="20261214041500 +0100">
+    <title>L'homme de la plaine</title>
+    <desc lang="fr">Le capitaine Will Lockhart et son vieil ami Charley arrivent à Coronado, une ville du Nouveau-Mexique, dans l'intention de venger la mort du jeune frère de Will. Celui-ci, officier de la cavalerie, a été tué par des Apaches qui se fournissent en armes auprès de trafiquants de la région. Ce sont ces derniers que Will veut démasquer et punir. Dès son arrivée, il a indirectement maille à partir avec Alec Waggoman, un grand propriétaire terrien veuf, qui vit avec son fils Vic et son contremaître. Il se retrouve face aux hommes de Waggoman, qui détruisent ses chariots et abattent ses mules. Kate Canady, la seule propriétaire qui ose encore résister à ce dernier, engage Will. Mais celui-ci se voit accusé du meurtre de Waggoman...</desc>
+    <credits>
+      <director> Anthony Mann </director>
+      <actor>James Stewart</actor>
+      <actor>Arthur Kennedy</actor>
+      <actor>Donald Crisp</actor>
+      <actor>Cathy O'Donnell</actor>
+      <actor>Alex Nicol</actor>
+      <actor>Aline MacMahon</actor>
+      <actor>Wallace Ford</actor>
+      <actor>Jack Elam</actor>
+      <actor>John War Eagle</actor>
+      <actor>James Millican</actor>
+      <actor>Gregg Barton</actor>
+      <actor>Boyd Stockman</actor>
+      <writer> Philip Yordan</writer>
+      <writer>Frank Burt </writer>
+    </credits>
+    <date> 1955 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">100</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/10/7de4d3843c88436a8f001407cf45ea35.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214041500 +0100" channel="C111.api.telerama.fr" stop="20261214044700 +0100">
+    <title>L'Italie entre ciel et mer</title>
+    <desc lang="fr">Saison:2 - Episode:1 - Du petit port de Scilla, à la cité de Pizzo, accrochée en haut de sa falaise, la Calabre, à la pointe de la botte italienne, offre des paysages contrastés.</desc>
+    <credits>
+      <director>Emanuela Casentini</director>
+    </credits>
+    <date>2015</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">32</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/1285d21edb254605bbe27428ad571cce.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214044700 +0100" channel="C111.api.telerama.fr" stop="20261214050000 +0100">
+    <title>Fin des programmes</title>
+    <desc lang="fr">Nos programmes se terminent pour cette journée, en attendant ceux de demain.</desc>
+    <credits>
+      <presenter> Jean-Michel Zecca </presenter>
+    </credits>
+    <category lang="fr">fin</category>
+    <length units="minutes">13</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/5082fc1130de4236aba8e47314c5d2c1.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214050000 +0100" channel="C111.api.telerama.fr" stop="20261214052500 +0100">
+    <title>42, la réponse à presque tout</title>
+    <desc lang="fr">Des papillons dans le ventre, une intuition, une décision qui s'impose comme une évidence. Ce que nous ressentons dépasse parfois de loin nos capacités cognitives. Beaucoup parlent alors de sixième sens. A supposer que celui-ci existe bel et bien, relève-t-il d'une quelconque forme de surnaturel ou peut-il s'expliquer scientifiquement ?</desc>
+    <credits>
+      <director> Anja Kollruß </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/25/c49569e46b334738a6420c1a461bce73.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214052500 +0100" channel="C111.api.telerama.fr" stop="20261214061000 +0100">
+    <title>Voyages en pays nordiques</title>
+    <desc lang="fr">Saison:1 - Episode:8 - La traversée du centre de la Suède réserve bien des rencontres insolites : le voyage commence à Ensamheten, "Solitude", à 150 km du cercle polaire.</desc>
+    <credits>
+      <director>Carsten Prehn</director>
+    </credits>
+    <date>2011</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/19/ceb10594c047404e88aec7042cc261eb.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214052500 +0100" channel="C111.api.telerama.fr" stop="20261214061000 +0100">
+    <title>Voyages en pays nordiques</title>
+    <desc lang="fr">Saison:1 - Episode:8 - La traversée du centre de la Suède réserve bien des rencontres insolites : le voyage commence à Ensamheten, "Solitude", à 150 km du cercle polaire.</desc>
+    <credits>
+      <director>Carsten Prehn</director>
+    </credits>
+    <date>2011</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/19/ceb10594c047404e88aec7042cc261eb.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214061000 +0100" channel="C111.api.telerama.fr" stop="20261214065500 +0100">
+    <title>Voyages en pays nordiques</title>
+    <desc lang="fr">Saison:1 - Episode:10 - Une visite de l'île danoise de Bornholm, située non loin des côtes de la Scanie dans la mer Baltique, et de la province suédoise du Smaland.</desc>
+    <credits>
+      <director>Wilfried Hauke</director>
+    </credits>
+    <date>2011</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/20/d9f09b4e71274b66a9f23287a611b02b.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214065500 +0100" channel="C111.api.telerama.fr" stop="20261214075000 +0100">
+    <title>Inde, les artisans du sacré</title>
+    <desc lang="fr">La plus grande mangrove du monde, les Sunderbans, vit au rythme du Gange et de ses rites religieux. Pour la fête de la déesse Shitala, la modeste famille Roy façonne traditionnellement ses statues en argile. Jusque-là confinée aux tâches ménagères, la jeune Anita réussit à convaincre les hommes de sa famille à apprendre elle aussi ce savoir-faire.</desc>
+    <credits>
+      <director> Heiko Aufdermauer </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/25/f59369664d9c4e989ad69c7a32e8337e.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214075000 +0100" channel="C111.api.telerama.fr" stop="20261214082000 +0100">
+    <title>Voyage gourmand</title>
+    <desc lang="fr">Offrande sacrée en Egypte antique, le miel traverse les millénaires. En Sardaigne, Renzo et Franca Corda élèvent des abeilles pour produire un miel de thym et de romarin sauvage. Aux Canaries, sur l'île de La Gomera, est récolté le précieux miel de palme selon une tradition ancestrale. Enfin, la cheffe Lucie Fischer-Chapalain sublime cet or liquide en cuisine, de la glace crémeuse au pain d'épice.</desc>
+    <credits>
+      <presenter> Lucie Fischer-Chapalain </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/11/a88aa8f00fb84c2b819219cfdbcdc6da.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214082000 +0100" channel="C111.api.telerama.fr" stop="20261214090500 +0100">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">En 1998, la guerre éclate entre les Serbes et les Albanais qui peuplent ensemble le Kosovo. L'écrivain albanais Ismaïl Kadaré n'avait pourtant pas cessé d'alerter sur cette tragédie annoncée.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/1f5436523b63453cbf40d1a227cd80ee.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214090500 +0100" channel="C111.api.telerama.fr" stop="20261214095500 +0100">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">"L'Afrique du Sud déchirée de J. M. Coetzee". - "En Afrique du Sud, un royaume botanique". - "En Afrique du Sud, les bigorneaux à la crème". - "Au Cap, on a marché sur la Lune".</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/27/d5490ae7af6c4fc792b6be778ff1d6bb.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214095500 +0100" channel="C111.api.telerama.fr" stop="20261214104500 +0100">
+    <title>La mort au bout des crocs : Serpents venimeux d'Afrique</title>
+    <desc lang="fr">Pour s'adapter aux environnements extrêmes du continent africain, les serpents ont développé des comportements inventifs et des styles de prédation variés.</desc>
+    <credits>
+      <director> Brennan Nurthen </director>
+      <writer> Brennan Nurthen</writer>
+      <writer>Rebekka Schafferius </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/13/46733fad67be40499389831ab1d8ae68.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214104500 +0100" channel="C111.api.telerama.fr" stop="20261214114000 +0100">
+    <title>La mort au bout des crocs : Serpents venimeux d'Australie</title>
+    <desc lang="fr">L'Australie abrite plus de cent quarante espèces de serpents qui se sont adaptés au fil des siècles à l'assèchement progressif du climat de l'île.</desc>
+    <credits>
+      <director> Brennan Nurthen </director>
+      <writer> Brennan Nurthen </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/13/55327c12392b43c4a20d508b46dd7c76.jpg" />
+    <country lang="fr">Australie</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214114000 +0100" channel="C111.api.telerama.fr" stop="20261214130000 +0100">
+    <title>L'année de l'ours</title>
+    <desc lang="fr">L'écrivain et documentariste Pierre Mann débute sa quête en Roumanie, qui concentre la plus grande densité d'ours bruns d'Europe. Dans les montagnes des Carpates, où vivent les plantigrades, la faune sauvage forme un extraordinaire tissu vivant, aujourd'hui menacé par une exploitation forestière débridée. Au Kamtchatka, dans l'Extrême-Orient russe, le réalisateur suit la trace des grizzlis de Sibérie, qui attendent impatiemment l'arrivée des saumons pour reconstituer leur couche de graisse après l'hiver. Aux confins de l'Arctique, il s'approche au plus près du seigneur des glaces, l'ours polaire, confronté à la disparition prochaine de la banquise.</desc>
+    <credits>
+      <director> Pierre Mann </director>
+      <writer> Pierre Mann </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">80</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/18/04f483b8639845e68eb2c7673f91a230.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214130000 +0100" channel="C111.api.telerama.fr" stop="20261214133500 +0100">
+    <title>Les Calanques, un paradis contaminé</title>
+    <desc lang="fr">Le parc national des Calanques, près de Marseille, attire chaque année des millions de touristes venus faire de la randonnée ou se baigner dans ses criques pittoresques. Ce que beaucoup ignorent, c'est qu'entre les rochers blancs et la mer bleu turquoise se trouvent, par endroits, des déchets industriels toxiques datant des XIXe et XXe siècles. Les riverains ont obtenu devant les tribunaux que ces scories contaminées soient éliminées.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">35</length>
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214133500 +0100" channel="C111.api.telerama.fr" stop="20261214150500 +0100">
+    <title>Ça reste entre nous</title>
+    <desc lang="fr">À 46 ans, Frank est un homme accompli. Un mariage heureux, une carrière florissante : tout semble lui sourire. Pourtant, à la mort de sa mère, il doit se résoudre à quitter sa tour d'acier pour rejoindre son petit village natal au cœur de la Bavière. Satisfaits de cette mise au vert, sa femme et son fils insistent pour prolonger leur séjour dans la maison familiale dont ils ont hérité. Mais Frank est très vite gagné par un profond malaise : en recroisant son ancien entraîneur de football, il voit resurgir des fantômes qu'il pensait depuis longtemps disparus. Entre envie irrépressible de fuir et nécessité de protéger son fils, un périlleux combat s'engage. Peut-être celui de toute une vie.</desc>
+    <credits>
+      <director> Felicitas Korn </director>
+      <actor>Felix Klare</actor>
+      <actor>Peter Lohmeyer</actor>
+      <actor>Patricia Aulitzky</actor>
+      <actor>Shenja Lacher</actor>
+      <actor>Liane Forestieri</actor>
+      <actor>Johanna Bittenbinder</actor>
+      <actor>Heinz-Josef Braun</actor>
+      <actor>Levin Mahir</actor>
+      <actor>Robert Müller</actor>
+      <actor>Thomas Birnstiel</actor>
+      <actor>Valentin Stainer</actor>
+      <actor>Felix Everding</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/e58d832bf4864b358e0f472059bc2f45.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214150500 +0100" channel="C111.api.telerama.fr" stop="20261214155000 +0100">
+    <title>Voyages en pays nordiques</title>
+    <desc lang="fr">Saison:1 - Episode:13 - Un voyage au coeur de la Norvège naturelle et la découverte du lac Vänern, en Suède, la plus grande étendue d'eau du pays avec 145 km de long.</desc>
+    <credits>
+      <director>Wilfried Hauke</director>
+    </credits>
+    <date>2011</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/20/a8023c9c5b9e4301b32e03f3bee77d5a.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214155000 +0100" channel="C111.api.telerama.fr" stop="20261214163500 +0100">
+    <title>Laponie, la légende des premières montagnes</title>
+    <desc lang="fr">Les montagnes lapones "tunturi" (comme les appellent les Sami) comptent parmi les plus anciennes de la planète. Sur leurs flancs vit une faune variée.</desc>
+    <credits>
+      <director> Marko Röhr </director>
+      <writer> Marko Röhr</writer>
+      <writer>Antti Tuuri </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/10/29cdbfc1ab62422aa58fe30b08ab7000.jpg" />
+    <country lang="fr">Finlande</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214163500 +0100" channel="C111.api.telerama.fr" stop="20261214172000 +0100">
+    <title>Les géants du Groenland</title>
+    <desc lang="fr">Alors qu'il n'avait que 13 ans, Unai Canela a accompagné son père, célèbre photographe naturaliste espagnol, en reportage au Groenland, se promettant d'y retourner à l'âge adulte. Le jeune cinéaste, né en 2004, a séjourné durant de longs mois sur les terres glacées des Inuits, afin d'y observer au plus près les caractéristiques de la faune locale, notamment de deux de ses représentants les plus imposants : le boeuf musqué et l'ours polaire. Menacées et aujourd'hui protégées, ces espèces font preuve de remarquables capacités d'adaptation au changement climatique. De la toundra à la banquise, au cours du bref été arctique comme au long d'interminables hivers, Unai Canela a rapporté de fascinantes images, avec en point d'orgue l'apparition lointaine d'un ours blanc dans une séquence digne d'un film en cinémascope.</desc>
+    <credits>
+      <director> Unai Canela </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/7be25f71458c420abe9003e4e86bb290.jpg" />
+    <country lang="fr">Espagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214172000 +0100" channel="C111.api.telerama.fr" stop="20261214180500 +0100">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">En Jamaïque, la plume incandescente de Safiya Sinclair - Fleuve Congo, un roi nommé crocodile - En Pologne, la soupe au levain d'Andrzej - En Belgique, une entourloupe royale.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/c4fac27874464d5082ce94ac34813106.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214180500 +0100" channel="C111.api.telerama.fr" stop="20261214185500 +0100">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">La Tasmanie intimiste de Richard Flanagan - Paris métamorphosé par le métro - A Ibiza, le porc frit de Maria - En Egypte, une grève contre les pharaons.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/19/f6c52ec133ee46779a69b47c718fda9d.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214185500 +0100" channel="C111.api.telerama.fr" stop="20261214193000 +0100">
+    <title>Voyage en cuisine</title>
+    <desc lang="fr">Un focus des traditions culinaires grecques en explorant les mystères du Mont Athos, où les moines orthodoxes partagent leur régime sobre et leurs vins réputés. Un chef y prépare un délicieux pagre athonite cuit dans une papillote d'argile. Le voyage se poursuit ensuite à Paris avec Symeon, qui cuisine de savoureuses crevettes à l'ouzo tout en évoquant l'importance de la bonne huile d'olive.</desc>
+    <credits>
+      <presenter> Pierre Raffard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/600ad8301da24dcd8cd02ddefc956464.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214193000 +0100" channel="C111.api.telerama.fr" stop="20261214194500 +0100">
+    <title>Le dessous des images</title>
+    <desc lang="fr">Sonia Devillers raconte l'histoire d'une photo ou d'une image. De leur construction à leur impact, comment expliquer la viralité de certaines images ?</desc>
+    <credits>
+      <presenter> Sonia Devillers </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/08/19/059dd12f9dc9411c86e9834c7f1be0bc.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214194500 +0100" channel="C111.api.telerama.fr" stop="20261214200500 +0100">
+    <title>Arte journal</title>
+    <desc lang="fr">Chaque jour à 19.45, la rédaction franco-allemande d'ARTE Journal propose une approche européenne et culturelle de l'actualité, qui tranche avec l'approche habituelle des JT du soir. Un regard original sur le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/01/08/b852a7b0ae3a6b2cab81c48ecfb69c45aa3f1a11.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214200500 +0100" channel="C111.api.telerama.fr" stop="20261214205000 +0100">
+    <title>28 minutes</title>
+    <desc lang="fr">28 minutes samedi apporte un éclairage tout particulier à l'actualité sociétale et internationale de la semaine écoulée. Renaud Dély invite chaque semaine une personnalité connue et reconnue dans son domaine. À ses côtés tout au long de l'émission, elle réagira aux débats et autres séquences de ce rendez-vous hebdomadaire.</desc>
+    <credits>
+      <presenter> Elisabeth Quin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/486bd4f787b14da5a001b68b22ac597f.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214205000 +0100" channel="C111.api.telerama.fr" stop="20261214205500 +0100">
+    <title>Le dessous des cartes : l'essentiel</title>
+    <desc lang="fr">"Le dessous des cartes" met son expertise géopolitique au service d'un décryptage en quatre minutes des grands événements qui secouent le monde contemporain.</desc>
+    <credits>
+      <presenter> Emilie Aubry </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/04/26/96e21b374d1f42d9affb41a0ee3bea81.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214205500 +0100" channel="C111.api.telerama.fr" stop="20261214222500 +0100">
+    <title>Le vieil homme et l'enfant</title>
+    <desc lang="fr">Dans la région de Grenoble, en pleine Seconde Guerre mondiale. Un couple de retraités mène une vie aussi paisible que morne, tout juste rythmée par la radio, qui donne régulièrement des nouvelles du front. Considérablement influencés par la propagande gouvernementale, les deux vieillards ont la phobie des Juifs, des Américains et des Anglais. Mais un beau jour, leur fille leur confie la garde d'un petit réfugié parisien. Ils ignorent que l'enfant, Claude, est juif et le traitent immédiatement comme leur petit-fils. Méfiant tout d'abord, l'enfant prend goût à sa nouvelle existence et sympathise bientôt avec ses nouveaux tuteurs...</desc>
+    <credits>
+      <director> Claude Berri </director>
+      <actor>Michel Simon</actor>
+      <actor>Luce Fabiole</actor>
+      <actor>Roger Carel</actor>
+      <actor>Paul Préboist</actor>
+      <actor>Alain Cohen</actor>
+      <actor>Charles Denner</actor>
+      <actor>Zorica Lozić</actor>
+      <actor>Aline Bertrand</actor>
+      <actor>Sylvine Delannoy</actor>
+      <actor>Jacqueline Rouillard</actor>
+      <actor>Marco Perrin</actor>
+      <actor>Elisabeth Rey</actor>
+      <writer> Claude Berri</writer>
+      <writer>Gérard Brach</writer>
+      <writer>Michel Rivelin </writer>
+    </credits>
+    <date> 1967 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/14122a62c2b74772a032297a7dcb697f.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214222500 +0100" channel="C111.api.telerama.fr" stop="20261215001000 +0100">
+    <title>L'honneur perdu de Katharina Blum</title>
+    <desc lang="fr">Un soir de carnaval, Katharina Blum, une jeune fille discrète et réservée, ramène chez elle un jeune homme rencontré dans la journée, Ludwig. Elle ne sait pas encore que son amant d'une nuit est surveillé par la police. Le lendemain, à l'aube, le commissaire Beizmene et ses hommes forcent la porte de Katharina. Ludwig a déjà disparu. Katharina est interrogée dans les locaux de la police par le commissaire. La presse s'empare aussitôt de l'affaire. Werner Tötges, un journaliste cynique, spécialisé dans les articles à sensation, se montre le plus âpre. Il n'hésite ni à déformer les circonstances de la vie de Katharina, ni à interroger sa vieille mère sur son lit de souffrance, à l'hôpital, précipitant ainsi son agonie...</desc>
+    <credits>
+      <director> Volker Schlöndorff</director>
+      <director>Margarethe von Trotta </director>
+      <actor>Angela Winkler</actor>
+      <actor>Mario Adorf</actor>
+      <actor>Dieter Laser</actor>
+      <actor>Jürgen Prochnow</actor>
+      <actor>Heinz Bennent</actor>
+      <actor>Hannelore Hoger</actor>
+      <actor>Rolf Becker</actor>
+      <actor>Harald Kuhlmann</actor>
+      <actor>Herbert Fux</actor>
+      <actor>Regine Lutz</actor>
+      <actor>Werner Eichhorn</actor>
+      <actor>Karl Heinz Vosgerau</actor>
+      <writer> Volker Schlöndorff</writer>
+      <writer>Margarethe von Trotta </writer>
+    </credits>
+    <date> 1976 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">105</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/06/03/6713c80623f04da29d23944b51797e10.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+</tv>

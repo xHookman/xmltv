@@ -1,0 +1,698 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C111.api.telerama.fr">
+    <display-name>Arte</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-111.png" />
+  </channel>
+  <programme start="20261214231000" channel="C111.api.telerama.fr" stop="20261215000000">
+    <title>"L'honneur perdu de Katharina Blum" ou l'impact des médias</title>
+    <desc lang="fr">Cinquante ans après sa parution, retour sur le récit du prix Nobel de littérature allemand Heinrich Böll, best-seller immédiat et brûlot contre la désinformation.</desc>
+    <credits>
+      <director> Cordula Echterhoff</director>
+      <director>Birgit Schulz </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/06/41efbe908bcf4e41b1991e280ff6a065.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215000000" channel="C111.api.telerama.fr" stop="20261215012500">
+    <title>Le retour du projectionniste</title>
+    <desc lang="fr">Dans une région reculée des montagnes du Caucase, en Azerbaïdjan, Samid, un réparateur de télévisions âgé, dépoussière son vieux projecteur 35mm de l'ère soviétique et rêve de rouvrir le cinéma de son village. Les obstacles se succèdent jusqu'à ce qu'il trouve un allié inattendu, Ayaz, un étudiant passionné de cinéma et de ses techniques. Les deux cinéphiles vont user de tous les stratagèmes pour que la lumière jaillisse de nouveau sur l'écran...</desc>
+    <credits>
+      <director> Orkhan Aghazadeh </director>
+    </credits>
+    <date> 2026 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">85</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/62f0b75245d94dc6a9195ecd886d3252.jpg" />
+    <country lang="fr">Allemagne</country>
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215012500" channel="C111.api.telerama.fr" stop="20261215022000">
+    <title>Il était une fois...</title>
+    <desc lang="fr">Saison:1 - Episode:54 - En 2016 au Caire, l'équipe du réalisateur Tarik Saleh, né en 1972 à Stockholm d'un père égyptien et d'une mère suédoise, s'apprête à tourner un polar politique dans la grande tradition du genre. Inspiré d'un fait divers réel, "Le Caire confidentiel" met en scène un policier contaminé par la corruption ambiante, campé par l'acteur libano-suédois Fares Fares. Surveillé par les autorités en raison du sujet traité, le cinéaste est expulsé du Caire la veille du tournage, avec interdiction d'y revenir. Cinq ans plus tard, Tarik Saleh n'a pas désarmé et analyse les failles de l'Égypte actuelle par le prisme d'un récit haletant, construit autour d'une lutte de pouvoir entre les instances religieuses et politiques.</desc>
+    <credits>
+      <director>Amine Mestari</director>
+      <director>Tarik Saleh</director>
+    </credits>
+    <date>2004</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/0a23ef0e03f048ecaee3326a2ec08cf9.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.53.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215022000" channel="C111.api.telerama.fr" stop="20261215031500">
+    <title>Homo Animalis, une drôle d'espèce</title>
+    <desc lang="fr">Parmi les quelque 7 millions d'espèces animales qui peuplent la planète, l'une d'entre elles affiche sa singularité : Homo sapiens. Mais alors que ses sens sont limités, comparés à ceux des autres animaux, comment expliquer que ce bipède au pouce préhenseur se soit répandu sur l'ensemble de la surface terrestre ? En immersion dans un camping - l'homme laissant volontiers apparaître sa vraie nature durant la migration des vacances estivales -, deux naturalistes quinquagénaires vont observer un groupe d'individus pour mettre en lumière des comportements typiques de l'espèce : facultés d'apprentissage et soif de connaissances, activités physiques, goût du jeu, interactions sociales, rituels de séduction.</desc>
+    <credits>
+      <director> Jacques Mitsch </director>
+      <writer> Violette Garcia</writer>
+      <writer>Valérie Grenon</writer>
+      <writer>Gilles Pedoussaut</writer>
+      <writer>Jacques Mitsch </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/15/b891a2e9c32d46b5b506a6c8e3f03e0a.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215031500" channel="C111.api.telerama.fr" stop="20261215034500">
+    <title>Un choeur pour accompagner les mourants</title>
+    <desc lang="fr">Dans le sud-ouest de l'Angleterre, Nickie Aven et le choeur de MoorHeart chantent au chevet des personnes en fin de vie.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/27/f7f6025a731c42448ce793c5b1e8cdc6.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215034500" channel="C111.api.telerama.fr" stop="20261215040500">
+    <title>Fin des programmes</title>
+    <desc lang="fr">Nos programmes se terminent pour cette journée, en attendant ceux de demain.</desc>
+    <credits>
+      <presenter> Jean-Michel Zecca </presenter>
+    </credits>
+    <category lang="fr">fin</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/5082fc1130de4236aba8e47314c5d2c1.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215040500" channel="C111.api.telerama.fr" stop="20261215050000">
+    <title>Les cellules, au coeur du vivant</title>
+    <desc lang="fr">Que se passe-t-il au sein de nos cellules ? En 1951, la mort d'une Américaine atteinte d'un cancer foudroyant, Henrietta Lacks, a permis de découvrir les promesses de la culture cellulaire. L'étude de ses cellules, toujours cultivées en laboratoire, a marqué un tournant dans la médecine. Grâce aux nouvelles techniques de microscopie, la science peut désormais agir sur les protéines, moteurs moléculaires et les mitochondries, qui produisent l'énergie et coordonnent les fonctions vitales. Du diabète de type 1 de l'ancien footballeur Sergi Samper à l'intervention exceptionnelle menée sur le coeur d'une fillette, la recherche cellulaire transforme notre compréhension des maladies et fait émerger de nouvelles thérapies.</desc>
+    <credits>
+      <director> Katrin Back </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/23/fb89b8bd46dc4b85ac9e74b24d3bebd7.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215050000" channel="C111.api.telerama.fr" stop="20261215055500">
+    <title>Scandinavie : le retour des renards polaires</title>
+    <desc lang="fr">Après des décennies de chasse intensive, les renards polaires sont de retour dans les Alpes scandinaves. Mais des menaces pèsent toujours sur leur survie : changement climatique, chaîne alimentaire perturbée, expansion du renard roux. Aux côtés de scientifiques, une immersion dans l'intimité de cet habitant de la toundra, symbole de l'équilibre fragile des écosystèmes arctiques.</desc>
+    <credits>
+      <director> Carl Herdenberg</director>
+      <director>Katri Rannastu</director>
+      <director>Claudia Zenkert </director>
+      <writer> Thomas Attanasio</writer>
+      <writer>Claudia Zenkert </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/04/c66543a92bc944b1aa8ad449a52fb90d.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215055500" channel="C111.api.telerama.fr" stop="20261215065000">
+    <title>Italie, un refuge pour hérissons</title>
+    <desc lang="fr">Recueillir un bébé hérisson a bouleversé la vie de Massimo Vacchetta. Quand il découvre la petit Ninna, il l'adopte immédiatement et la sauve d'une mort certaine. Depuis, le vétérinaire, dont la spécialité était de soigner des bovins, a trouvé sa vocation et a ouvert un refuge pour hérissons.</desc>
+    <credits>
+      <director> Rosie Koch </director>
+      <writer> Rosie Koch </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/24/9d99ff7d7c234e46a7d520809e4d713e.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215065000" channel="C111.api.telerama.fr" stop="20261215072000">
+    <title>Voyage en cuisine</title>
+    <desc lang="fr">Un focus des traditions culinaires grecques en explorant les mystères du Mont Athos, où les moines orthodoxes partagent leur régime sobre et leurs vins réputés. Un chef y prépare un délicieux pagre athonite cuit dans une papillote d'argile. Le voyage se poursuit ensuite à Paris avec Symeon, qui cuisine de savoureuses crevettes à l'ouzo tout en évoquant l'importance de la bonne huile d'olive.</desc>
+    <credits>
+      <presenter> Pierre Raffard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/600ad8301da24dcd8cd02ddefc956464.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215072000" channel="C111.api.telerama.fr" stop="20261215080500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">La Tasmanie intimiste de Richard Flanagan - Paris métamorphosé par le métro - A Ibiza, le porc frit de Maria - En Egypte, une grève contre les pharaons.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/19/f6c52ec133ee46779a69b47c718fda9d.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215080500" channel="C111.api.telerama.fr" stop="20261215085500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">En Jamaïque, la plume incandescente de Safiya Sinclair - Fleuve Congo, un roi nommé crocodile - En Pologne, la soupe au levain d'Andrzej - En Belgique, une entourloupe royale.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/c4fac27874464d5082ce94ac34813106.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215085500" channel="C111.api.telerama.fr" stop="20261215102500">
+    <title>Enquête au coeur de la jungle colombienne : Le secret des hommes-jaguars</title>
+    <desc lang="fr">En Colombie, des archéologues étudient de fascinantes peintures rupestres amazoniennes. Ces découvertes pourraient réécrire l'histoire de l'Amérique.</desc>
+    <credits>
+      <director> Lars Abromeit</director>
+      <director>Jochen Schmoll </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/28/c19442173a4d4a6c8aece38aaa58c40d.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215102500" channel="C111.api.telerama.fr" stop="20261215111000">
+    <title>Le teckel</title>
+    <desc lang="fr">Le teckel a conquis le monde grâce à ses nombreuses qualités. Il est intelligent et volontaire, loyal et courageux, et aussi réputé pour ses aptitudes à la chasse.</desc>
+    <credits>
+      <director> Pia Schädel </director>
+      <writer> Pia Schädel </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/06/13/77a6342ad2b745ba99525090703c130e.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215111000" channel="C111.api.telerama.fr" stop="20261215120000">
+    <title>Le caniche</title>
+    <desc lang="fr">Retraçant l'histoire de cette race canine aux célèbres frisettes, le documentaire part à la rencontre d'une dresseuse pour le cinéma, la télévision et la scène, qui participe aux championnats du monde de toilettage, du maître d'un chien de sauvetage aquatique ou encore d'une équipe entraînant les caniches à rechercher des personnes disparues.</desc>
+    <credits>
+      <director> Pia Schädel </director>
+      <writer> Pia Schädel </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/12/b32d5f8fc61c43cc98e9ac8e203abb04.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215120000" channel="C111.api.telerama.fr" stop="20261215123500">
+    <title>Le Tyrol du Sud face au manque d'eau</title>
+    <desc lang="fr">Le Tyrol du Sud, pourtant riche en eau, voit ses réserves s'amenuiser. Sécheresses, canicules et manteau neigeux insuffisant aggravent une situation déjà fragile.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">35</length>
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215123500" channel="C111.api.telerama.fr" stop="20261215142500">
+    <title>Le roman de Jim</title>
+    <desc lang="fr">Aymeric retrouve Florence, une ex-copine du lycée, au hasard d'une soirée à Saint-Claude, une petite ville située au coeur du massif du Jura. Enceinte de six mois et célibataire au moment de ces retrouvailles, Florence tombe rapidement sous le charme de cet ami longtemps perdu de vue. Tous deux s'engagent dans une relation amoureuse. Quand Jim naît, Aymeric est présent, tout comme il sera présent lorsque l'enfant fera ses premiers pas ou sa première rentrée scolaire. Tout bascule le jour où Christophe, le père biologique de Jim, débarque dans leur vie, dépressif après une tragédie personnelle. Très vite, Aymeric ne trouve plus sa place au sein de sa famille...</desc>
+    <credits>
+      <director> Arnaud Larrieu</director>
+      <director>Jean-Marie Larrieu </director>
+      <actor>Karim Leklou</actor>
+      <actor>Laetitia Dosch</actor>
+      <actor>Sara Giraudeau</actor>
+      <actor>Bertrand Belin</actor>
+      <actor>Noée Abita</actor>
+      <actor>Andranic Manet</actor>
+      <actor>Eol Personne</actor>
+      <actor>Mireille Herbstmeyer</actor>
+      <actor>Suzanne de Baecque</actor>
+      <actor>Sabrina Seyvecou</actor>
+      <actor>Robinson Stévenin</actor>
+      <actor>Marguerite Machuel</actor>
+      <writer> Arnaud Larrieu</writer>
+      <writer>Jean-Marie Larrieu </writer>
+    </credits>
+    <date> 2024 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">110</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/15/fe3fe4d82bbc4f9886722859596c0239.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215142500" channel="C111.api.telerama.fr" stop="20261215145000">
+    <title>Les gardiens de l'eau</title>
+    <desc lang="fr">Sur l'île volcanique de Santo Antão, au Cap-Vert, un réseau de canaux hérité des Portugais irrigue des parcelles en terrasses où l'on cultive bananes, manioc et patates douces.</desc>
+    <credits>
+      <director> Victoire Panouillet </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/19/cb9cafcb9bd045299393103011c16b00.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215145000" channel="C111.api.telerama.fr" stop="20261215153500">
+    <title>Les îles irlandaises, avant-postes de l'océan</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Le nord-ouest de l'Irlande est parsemé d'îles sauvages où la nature règne en maîtresse. A l'écart du reste du monde, l'archipel abrite une faune d'une impressionnante diversité : tandis que des oiseaux limicoles nichent sur l'île de Toraigh et que des phoques gris luttent pour la suprématie sur les îles d'Inishkea, des baleines à bosse s'ébattent au large de l'archipel des Blasket. Soumises à des conditions climatiques rudes, ces espèces doivent adapter leurs stratégies de survie au fil des saisons.</desc>
+    <credits>
+      <director>John Murray</director>
+      <director>Jamie Fitzpatrick</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/28/5c295596cad74a05b943fe22984fbadd.jpg" />
+    <country lang="fr">Irlande</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215153500" channel="C111.api.telerama.fr" stop="20261215162000">
+    <title>Les îles irlandaises, avant-postes de l'océan</title>
+    <desc lang="fr">Saison:1 - Episode:2 - Sur les îles du nord-ouest de l'Irlande, le temps semble s'être arrêté : loin du tumulte des villes, la verdure lumineuse des pâturages se fond invariablement dans le bleu de l'océan. Pourtant, les saisons se suivent et ne se ressemblent pas. Alors que les éléments se déchaînent en hiver, l'arrivée du printemps laisse place à un brouillard humide et cotonneux. Dès lors, les nombreuses espèces d'animaux présentes sur l'archipel doivent constamment s'adapter pour survivre. Quand l'été s'installe, près de 250 000 oiseaux marins migrent vers l'île de Rathlin pour nicher sur les falaises bordées d'arbres. En automne, au large des îles d'Aran, des centaines de requins-pèlerins se rassemblent : nageant en cercles concentriques, ils se livrent ici à un étonnant speed dating.</desc>
+    <credits>
+      <director>John Murray</director>
+      <director>Jamie Fitzpatrick</director>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/08/2d6b7e3498e44452ae88595f8891dcc8.jpg" />
+    <country lang="fr">Irlande</country>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215162000" channel="C111.api.telerama.fr" stop="20261215170500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">Au sommaire : Super Mama Djombo, bande-son de la Guinée-Bissau - Le tigre de Malaisie, âme soeur des Jahai - En Uruguay, les gnocchis à la bolognaise de Jonatan - En Turquie, un archéologue bien encombrant.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/11d0a15eb64c4b50a74fae9cdc9ffd6c.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215170500" channel="C111.api.telerama.fr" stop="20261215175000">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">A Trieste, Boris Pahor se libère par les mots - Le Havre, une ville en béton - A Bali, la salade de porc épicé de Wira - En Côte d'Ivoire, dis quand reviendras-tu ?</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/20/d4b90f764ca946c39c1f819fd7845735.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215175000" channel="C111.api.telerama.fr" stop="20261215183000">
+    <title>Voyage en cuisine</title>
+    <desc lang="fr">Ce voyage culinaire à Bali permet de découvrir le bebek betutu, un plat sacré traditionnel à base de canard. En compagnie d'un chef local et d'un prêtre balinais, exploration des secrets de cette recette aux mille épices. L'aventure se poursuit au marché de Badung pour dénicher des produits bienfaisants comme le mangoustan et l'anis étoilé, avant de passer à sa préparation finale.</desc>
+    <credits>
+      <presenter> Pierre Raffard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/0e48424715ff4804a071dc96d87b8428.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215183000" channel="C111.api.telerama.fr" stop="20261215184500">
+    <title>Le dessous des images</title>
+    <desc lang="fr">Sonia Devillers raconte l'histoire d'une photo ou d'une image. De leur construction à leur impact, comment expliquer la viralité de certaines images ?</desc>
+    <credits>
+      <presenter> Sonia Devillers </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/08/19/059dd12f9dc9411c86e9834c7f1be0bc.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215184500" channel="C111.api.telerama.fr" stop="20261215190500">
+    <title>Arte journal</title>
+    <desc lang="fr">Chaque jour à 19.45, la rédaction franco-allemande d'ARTE Journal propose une approche européenne et culturelle de l'actualité, qui tranche avec l'approche habituelle des JT du soir. Un regard original sur le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/01/08/b852a7b0ae3a6b2cab81c48ecfb69c45aa3f1a11.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215190500" channel="C111.api.telerama.fr" stop="20261215195000">
+    <title>28 minutes</title>
+    <desc lang="fr">28 minutes samedi apporte un éclairage tout particulier à l'actualité sociétale et internationale de la semaine écoulée. Renaud Dély invite chaque semaine une personnalité connue et reconnue dans son domaine. À ses côtés tout au long de l'émission, elle réagira aux débats et autres séquences de ce rendez-vous hebdomadaire.</desc>
+    <credits>
+      <presenter> Elisabeth Quin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/486bd4f787b14da5a001b68b22ac597f.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215195000" channel="C111.api.telerama.fr" stop="20261215195500">
+    <title>Le dessous des cartes : l'essentiel</title>
+    <desc lang="fr">"Le dessous des cartes" met son expertise géopolitique au service d'un décryptage en quatre minutes des grands événements qui secouent le monde contemporain.</desc>
+    <credits>
+      <presenter> Emilie Aubry </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/04/26/96e21b374d1f42d9affb41a0ee3bea81.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215195500" channel="C111.api.telerama.fr" stop="20261215205000">
+    <title>L'Iran raconté par ses femmes</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Sous le règne de Mohammad Reza Pahlavi, le dernier chah d'Iran, les femmes obtiennent de nouveaux droits : elles peuvent voter, étudier et faire carrière. Soutenu par les États-Unis, le souverain entend moderniser le pays sur le modèle occidental. Mais l'image d'un pays prospère et progressiste dissimule de profondes inégalités, une misère persistante et la persécution politique. En janvier 1963, le Chah lance la "révolution blanche", un vaste programme de réformes économiques et sociales. L'ayatollah Khomeini s'y oppose et mobilise les religieux contre cette occidentalisation à marche forcée. A l'issue des émeutes qui s'ensuivent, en juin 1963, le chef religieux est poussé à l'exil.</desc>
+    <credits>
+      <director>Armin Ghassim</director>
+      <director>Maryam Ebrahimi</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/4a8a0156ad7649d4aab07809cfe397a3.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215205000" channel="C111.api.telerama.fr" stop="20261215214500">
+    <title>L'Iran raconté par ses femmes</title>
+    <desc lang="fr">Saison:1 - Episode:2 - En 1978, l'Iran traverse une grave crise politique, économique et sociale. L'autoritarisme du Chah étouffe la contestation, tandis que les grèves paralysent le pays. Le 8 septembre, l'armée ouvre le feu sur une grande manifestation à Téhéran, faisant de nombreuses victimes. La répression lors de ce "vendredi noir" marque un tournant et précipite la chute de la monarchie. Au nom de la liberté, de la justice, de l'égalité et de l'indépendance à l'égard des Etats-Unis, les Iraniennes descendent dans la rue. A mesure que le mouvement s'amplifie, les forces religieuses et laïques luttent côte à côte. Femmes voilées et non voilées manifestent ensemble et le régime tremble sur ses bases. Exilé en Irak, puis contraint de gagner la France, l'ayatollah Khomeini s'impose comme la figure de proue de la révolution.</desc>
+    <credits>
+      <director>Armin Ghassim</director>
+      <director>Maryam Ebrahimi</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/0692ba50f32e4e67a20ad0e98c0855e8.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215214500" channel="C111.api.telerama.fr" stop="20261215224000">
+    <title>L'Iran raconté par ses femmes</title>
+    <desc lang="fr">Saison:1 - Episode:3 - Après la révolution, les Iraniennes espèrent l'avènement d'une société plus libre et plus juste. Mais la nouvelle République islamique restreint leurs droits et persécute avec une ardeur croissante les opposants, notamment les militants communistes et les moudjahidine qui ont pris part à la révolution. Les femmes, qui avaient participé à l'élan révolutionnaire, voient le nouvel ordre politique se retourner contre elles : le port du voile devient obligatoire et les possibilités professionnelles se réduisent. Toutes ne rejettent pas cependant le nouveau régime, certaines continuant de soutenir Khomeini et de voir dans la révolution la promesse d'un avenir meilleur. Mais en 1980, le déclenchement de la guerre avec l'Irak renforce la mainmise du pouvoir sur la société.</desc>
+    <credits>
+      <director>Armin Ghassim</director>
+      <director>Maryam Ebrahimi</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/82cca8f406a34f5d93758bb881c9763c.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215224000" channel="C111.api.telerama.fr" stop="20261215233500">
+    <title>L'Iran raconté par ses femmes</title>
+    <desc lang="fr">Saison:1 - Episode:4 - Après la terrible guerre contre l'Irak, une large part des Iraniennes continue de revendiquer le droit de disposer librement de leur corps et de leur vie. Elles investissent les universités, la politique et les médias, et s'aménagent des espaces de liberté clandestins, bravant la répression. En 1997, l'élection du président réformateur Mohammad Khatami fait naître de nouveaux espoirs. Des femmes fondent notamment leurs propres journaux. Mais la violence et les persécutions se poursuivent. En 2009, les assassinats d'opposants politiques et la répression féroce du "mouvement vert", le soulèvement populaire contre la réélection contestée de Mahmoud Ahmadinejad, minent encore davantage le crédit du régime. Certaines choisissent l'exil, tandis que d'autres restent dans le pays ou y reviennent malgré les menaces d'emprisonnement.</desc>
+    <credits>
+      <director>Armin Ghassim</director>
+      <director>Maryam Ebrahimi</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/1f669bedec414180ab099167b9c5decd.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215233500" channel="C111.api.telerama.fr" stop="20261216005000">
+    <title>Do You Love Me</title>
+    <desc lang="fr">Une odyssée ludique et subjective à travers la mémoire audiovisuelle du Liban, entièrement composée d'images d'archives. Ce film reconstitue l'histoire fragmentée d'un pays dépourvu d'archives nationales, célébrant la création comme une forme de résistance, de renouveau et un moyen de préserver la mémoire.</desc>
+    <credits>
+      <actor>Qutaiba Barhamji</actor>
+    </credits>
+    <date> 2026 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">75</length>
+    <country lang="fr">France</country>
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+</tv>

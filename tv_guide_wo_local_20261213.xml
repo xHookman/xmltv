@@ -1,0 +1,596 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C111.api.telerama.fr">
+    <display-name>Arte</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-111.png" />
+  </channel>
+  <programme start="20261212233000 +0100" channel="C111.api.telerama.fr" stop="20261213020500 +0100">
+    <title>Giuseppe Verdi : "Otello" à la Scala de Milan</title>
+    <desc lang="fr">Le nouveau directeur musical de la Scala de Milan, Chung Myung-whun, ouvre la saison lyrique avec un chef-d'oeuvre shakespearien de Verdi, servi par un remarquable plateau vocal.</desc>
+    <credits>
+      <director> Damiano Michieletto </director>
+    </credits>
+    <category lang="fr">opera</category>
+    <length units="minutes">155</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/28/95face57b0c343f59962d50add4b61cb.jpg" />
+    <country lang="fr">Italie</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213020500 +0100" channel="C111.api.telerama.fr" stop="20261213034000 +0100">
+    <title>Le fantôme de l'opéra</title>
+    <desc lang="fr">Une jeune cantatrice devient la protégée d'un mystérieux bienfaiteur masqué qui hante les catacombes de l'opéra et sème la mort sur son passage.</desc>
+    <category lang="fr">film</category>
+    <length units="minutes">95</length>
+    <country lang="fr">Etats-Unis</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213034000 +0100" channel="C111.api.telerama.fr" stop="20261213041000 +0100">
+    <title>Tracks East</title>
+    <desc lang="fr">Comment se défaire d'un pouvoir qui se moque de l'avenir de sa jeunesse ? "Tracks East" suit la vague de contestation dans l'Est de l'Europe. En Albanie, le mouvement des "flamants roses" défie le premier ministre, Edi Rama. Tandis que les Géorgiens continuent de manifester malgré la répression, une liste étudiante a battu en Serbie Aleksandar Vučić, au pouvoir depuis des années.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/31/1ef57db492d9446db714366611949e02.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213041000 +0100" channel="C111.api.telerama.fr" stop="20261213043400 +0100">
+    <title>42, la réponse à presque tout</title>
+    <desc lang="fr">La recette du bonheur semble élémentaire. Mais le cerveau peut aussi pousser à désirer des choses que nous n'aimons pas ou plus, transformant la satisfaction en leurre.</desc>
+    <credits>
+      <director> Henrike Kolletzki </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">24</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/08/30779166b9e04c6eabd25e45cfda6831.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213043400 +0100" channel="C111.api.telerama.fr" stop="20261213052000 +0100">
+    <title>Fin des programmes</title>
+    <desc lang="fr">Nos programmes se terminent pour cette journée, en attendant ceux de demain.</desc>
+    <credits>
+      <presenter> Jean-Michel Zecca </presenter>
+    </credits>
+    <category lang="fr">fin</category>
+    <length units="minutes">46</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/5082fc1130de4236aba8e47314c5d2c1.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213052000 +0100" channel="C111.api.telerama.fr" stop="20261213054500 +0100">
+    <title>Les gardiens de l'eau</title>
+    <desc lang="fr">Face aux moussons, des agriculteurs bangladais font revivre les potagers flottants, qui leur permettent de cultiver à la surface de l'eau.</desc>
+    <credits>
+      <director> Anthony Binst </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/12/8c46f0ca9f7b41e8859bf595e0a7bf00.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213054500 +0100" channel="C111.api.telerama.fr" stop="20261213061500 +0100">
+    <title>Le musée raconté par ses anges gardiens</title>
+    <desc lang="fr">Dans la cité rhénane de Cologne, le musée Wallraf-Richartz abrite la plus importante collection d'art médiéval au monde. Quel regard ses gardiens portent-ils sur les œuvres ?</desc>
+    <credits>
+      <director> Corinna Belz </director>
+      <writer> Corinna Belz </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/66a9d920041f4434ad09b1c1ecc90d63.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213054500 +0100" channel="C111.api.telerama.fr" stop="20261213061500 +0100">
+    <title>Le musée raconté par ses anges gardiens</title>
+    <desc lang="fr">Dans la cité rhénane de Cologne, le musée Wallraf-Richartz abrite la plus importante collection d'art médiéval au monde. Quel regard ses gardiens portent-ils sur les œuvres ?</desc>
+    <credits>
+      <director> Corinna Belz </director>
+      <writer> Corinna Belz </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/66a9d920041f4434ad09b1c1ecc90d63.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213061500 +0100" channel="C111.api.telerama.fr" stop="20261213064500 +0100">
+    <title>Le musée raconté par ses anges gardiens</title>
+    <desc lang="fr">Le Centre Pompidou abrite la plus grande collection d'art moderne et contemporain d'Europe. Dépourvus d'uniforme, ses gardiens n'hésitent pas à interagir avec les visiteurs.</desc>
+    <credits>
+      <director> Tuan Lam </director>
+      <writer> Corinna Belz</writer>
+      <writer>Tuan Lam </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/09/eebe73fd773549ed9bce6374f5740894.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213064500 +0100" channel="C111.api.telerama.fr" stop="20261213074500 +0100">
+    <title>Virginia Woolf : Un lieu à soi, une voix pour toutes</title>
+    <desc lang="fr">Dans "Une chambre à soi", manifeste acide et visionnaire de 1929, Virginia Woolf cinglait les entraves à l'émancipation des femmes. Avec des autrices contemporaines, dont Marie Darrieussecq et Titiou Lecoq, une relecture éclairée d'un texte fondateur, toujours d'actualité un siècle plus tard.</desc>
+    <credits>
+      <director> Lise Baron </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/11/919c1f9cde2d4098a330c71a70bfd092.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213074500 +0100" channel="C111.api.telerama.fr" stop="20261213091500 +0100">
+    <title>Les 1001 légendes de l'Orient</title>
+    <desc lang="fr">Berceau de ce que l'on appelle à tort les "trois grandes religions monothéistes", l'Orient a vu naître de nombreuses légendes, qui ont exercé une influence considérable sur la culture occidentale. Spécialiste du Moyen-Orient depuis plus d'un quart de siècle, Daniel Gerlach remonte aux racines de ces récits, qu'il s'agisse du célèbre recueil de contes "Les Mille et une nuits", des histoires de Moïse et d'Abraham ou du mythe de la pierre philosophale. Partant sur les lieux qui en auraient été le théâtre, l'orientaliste traverse les déserts d'Arabie saoudite et d'Irak à dos de chameau, et plonge vers de mystérieux monstres marins au large des côtes d'Oman. Aux confins de la Turquie, il découvre enfin les ruines d'un royaume oublié, qui pourraient receler l'un des derniers secrets de l'Orient.</desc>
+    <credits>
+      <director> Friedrich Klütsch</director>
+      <director>Katrin Sandmann </director>
+      <writer> Daniel Gerlach</writer>
+      <writer>Katrin Sandmann </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/423bcf960b0b4b4baf22025b23328f38.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213091500 +0100" channel="C111.api.telerama.fr" stop="20261213094000 +0100">
+    <title>Devantures : flâner à travers la Belle Epoque</title>
+    <desc lang="fr">Dans les cartons du photographe allemand Werner Bokelberg sommeillait une pépite : une collection de photographies du Paris de la fin du XIXe siècle.</desc>
+    <credits>
+      <director> Bernd Böhm</director>
+      <director>Bernd Brehm </director>
+      <writer> Anne Weber </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/3a0aeef4309648348e7e7c9822220aa2.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213094000 +0100" channel="C111.api.telerama.fr" stop="20261213101500 +0100">
+    <title>Twist</title>
+    <desc lang="fr">Guidé par la curiosité, le nouveau magazine culturel d'ARTE interroge les artistes et les créateurs d'une métropole européenne sur un sujet de société. Avec des rubriques ludiques et incisives, Twist se confronte à toutes les formes d'art pour susciter le débat et sortir des sentiers battus.</desc>
+    <credits>
+      <presenter> Bianca Hauda </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/08/10/7561b28b2fec40adaa2dfa7636ea5b2b.jpg" />
+    <country lang="fr">Allemagne</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213101500 +0100" channel="C111.api.telerama.fr" stop="20261213104500 +0100">
+    <title>Cuisines des terroirs</title>
+    <desc lang="fr">A la frontière entre la Bavière et l'Autriche, un collectif de jardiniers amateurs s'affairent au potager. En ce mois de novembre, ils récoltent des légumes d'hiver pour confectionner des Strudel au chou-palmier sur un lit de citrouille ou des gratins de millet aux carottes pourpres, panais et céleri. Ces passionnés de maraîchage tentent de repenser l'agriculture. En revenant des méthodes anciennes, plus respectueuses de l'environnement et avec des produits régionaux, ils ont l'ambition d'atteindre l'autosuffisance.</desc>
+    <credits>
+      <director> Sebastian Saam </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/5915fc973bf845e7a85c56b44064d7df.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213104500 +0100" channel="C111.api.telerama.fr" stop="20261213114000 +0100">
+    <title>Un monde d'agrumes</title>
+    <desc lang="fr">Saison:1 - Episode:3 - Les mandarines comptent parmi l'un des principaux produits d'exportation du Maroc. Elles sont appréciées pour leur goût unique dû au climat et au savoir-faire local.</desc>
+    <credits>
+      <director>Anja Glücklich</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/24/9de0ae5abb3249909230d6ae6d4a6419.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213114000 +0100" channel="C111.api.telerama.fr" stop="20261213123500 +0100">
+    <title>Un monde d'agrumes</title>
+    <desc lang="fr">Saison:1 - Episode:4 - Dans le sud-ouest de la France, le bigaradier est moins connu pour ses fruits que pour ses fleurs, utilisées pour produire de l'huile essentielle de néroli.</desc>
+    <credits>
+      <director>Susanne Utzt</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/20/2f3e4409ee8744e4a5295c0066c65464.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213123500 +0100" channel="C111.api.telerama.fr" stop="20261213133000 +0100">
+    <title>Un monde d'agrumes</title>
+    <desc lang="fr">Saison:1 - Episode:5 - Plus gros agrume du monde, le pamplemousse est originaire d'Asie du Sud-Est, notamment de la Malaisie, où il est notamment utilisé pour les offrandes religieuses.</desc>
+    <credits>
+      <director>Heike Nikolaus</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/11/568e82d5d9944d659220c09f01e0fb8f.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213133000 +0100" channel="C111.api.telerama.fr" stop="20261213151000 +0100">
+    <title>Dunkerque</title>
+    <desc lang="fr">Entre le 26 mai et le 4 juin 1940, les plages de Dunkerque sont ravagées par la guerre. Venus de Belgique, d'Angleterre, du Canada et de France, des soldats alliés se retrouvent pris sous le feu des forces allemandes. Une vaste opération d'évacuation est mise en place pour tenter de les sauver. Deux soldats sous uniforme britannique tentent désespérément de quitter la zone par la mer. Après avoir essayé de monter à bord d'un navire qui transporte des blessés, ils grimpent sur un petit navire de pêche échoué et attendent la marée montante. Mais ils ne sont pas seuls, l'ennemi prend bientôt la frêle embarcation pour cible. Depuis l'Angleterre, un vieil homme, son fils et l'un de ses amis adolescents mettent le cap sur Dunkerque. Dans les airs, trois Spitfire en mission défendent le ciel...</desc>
+    <credits>
+      <director> Christopher Nolan </director>
+      <actor>Fionn Whitehead</actor>
+      <actor>Mark Rylance</actor>
+      <actor>Tom Glynn-Carney</actor>
+      <actor>Jack Lowden</actor>
+      <actor>Tom Hardy</actor>
+      <actor>Harry Styles</actor>
+      <actor>Barry Keoghan</actor>
+      <actor>Aneurin Barnard</actor>
+      <actor>Kenneth Branagh</actor>
+      <actor>Cillian Murphy</actor>
+      <actor>James D'Arcy</actor>
+      <actor>Matthew Marsh</actor>
+      <writer> Christopher Nolan </writer>
+    </credits>
+    <date> 2017 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">100</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/04/08/9950d667821c48509fc3a5c83a813737.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <country lang="fr">France</country>
+    <country lang="fr">Etats-Unis</country>
+    <country lang="fr">Pays-Bas</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213151000 +0100" channel="C111.api.telerama.fr" stop="20261213161000 +0100">
+    <title>Les coulisses de l'histoire</title>
+    <desc lang="fr">Saison:3 - Episode:1 - La postérité a fait des U-Boote allemands de terrifiantes machines de guerre qui ont régné sur l'Atlantique durant tout le second conflit mondial. Qu'en est-il réellement ? Dès le début des affrontements, les sous-marins du contre-amiral Karl Dönitz démontrent leur efficacité, supérieure à celle des vaisseaux de surface de la Kriegsmarine, et leurs capitaines deviennent les héros du IIIe Reich. Hitler ordonne alors la construction d'une armada de submersibles, chargés d'asphyxier le Royaume-Uni puis, plus tard, de se lancer à l'assaut des États-Unis. Mais si les "loups", qui surgissent des abysses pour attaquer en meute, terrorisent les équipages ennemis, ils ne parviendront jamais à couper l'approvisionnement britannique ni à contrer la puissance industrielle américaine.</desc>
+    <credits>
+      <director>David Korn-Brzoza</director>
+      <director>Paul Le Grouyer</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">documentaire</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/21/0375a901852944d6a5d2ff07dd7dd12f.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213161000 +0100" channel="C111.api.telerama.fr" stop="20261213174500 +0100">
+    <title>Vatican : La cité qui voulait devenir éternelle</title>
+    <desc lang="fr">Comment la tombe de l'apôtre Pierre, sur l'une des collines de Rome, est-elle devenue le siège universel de la chrétienté, en même temps qu'un centre politique et artistique majeur ? Dépositaire d'une mémoire unique au travers de ses archives et de sa collection de manuscrits, la cité du Vatican, qui comprend la basilique Saint-Pierre, le palais épiscopal, les administrations de l'Etat et du Saint-Siège, des musées et des jardins, concentre, sur moins de 1 kilomètre carré, une architecture exceptionnelle et des chefs-d'oeuvre de la peinture et de la sculpture. Des fresques de Giotto, Fra Angelico et Michel-Ange aux colonnes du Bernin, ces trésors ont contribué à l'influence de la papauté.</desc>
+    <credits>
+      <director> Marc Jampolsky</director>
+      <director>Marie Thiry </director>
+      <writer> Marc Jampolsky</writer>
+      <writer>Marie Thiry </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">95</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/03/30/272c8fbb126a4240bd910603a2c50b85.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213174500 +0100" channel="C111.api.telerama.fr" stop="20261213184000 +0100">
+    <title>Moi, Elisabetta Sirani, peintre baroque</title>
+    <desc lang="fr">Raconté comme un autoportrait, le bref et prodigieux destin d'Elisabetta Sirani (1638-1665), peintre baroque majeure.</desc>
+    <credits>
+      <director> Christiane Ratiney</director>
+      <director>Yvan Gaillard </director>
+      <writer> Camille Jouneaux</writer>
+      <writer>Christiane Ratiney</writer>
+      <writer>Yvan Gaillard </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/73f282fe45d54ce3aaca5f4135f97f7f.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213184000 +0100" channel="C111.api.telerama.fr" stop="20261213193000 +0100">
+    <title>Beethoven revisité : Le triple concerto arrangé pour accordéon, piano et mandoline</title>
+    <desc lang="fr">Cette version ébouriffante du Triple concerto de Beethoven offre des cadences improvisées où des envolées jazzy dialoguent avec la partition originale.</desc>
+    <credits>
+      <director> Carsten Günther</director>
+      <director>David Unger </director>
+      <actor>Guy Mintus</actor>
+      <actor>Jacob Reuven</actor>
+      <actor>Omer Meir Wellber</actor>
+    </credits>
+    <category lang="fr">concert</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/29/e3f8e0a5ae2f4f7c8cedf77978d0d3c9.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213193000 +0100" channel="C111.api.telerama.fr" stop="20261213194500 +0100">
+    <title>Karambolage</title>
+    <desc lang="fr">Emission franco-allemande de format court dédiée aux cultures françaises et allemandes ainsi qu'aux cultures des minorités présentes dans chacun des deux pays. Sur un ton ludique et humoristique, Karambolage scrute ce qui rapproche et éloigne ces deux cultures.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/03/17/41ce4013ec944b709028c0ca881ebb97.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213194500 +0100" channel="C111.api.telerama.fr" stop="20261213200500 +0100">
+    <title>Arte journal</title>
+    <desc lang="fr">Chaque jour à 19.45, la rédaction franco-allemande d'ARTE Journal propose une approche européenne et culturelle de l'actualité, qui tranche avec l'approche habituelle des JT du soir. Un regard original sur le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/01/08/b852a7b0ae3a6b2cab81c48ecfb69c45aa3f1a11.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261213200500 +0100" channel="C111.api.telerama.fr" stop="20261213210000 +0100">
+    <title>Dans l'ombre d'Hitchcock : Alma et Hitch</title>
+    <desc lang="fr">Lors d'une allocution prononcée en 1979 devant l'American Film Institute, Alfred Hitchcock cite les quatre personnes qui furent essentielles pour lui : "La première est une monteuse, la deuxième, une scénariste, la troisième, la mère de ma fille Patricia, et la quatrième, une cuisinière émérite capable d'accomplir des miracles aux fourneaux". Ces quatre femmes, en réalité, n'en font qu'une : la discrète épouse du grand "Hitch", Alma Reville. Il a 22 ans lorsqu'il la croise pour la première fois dans les studios londoniens d'Islington. Née un jour après lui, le 14 août 1899, Alma y travaille depuis ses 16 ans comme monteuse, assistante à la réalisation, et parfois comédienne. Lui vient juste de mettre un pied dans le monde du cinéma.</desc>
+    <credits>
+      <director> Laurent Herbiet </director>
+      <writer> Laurent Herbiet</writer>
+      <writer>Patrick McGilligan </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/13/789a0c55374d43148c9bc380f83de480.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213210000 +0100" channel="C111.api.telerama.fr" stop="20261213230500 +0100">
+    <title>Le nom de la rose</title>
+    <desc lang="fr">1327. Une abbaye bénédictine du Nord de l'Italie est secouée par d'étranges événements. Une série de meurtres a, en effet, ensanglanté la communauté des moines. Le tueur, en suivant le scénario tragique de l'Apocalypse de Jean, a prouvé son érudition, mais personne n'est parvenu à le confondre. Guillaume de Baskerville, un franciscain, est chargé de tirer les choses au clair. Tandis que le novice qui l'accompagne, Adso de Melk, découvre l'amour avec une belle sauvageonne des environs, Guillaume se consacre aux plaisirs de la déduction. Mais chaque moine semble dissimuler un lourd secret. La bibliothèque retient bientôt toute l'attention de l'enquêteur...</desc>
+    <credits>
+      <director> Jean-Jacques Annaud </director>
+      <actor>Sean Connery</actor>
+      <actor>Christian Slater</actor>
+      <actor>Michael Lonsdale</actor>
+      <actor>Helmut Qualtinger</actor>
+      <actor>F. Murray Abraham</actor>
+      <actor>Elya Baskin</actor>
+      <actor>Feodor Chaliapin jr.</actor>
+      <actor>Ron Perlman</actor>
+      <actor>Volker Prechtel</actor>
+      <actor>William Hickey</actor>
+      <actor>Michael Habeck</actor>
+      <actor>Valentina Vargas</actor>
+      <writer> Andrew Birkin</writer>
+      <writer>Gérard Brach</writer>
+      <writer>Howard Franklin</writer>
+      <writer>Alain Godard </writer>
+    </credits>
+    <date> 1986 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">125</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/18/9a9d5a012d8d4ff78a99142bc97f71cb.jpg" />
+    <country lang="fr">Allemagne</country>
+    <country lang="fr">Italie</country>
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213230500 +0100" channel="C111.api.telerama.fr" stop="20261214000500 +0100">
+    <title>Sean Connery vs James Bond</title>
+    <desc lang="fr">En 1963, Sean Connery, jeune premier jusque-là cantonné à des seconds rôles, crève l'écran dans "James Bond 007 contre Dr No". Dès lors, le personnage de James Bond apporte à Sean Connery gloire et fortune, mais il sera aussi son fardeau. Ce film au montage virevoltant et sans voix-off revient, grâce à des intervenants et de nombreuses archives et extraits de long-métrages, sur le parcours iconique et éclectique du plus écossais des derniers monstres sacrés d'Hollywood, qui finit par mener la plus brillante des carrières.</desc>
+    <credits>
+      <director> Grégory Monro </director>
+      <writer> Grégory Monro </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/05/3bba7af06e48424cb3956db6e6fe45b3.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+</tv>

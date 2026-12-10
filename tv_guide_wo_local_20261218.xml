@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C111.api.telerama.fr">
+    <display-name>Arte</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-111.png" />
+  </channel>
+  <programme start="20261217235500 +0100" channel="C111.api.telerama.fr" stop="20261218013000 +0100">
+    <title>Dans la roseraie</title>
+    <desc lang="fr">Un rappeur berlinois en pleine crise existentielle doit prendre soin d'une demi-sœur adolescente venue de Syrie.</desc>
+    <credits>
+      <director> Leis Bagdach </director>
+      <actor>Kostja Ullmann</actor>
+      <actor>Safinaz Sattar</actor>
+      <actor>Petra Schmidt-Schaller</actor>
+      <actor>Verena Altenberger</actor>
+      <actor>Tom Lass</actor>
+      <actor>Ursula Werner</actor>
+      <actor>Niko Seyfrid</actor>
+      <actor>Husam Chadat</actor>
+      <actor>Bayan Layla</actor>
+      <actor>Thomas Arnold</actor>
+      <actor>Emilio Corleone</actor>
+      <actor>Marcel Schneider</actor>
+      <writer> Leis Bagdach </writer>
+    </credits>
+    <category lang="fr">film</category>
+    <length units="minutes">95</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/03/c9339ced442a4fc999c4207e6e212024.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261218013000 +0100" channel="C111.api.telerama.fr" stop="20261218025000 +0100">
+    <title>La femme du fossoyeur</title>
+    <desc lang="fr">Dans une banlieue déshéritée de Djibouti, Guled et Nasra parviennent à surmonter toutes les difficultés du quotidien, notamment financières, guidés par un profond amour. Mais une terrible nouvelle vient mettre fin à la belle idylle pour ce jeune couple et leur petit garçon. Malade, Nasra apprend qu'elle doit subir en urgence une transplantation rénale si elle espère survivre au mal qui la ronge. Malgré toute sa bonne volonté, Guled doute de sa capacité à réunir la somme nécessaire pour cette onéreuse opération. En effet, son petit salaire de fossoyeur permet tout juste de couvrir les besoins les plus élémentaires de sa famille...</desc>
+    <credits>
+      <director> Khadar Ayderus Ahmed </director>
+      <actor>Omar Abdi</actor>
+      <actor>Yasmin Warsame</actor>
+      <actor>Kadar Abdoul-Aziz Ibrahim</actor>
+      <actor>Samaleh Ali Obsieh</actor>
+      <actor>Hamdi Ahmed Omar</actor>
+      <actor>Sermaan Abdoulkader Omar</actor>
+      <actor>Awa Ali Nour</actor>
+      <actor>Amina Ayanleh Omar</actor>
+      <actor>Mouhoubo Osman Eleyeh</actor>
+      <actor>Fardouza Moussa Egueh</actor>
+      <actor>Lula Ali Ismail</actor>
+      <actor>Fahmi Guirreh Bouh</actor>
+      <writer> Khadar Ayderus Ahmed </writer>
+    </credits>
+    <date> 2022 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">80</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/03/e10f78a0e82c4dd9b941a61c62f0a791.jpg" />
+    <country lang="fr">Finlande</country>
+    <country lang="fr">Somalie</country>
+    <country lang="fr">France</country>
+    <country lang="fr">Allemagne</country>
+    <country lang="fr">Qatar</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218025000 +0100" channel="C111.api.telerama.fr" stop="20261218034500 +0100">
+    <title>Parentalité collective, une clé de l'évolution</title>
+    <desc lang="fr">Pour les scientifiques, le comportement prosocial des humains – soit la faculté que nous avons de prendre soin d'autrui de manière désintéressée, et notamment au travers du maternage – pourrait être une clé de compréhension de notre évolution. Après sa naissance, un petit humain s'avère en effet bien moins autonome qu'un nouveau-né appartenant aux autres espèces. Une longue période de maturation lui étant nécessaire, il a besoin d'attention et de stimulation qu'une personne seule, sa mère en premier lieu, peut difficilement lui accorder. Des recherches archéologiques portant sur les pratiques funéraires à l'âge du bronze et du fer ont révélé le rôle social assuré par d'autres femmes que leur mère biologique auprès des jeunes enfants.</desc>
+    <credits>
+      <director> Anja Krug-Metzinger </director>
+      <writer> Anja Krug-Metzinger </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/16/a1ab3b9dfd7e4edaba2cb87a2166f1fd.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261218034500 +0100" channel="C111.api.telerama.fr" stop="20261218041000 +0100">
+    <title>Les gardiens de l'eau</title>
+    <desc lang="fr">Dns la lagune de Ghar el-Melh, des agriculteurs tunisiens font pousser des légumes dans le sable grâce au cycle naturel de l'eau, un modèle ancestral respectueux de la nature.</desc>
+    <credits>
+      <director> Anthony Binst </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/18/47a993c7757a42d2b256e406edc53310.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261218041000 +0100" channel="C111.api.telerama.fr" stop="20261218044000 +0100">
+    <title>Fuir la Russie en guerre</title>
+    <desc lang="fr">Soldat russe envoyé combattre en Ukraine, Vlad a fait le choix de déserter. Après s'être terré pendant deux ans, il tente aujourd'hui de rejoindre la Norvège.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/5f3da2e60ab14d4382929704681ab53c.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261218044000 +0100" channel="C111.api.telerama.fr" stop="20261218051000 +0100">
+    <title>Fin des programmes</title>
+    <desc lang="fr">Nos programmes se terminent pour cette journée, en attendant ceux de demain.</desc>
+    <credits>
+      <presenter> Jean-Michel Zecca </presenter>
+    </credits>
+    <category lang="fr">fin</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/5082fc1130de4236aba8e47314c5d2c1.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261218051000 +0100" channel="C111.api.telerama.fr" stop="20261218060000 +0100">
+    <title>La Scandinavie arctique</title>
+    <desc lang="fr">En hiver, la Scandinavie arctique est plongée dans une longue nuit polaire, durant laquelle le soleil ne se lève jamais. Ce manque de lumière perturbe l'horloge interne et met l'organisme humain à rude épreuve, mais n'épargne pas non plus le métabolisme des animaux et des plantes. Les rennes, les ours ou les renards polaires profitent de ce ralentissement hivernal pour prendre des forces.</desc>
+    <credits>
+      <director> Verena Feige</director>
+      <director>Mi-Yong Brehm </director>
+      <writer> Mi-Yong Brehm</writer>
+      <writer>Verena Feige </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/30/c96c862537944bc3a83365b267bb241b.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+</tv>

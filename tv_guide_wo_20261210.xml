@@ -1,0 +1,641 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C111.api.telerama.fr">
+    <display-name>Arte</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-111.png" />
+  </channel>
+  <programme start="20261210050000" channel="C111.api.telerama.fr" stop="20261210055500">
+    <title>La Scandinavie arctique</title>
+    <desc lang="fr">En hiver, la Scandinavie arctique est plongée dans une longue nuit polaire, durant laquelle le soleil ne se lève jamais. Ce manque de lumière perturbe l'horloge interne et met l'organisme humain à rude épreuve, mais n'épargne pas non plus le métabolisme des animaux et des plantes. Les rennes, les ours ou les renards polaires profitent de ce ralentissement hivernal pour prendre des forces.</desc>
+    <credits>
+      <director> Verena Feige</director>
+      <director>Mi-Yong Brehm </director>
+      <writer> Mi-Yong Brehm</writer>
+      <writer>Verena Feige </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/30/c96c862537944bc3a83365b267bb241b.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210055500" channel="C111.api.telerama.fr" stop="20261210065000">
+    <title>La Scandinavie arctique</title>
+    <desc lang="fr">Chaque année, autour du 21 juin, la Scandinavie se met en effervescence pour célébrer le solstice d'été. En Finlande, au nord du cercle polaire, un festival créé par les frères Aki et Mika Kaurismäki donne rendez-vous aux cinéphiles du monde entier sous le soleil de minuit, qui ne se couche presque jamais. Les rennes, les élans et les ours bruns profitent de l'abondance de nourriture.</desc>
+    <credits>
+      <director> Verena Feige</director>
+      <director>Mi-Yong Brehm </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/30/f9f5d8ad84f84049990d01cf31e40127.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210065000" channel="C111.api.telerama.fr" stop="20261210072000">
+    <title>Voyage en cuisine</title>
+    <desc lang="fr">Un voyage culinaire à Cotonou, au Bénin, à la découverte de l'igname pilée sauce graine avec la cheffe Valérie Gbaguidi Vinakpon. Un géographe explique l'importance spirituelle de l'igname et l'histoire du palmier à huile. Ensuite, direction Londres avec Philippe, un chef béninois qui prépare des beignets traditionnels et partage son rêve d'ouvrir un maquis gastronomique dans le quartier de Brixton.</desc>
+    <credits>
+      <presenter> Pierre Raffard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/be4d6bf262fd4f23a65ccb7ef4d1fa8a.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210072000" channel="C111.api.telerama.fr" stop="20261210080500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">Aux îles Féroé, un peintre a forgé le destin d'une nation - Trieste, le mariage du vent et de l'histoire - Ibiza, le pain perdu de Martha - En Turquie, la souveraine des lupanars.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/13/940b72035d7d4fff9d5d2a4a4c78654c.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210080500" channel="C111.api.telerama.fr" stop="20261210085500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">Chypre, l'île aux arbres disparus d'Elif Shafak - A Porto Rico, danser la bomba pour s'émanciper - A Curaçao, le ragoût de bœuf de Synthy - Au Vietnam, une langue anticoloniale.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/3d9a54c4720a433cbb10a8eba78e3925.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210085500" channel="C111.api.telerama.fr" stop="20261210094500">
+    <title>Merveilles nordiques</title>
+    <desc lang="fr">Dans l'extrême Nord de l'Europe, en Scandinavie, les lemmings prospèrent en toute quiétude : ces petits rongeurs se révèlent être de redoutables prédateurs.</desc>
+    <credits>
+      <director> Zoltán Török </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/26/adf24a32a4574d5c85ac1dda9467df54.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210094500" channel="C111.api.telerama.fr" stop="20261210104000">
+    <title>Merveilles nordiques</title>
+    <desc lang="fr">S'étendant sur 200 km le long de la côte Atlantique, ces bras de mer formés durant la glaciation peuvent atteindre plus de mille mètres de profondeur ; la vie y foisonne.</desc>
+    <credits>
+      <director> Jan Haft </director>
+      <writer> Jan Haft </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/a60fcd6b0adc432eb3fcc2005277f18b.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210104000" channel="C111.api.telerama.fr" stop="20261210120000">
+    <title>Au chevet de la chouette des terriers</title>
+    <desc lang="fr">C'est l'un des rapaces les plus petits et les plus rares d'Amérique : la chevêche des terriers. Dans l'Oregon, un biologiste s'efforce de sauver cette espèce de l'extinction.</desc>
+    <credits>
+      <director> Alan Lacy </director>
+      <writer> Alan Lacy</writer>
+      <writer>Patrick Lehr </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">80</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/1b3e076211c04e32a43561b39e2c67a6.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210120000" channel="C111.api.telerama.fr" stop="20261210123500">
+    <title>Des légumes géants dans le potager"</title>
+    <desc lang="fr">Les concours européens de pesée de potirons géants réunissent les cultivateurs autour de spécimens de plus d'une tonne. Après des mois de labeur, ils convergent en octobre vers Ludwigsburg où se tient le championnat d'Europe de la courge XXL. Mais cette année, les canicules, le mildiou et la pourriture racinaire leur font craindre le pire, car une peau fissurée est synonyme de disqualification.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/0ba595bee582444b8606ae9235a67855.jpg" />
+    <country lang="fr">Allemagne</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210123500" channel="C111.api.telerama.fr" stop="20261210145000">
+    <title>Nu parmi les loups</title>
+    <desc lang="fr">Les détenus du camp de Buchenwald, pour certains emprisonnés depuis de nombreuses années par le régime nazi, veulent croire à la fin de la guerre et à l'écroulement du national-socialisme. Regroupés autour de leur chef, Krämer, les plus déterminés ont créé un mouvement de résistance. La découverte d'un petit enfant juif, dissimulé dans une valise, les bouleverse. Vont-ils laisser l'innocent aux mains de ses bourreaux ? Les détenus décident de cacher l'enfant et de le soustraire aux SS. Leur combat redonne un sens à leur vie de prisonniers, parcelle d'espoir dans un univers de terreur...</desc>
+    <credits>
+      <director> Frank Beyer </director>
+      <actor>Erwin Geschonneck</actor>
+      <actor>Armin Mueller-Stahl</actor>
+      <actor>Krystyn Wójcik</actor>
+      <actor>Fred Delmare</actor>
+      <actor>Viktor Avdyushko</actor>
+      <actor>Gerry Wolff</actor>
+      <actor>Bolesław Płotnicki</actor>
+      <actor>Peter Sturm</actor>
+      <actor>Wolfram Handel</actor>
+      <actor>Erik S. Klein</actor>
+      <actor>Herbert Köfer</actor>
+      <actor>Heinz Peter Scholz</actor>
+      <writer> Bruno Apitz</writer>
+      <writer>Frank Beyer </writer>
+    </credits>
+    <date> 1971 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">135</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/08/04/90e1bc0968554d189113a2192253dd8b.jpg" />
+    <country lang="fr">Allemagne de l'Est</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210145000" channel="C111.api.telerama.fr" stop="20261210153500">
+    <title>Nature, le retour du sauvage</title>
+    <desc lang="fr">Saison:1 - Episode:3 - Pendant des décennies, le lac Erié a souffert des rejets de l'agriculture, de l'industrie et des villes. Aujourd'hui, des passionnés tentent de changer cela.</desc>
+    <credits>
+      <director>Daniel Münter</director>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/06/10/65405ad105b74abdb570ee804cd7122e.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210153500" channel="C111.api.telerama.fr" stop="20261210162000">
+    <title>Nature, le retour du sauvage</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Le Costa Rica est réputé pour ses parcs nationaux et ses forêts tropicales à la faune abondante. Mais pendant des siècles, ces dernières ont été grignotées au profit des cultures de bananes, de café ou d'ananas. Au début des années 1980, les trois quarts des zones forestières d'origine avaient été détruites. Depuis, le pays a élaboré un plan ambitieux de reforestation. Cet épisode accompagne les experts forestiers, qui ont créé, avec des méthodes innovantes, une immense zone protégée : le parc national de Santa Rosa, dont la forêt sèche abrite désormais jaguars, fourmiliers, singes et crocodiles.</desc>
+    <credits>
+      <director>Frank Nischk</director>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/06/10/65405ad105b74abdb570ee804cd7122e.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210162000" channel="C111.api.telerama.fr" stop="20261210170500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">Le Veracruz cataclysmique de Fernanda Melchor - A Porto Rico, du café au parfum corse - En Thaïlande, la pâte pimentée aux bananes de Jay - A Dijon, un Père Noël au bûcher.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/f7eae4a1dc9343ffa6629c9507c255c7.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210170500" channel="C111.api.telerama.fr" stop="20261210175500">
+    <title>Invitation au voyage</title>
+    <desc lang="fr">Le Clézio, étoile errante du Mercantour. - L'île de Syros, écrin du bouzouki. - Au Mexique, les cuisses de porc au charbon de Martha. - Aux Etats-Unis, un basketteur récidiviste.</desc>
+    <credits>
+      <presenter> Linda Lorin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/17/1ef2f8a8b31c4e1ca13c2b3fa219e77e.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210175500" channel="C111.api.telerama.fr" stop="20261210183000">
+    <title>Voyage en cuisine</title>
+    <desc lang="fr">Une plongée au cœur de la richesse culinaire de Bali, une île indonésienne unique par sa culture hindouiste. Ce beau voyage gustatif fait découvrir le lawar babi, un plat traditionnel à base de porc haché, de sang et d'épices locales, préparé par une cheffe experte. L'aventure se poursuit ensuite à Londres, où un expatrié balinais adapte ses recettes traditionnelles aux produits britanniques.</desc>
+    <credits>
+      <presenter> Pierre Raffard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/8df5e34af7154cf7b8b0e37ff3c606bc.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210183000" channel="C111.api.telerama.fr" stop="20261210184500">
+    <title>Le dessous des images</title>
+    <desc lang="fr">Sonia Devillers raconte l'histoire d'une photo ou d'une image. De leur construction à leur impact, comment expliquer la viralité de certaines images ?</desc>
+    <credits>
+      <presenter> Sonia Devillers </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/08/19/059dd12f9dc9411c86e9834c7f1be0bc.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210184500" channel="C111.api.telerama.fr" stop="20261210190500">
+    <title>Arte journal</title>
+    <desc lang="fr">Chaque jour à 19.45, la rédaction franco-allemande d'ARTE Journal propose une approche européenne et culturelle de l'actualité, qui tranche avec l'approche habituelle des JT du soir. Un regard original sur le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/01/08/b852a7b0ae3a6b2cab81c48ecfb69c45aa3f1a11.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210190500" channel="C111.api.telerama.fr" stop="20261210195000">
+    <title>28 minutes</title>
+    <desc lang="fr">28 minutes samedi apporte un éclairage tout particulier à l'actualité sociétale et internationale de la semaine écoulée. Renaud Dély invite chaque semaine une personnalité connue et reconnue dans son domaine. À ses côtés tout au long de l'émission, elle réagira aux débats et autres séquences de ce rendez-vous hebdomadaire.</desc>
+    <credits>
+      <presenter> Elisabeth Quin </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/486bd4f787b14da5a001b68b22ac597f.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210195000" channel="C111.api.telerama.fr" stop="20261210200000">
+    <title>Le dessous des cartes : l'essentiel</title>
+    <desc lang="fr">"Le dessous des cartes" met son expertise géopolitique au service d'un décryptage en quatre minutes des grands événements qui secouent le monde contemporain.</desc>
+    <credits>
+      <presenter> Emilie Aubry </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/04/26/96e21b374d1f42d9affb41a0ee3bea81.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261210200000" channel="C111.api.telerama.fr" stop="20261210203000">
+    <title>Mix Tape</title>
+    <desc lang="fr">Saison:1 - Episode:1 - À Sheffield, en 1989, les adolescents Daniel et Alison se rencontrent lors d'une fête et se lient autour de leur amour commun pour la musique. La relation qu'ils nouent ce soir-là les suit à jamais et les laisse se demander ce qui aurait pu se passer. Vingt ans plus tard, Daniel est à Sheffield et Alison à Sydney. Malgré la distance, Daniel tend la main à Alison dans l'espoir de raviver l'étincelle qui a illuminé leurs jeunes vies...</desc>
+    <credits>
+      <director>Lucy Gaffy</director>
+      <actor>Teresa Palmer</actor>
+      <actor>Jim Sturgess</actor>
+      <actor>Florence Hunt</actor>
+      <actor>Rory Walton-Smith</actor>
+      <actor>Ben Lawson</actor>
+      <actor>Sara Soulié</actor>
+      <actor>Julia Savage</actor>
+      <actor>Mark O'Halloran</actor>
+      <actor>Helen Behan</actor>
+      <actor>Alexis Rodney</actor>
+      <actor>Conor Sánchez</actor>
+      <actor>Jonathan Harden</actor>
+      <writer>Jo Spain</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/244701da45324931b88a64778a1cdb56.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210203000" channel="C111.api.telerama.fr" stop="20261210210000">
+    <title>Mix Tape</title>
+    <desc lang="fr">Saison:1 - Episode:2 - À Sheffield, en 1989, la relation entre Daniel et Alison commence sérieusement. Alors qu'ils s'échangent des mixtapes, leur passion pour la musique et leurs sentiments l'un pour l'autre ne cessent de croître. Mais Alison cache quelque chose, et Daniel n'arrive pas à savoir quoi. Des années plus tard, un événement fortuit pousse Daniel à saisir l'opportunité de ses rêves et à revoir Alison. Mais est-ce la même femme que celle qui l'a quitté il y a tant d'années ?</desc>
+    <credits>
+      <director>Lucy Gaffy</director>
+      <actor>Teresa Palmer</actor>
+      <actor>Jim Sturgess</actor>
+      <actor>Florence Hunt</actor>
+      <actor>Rory Walton-Smith</actor>
+      <actor>Ben Lawson</actor>
+      <actor>Sara Soulié</actor>
+      <actor>Julia Savage</actor>
+      <actor>Mark O'Halloran</actor>
+      <actor>Helen Behan</actor>
+      <actor>Alexis Rodney</actor>
+      <actor>Conor Sánchez</actor>
+      <actor>Jonathan Harden</actor>
+      <writer>Jo Spain</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/90b3c5e6539047d6bb53590a612cf92b.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210210000" channel="C111.api.telerama.fr" stop="20261210213000">
+    <title>Mix Tape</title>
+    <desc lang="fr">Saison:1 - Episode:3 - En 1989, la vie familiale d'Alison va de mal en pis, car elle doit s'occuper de Peter tout en essayant d'aider sa mère à gérer son alcoolisme qui s'aggrave. En 2015, Daniel doit faire face aux révélations d'Alison sur ce qui s'est passé lors de leur relation il y a 20 ans et aux souvenirs de la nuit qu'ils ont passée ensemble. Alors qu'ils retrouvent leur ancienne vie, Alison et Daniel sont obligés de réfléchir sérieusement à ce qu'ils font de leur vie...</desc>
+    <credits>
+      <director>Lucy Gaffy</director>
+      <actor>Teresa Palmer</actor>
+      <actor>Jim Sturgess</actor>
+      <actor>Florence Hunt</actor>
+      <actor>Rory Walton-Smith</actor>
+      <actor>Ben Lawson</actor>
+      <actor>Sara Soulié</actor>
+      <actor>Julia Savage</actor>
+      <actor>Mark O'Halloran</actor>
+      <actor>Helen Behan</actor>
+      <actor>Alexis Rodney</actor>
+      <actor>Conor Sánchez</actor>
+      <actor>Jonathan Harden</actor>
+      <writer>Jo Spain</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/26792ff1fa1e45c4b3e5dc087cbb7700.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210213000" channel="C111.api.telerama.fr" stop="20261210220000">
+    <title>Mix Tape</title>
+    <desc lang="fr">Saison:1 - Episode:4 - En 1989, la disparition soudaine d'Alison laisse Daniel sous le choc et le cœur brisé. En 2015, une trahison surprend Daniel, mais l'oblige à se rendre compte qu'il doit se battre pour ce qu'il aime. Cela lui donne le courage de faire ce qu'il n'a pas réussi à faire vingt ans plus tôt : séduire la jeune fille. Alors que l'histoire se répète sans le savoir, tous deux doivent faire une course contre la montre pour se retrouver une dernière fois et raviver l'amour qu'ils croyaient perdu...</desc>
+    <credits>
+      <director>Lucy Gaffy</director>
+      <actor>Teresa Palmer</actor>
+      <actor>Jim Sturgess</actor>
+      <actor>Florence Hunt</actor>
+      <actor>Rory Walton-Smith</actor>
+      <actor>Ben Lawson</actor>
+      <actor>Sara Soulié</actor>
+      <actor>Julia Savage</actor>
+      <actor>Chika Ikogwe</actor>
+      <actor>Mark O'Halloran</actor>
+      <actor>Helen Behan</actor>
+      <actor>Conor Sánchez</actor>
+      <actor>Jonathan Harden</actor>
+      <writer>Jo Spain</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/88c005cb66584e0ea892b3673c8e92ef.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210220000" channel="C111.api.telerama.fr" stop="20261210225500">
+    <title>Jean-Paul Goude : Un artiste hors cadre</title>
+    <desc lang="fr">Ce documentaire retrace la carrière foisonnante de Jean-Paul Goude, célèbre "fabricant d'images" et directeur artistique visionnaire. De ses débuts à New York jusqu'au défilé du bicentenaire de la Révolution, il a imposé un style pop et provocateur. En collaborant avec des icônes comme Grace Jones, il a célébré le métissage.</desc>
+    <credits>
+      <director> Vassili Silovic </director>
+      <writer> Vassili Silovic </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/26/68b6181161a242e7a2cebd2a9ec5b101.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210225500" channel="C111.api.telerama.fr" stop="20261210234000">
+    <title>Les hautes herbes</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Durant l'hospitalisation de sa mère, Jules, 10 ans, est hébergé par Lucille et Glenn, un jeune couple. Dans une bourgade de campagne parcourue de tensions, il prend doucement ses marques. Alors que la fermeture d'une usine attise la colère, un jeune saisonnier, Mounir, disparaît dans une indifférence quasi générale... Réalisation, scénario : Jérôme Bonnell (France, 2021)</desc>
+    <credits>
+      <director>Jérôme Bonnell</director>
+      <actor>Emmanuelle Devos</actor>
+      <actor>Louise Chevillotte</actor>
+      <actor>Jonathan Couzinié</actor>
+      <actor>India Hair</actor>
+      <actor>Lazare Gousseau</actor>
+      <actor>Antonin Chaussoy</actor>
+      <actor>Coline Beal</actor>
+      <actor>Clément Bertani</actor>
+      <actor>Quentin Bardou</actor>
+      <actor>Raphaël Acloque</actor>
+      <writer>Jérôme Bonnell</writer>
+    </credits>
+    <date>2021</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/24/5e43e4c3c1784322b31e588d81911bb6.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261210234000" channel="C111.api.telerama.fr" stop="20261211004000">
+    <title>Les hautes herbes</title>
+    <desc lang="fr">Saison:1 - Episode:2 - Ève tente d'attirer l'attention sur la disparition de Mounir, mais seule Maud, la garde-champêtre, la prend au sérieux. Alors que Glenn noue une relation complique avec Jules, la fermeture de l'usine avive les tensions. En colère, les ouvriers sont dans la rue... Réalisation, scénario : Jérôme Bonnell (France, 2021)</desc>
+    <credits>
+      <director>Jérôme Bonnell</director>
+      <actor>Emmanuelle Devos</actor>
+      <actor>Louise Chevillotte</actor>
+      <actor>Jonathan Couzinié</actor>
+      <actor>India Hair</actor>
+      <actor>Lazare Gousseau</actor>
+      <actor>Antonin Chaussoy</actor>
+      <actor>Coline Beal</actor>
+      <actor>Clément Bertani</actor>
+      <actor>Quentin Bardou</actor>
+      <actor>Raphaël Acloque</actor>
+      <writer>Jérôme Bonnell</writer>
+    </credits>
+    <date>2021</date>
+    <category lang="fr">serie</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/24/7db89bfab2c44b77b17286c362dbf856.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+</tv>

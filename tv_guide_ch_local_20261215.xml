@@ -1,0 +1,2627 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C59.api.telerama.fr">
+    <display-name>SRF 1</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-59.png" />
+  </channel>
+  <channel id="C183.api.telerama.fr">
+    <display-name>RTS 2</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-183.png" />
+  </channel>
+  <channel id="C202.api.telerama.fr">
+    <display-name>RTS 1</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-202.png" />
+  </channel>
+  <programme start="20261214235500 +0100" channel="C59.api.telerama.fr" stop="20261215000500 +0100">
+    <title>Newsflash</title>
+    <desc lang="fr">Hier werden die Zuschauer in wenigen Minuten auf den neuesten Stand gebracht. In kompakter Form berichtet "Newsflash" über alle wichtigen Ereignisse des Tages, die kurz und prägnant zusammengefasst werden. Zudem bietet die Sendung eine Aussicht auf die Wetterlage der kommenden Tage, kurze Interviews sowie Hintergrundinformationen aus Politik, Wirtschaft, Gesellschaft und Sport.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/10/11/e8ecdcc34fb853d28e02e0a50546ca01d0a28220.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215000500 +0100" channel="C59.api.telerama.fr" stop="20261215014500 +0100">
+    <title>Barbarella</title>
+    <desc lang="fr">En l'an 40 000. Sur ordre du président de la Terre, la jeune Barbarella doit tenter de retrouver et d'arrêter le redoutable professeur Durand-Durand, qui vient de mettre au point une arme effroyable : le rayon positronique, aussi appelé "polyrayon 4", qui met en danger l'équilibre de l'amour universel...</desc>
+    <credits>
+      <director> Roger Vadim </director>
+      <actor>Jane Fonda</actor>
+      <actor>John Phillip Law</actor>
+      <actor>Ugo Tognazzi</actor>
+      <actor>Anita Pallenberg</actor>
+      <actor>Milo O'Shea</actor>
+      <actor>Marcel Marceau</actor>
+      <actor>Claude Dauphin</actor>
+      <actor>Véronique Vendell</actor>
+      <actor>Serge Marquand</actor>
+      <actor>Catherine Chevallier</actor>
+      <actor>Marie Therese Chevallier</actor>
+      <writer> Terry Southern</writer>
+      <writer>Roger Vadim</writer>
+      <writer>Claude Brulé </writer>
+    </credits>
+    <date> 1968 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">100</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/06/f43d436c81d04d218b7a417741c8c56a.jpg" />
+    <country lang="fr">France</country>
+    <country lang="fr">Italie</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215014500 +0100" channel="C59.api.telerama.fr" stop="20261215023500 +0100">
+    <title>1 gegen 100</title>
+    <desc lang="fr">Der 30-jährige Chemie-Student hat in der letzten Sendung 90% seiner Gegnerinnen und Gegner rausgespielt. Auf dem Konto stehen 17'750 Franken und der Walliser hat noch 2 Joker zur Verfügung.</desc>
+    <credits>
+      <presenter> Angélique Beldner </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/12/12/55b610b05e561da1e013d1311717dec16b90993f.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215023500 +0100" channel="C59.api.telerama.fr" stop="20261215025500 +0100">
+    <title>Mini Chuchi, dini Chuchi</title>
+    <desc lang="fr">Bastian, 42, eröffnet die neue Woche "Mini Chuchi, dini Chuchi" im Zürcher Kreis 3. Am liebsten mag der gebürtige Bündner Ravioli. Ein Sternen-Raviolo setzt er auch mit dem weihnächtlichen Motto "Alles als Stern" in Szene und kann seine Gäste mit einer speziellen Füllung überraschen.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1dec18868bb746149a52390fce9e667e.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215025500 +0100" channel="C59.api.telerama.fr" stop="20261215033000 +0100">
+    <title>ECO Talk</title>
+    <desc lang="fr">Der Glühwein ist teuer, die Gassen sind voll. Die Schweiz ist das Land der Weihnachtsmärkte. Macht sie das für die Veranstalter zur Goldgrube?</desc>
+    <credits>
+      <presenter> Andi Lüscher </presenter>
+    </credits>
+    <category lang="fr">interview</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/21/bf7ada5c5c644a4b9ffe41f75548c892.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215033000 +0100" channel="C59.api.telerama.fr" stop="20261215035500 +0100">
+    <title>So schmeckt die Schweiz</title>
+    <desc lang="fr">Saison:1 - Episode:16 - Immer, wenn das Feld an der Aare unter Wasser stand, machte Vater Gerber denselben Witz: "Wir könnten ja hier Reis anbauen!" Genau das machen jetzt seine fünf Söhne. Der Risottoreis ist ihre Passion. Dazu passt der Safran, der in ihrem Garten wächst, perfekt. Es ist klar, was es zum Zmittag gibt.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/46ea15f495774842948b4bebb5f8284e.jpg" />
+    <country lang="fr">Suisse</country>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215035500 +0100" channel="C59.api.telerama.fr" stop="20261215044500 +0100">
+    <title>Wir kaufen einen Bauernhof - Zwischen Idealismus und Realität</title>
+    <desc lang="fr">Viele Landwirte gehen in den nächsten Jahren in Pension, aber nicht alle Nachkommen haben Lust den Betrieb zu übernehmen. Dagegen suchen immer mehr junge Quereinsteiger nach Möglichkeiten, einen Hof zu übernehmen, weil sie an die regenerative Landwirtschaft glauben. Eine Langzeitbeobachtung.</desc>
+    <credits>
+      <director> Michèle Sauvain </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/6f4a137e9d714a2bae2c8b5adf309682.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215044500 +0100" channel="C59.api.telerama.fr" stop="20261215051500 +0100">
+    <title>Potzmusig</title>
+    <desc lang="fr">"Potzmusig"-Moderator Nicolas Senn blickt auf ein ereignisreiches Jahr zurück und lässt die schönsten und eindrücklichsten Momente noch einmal Revue passieren.</desc>
+    <credits>
+      <presenter> Nicolas Senn </presenter>
+    </credits>
+    <category lang="fr">varietes</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/05/27/5215a2f37ba64887851e7aa28c34eb8b.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215051500 +0100" channel="C59.api.telerama.fr" stop="20261215060000 +0100">
+    <title>Ding Dong : Montre-moi ta maison</title>
+    <desc lang="fr">A travers tous les cantons de Suisse, découverte et visites de maisons insolites et de leurs habitants, qui en expliquent l'histoire et la manière dont ils les habitent.</desc>
+    <credits>
+      <presenter> Viola Tami </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/8c9065d5b0464069bbc3cc86c3686607.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215060000 +0100" channel="C59.api.telerama.fr" stop="20261215063000 +0100">
+    <title>Puls</title>
+    <desc lang="fr">In der Klinik Hirslanden werden ätherische Öle ergänzend zur Behandlung eingesetzt. Die Aromatherapie kommt etwa bei Angst, Nervosität oder Übelkeit zum Einsatz und kann helfen, von Schmerzen abzulenken. Ziel ist es, das Wohlbefinden der Patienten zu stärken und so die Genesung zu unterstützen. Doch ätherische Öle enthalten hochkonzentrierte Wirkstoffe und können bei falscher Anwendung gesundheitliche Beschwerden auslösen.</desc>
+    <credits>
+      <presenter> Daniela Lager </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/b2455f3312f24d08bae8cdb4136a32e6.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215063000 +0100" channel="C59.api.telerama.fr" stop="20261215080000 +0100">
+    <title>News-Schlagzeilen</title>
+    <desc lang="fr">Betont sachlich und gebündelt wird in der Nachrichtensendung tagesaktuell über das Geschehen in aller Welt berichtet. Mit den wichtigsten Neuigkeiten aus Wirtschaft, Politik, Gesellschaft und Sport bleibt man stets auf dem Laufenden, was weltpolitische Vorgänge, die Finanzmärkte, Unglücke, Naturkatastrophen, Verbrechen, Jubiläen, Sportergebnisse oder sonstige relevante Dinge betrifft.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/06/10/dd1aa9a463194c7abf90bab9fbe6b33d.jpg" />
+    <country lang="fr">Suisse</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215080000 +0100" channel="C59.api.telerama.fr" stop="20261215090000 +0100">
+    <title>Wetterkanal</title>
+    <desc lang="fr">Ein Mix aus Kamerabildern von 36 Schweizer Wetterstationen, den Wetterprognosen für heute und morgen mit aktuellem Luftdruck und Windgeschwindigkeiten. Gegebenenfalls informiert die Sendung auch über Schnee- und Pistenverhältnisse. Dies alles wird akustisch unterlegt mit dem Radioprogramm von SRF 4.</desc>
+    <category lang="fr">meteo</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/03/12/7db86a24cfbc42258c821c0d1b3e920f.jpg" />
+    <country lang="fr">Suisse</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215090000 +0100" channel="C59.api.telerama.fr" stop="20261215093000 +0100">
+    <title>So schmeckt die Schweiz</title>
+    <desc lang="fr">Saison:1 - Episode:16 - Immer, wenn das Feld an der Aare unter Wasser stand, machte Vater Gerber denselben Witz: "Wir könnten ja hier Reis anbauen!" Genau das machen jetzt seine fünf Söhne. Der Risottoreis ist ihre Passion. Dazu passt der Safran, der in ihrem Garten wächst, perfekt. Es ist klar, was es zum Zmittag gibt.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/46ea15f495774842948b4bebb5f8284e.jpg" />
+    <country lang="fr">Suisse</country>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215093000 +0100" channel="C59.api.telerama.fr" stop="20261215101500 +0100">
+    <title>En toute amitié</title>
+    <desc lang="fr">Saison:26 - Episode:13 - Série hospitalière allemande sur les vies personnelles et professionnelles du personnel soignant de la clinique Sachsenklinik à Leipzig. L'intrigue est basée sur l'amitié entre les docteurs Roland Heilmann, Achim Kreutzer et Maia Dietz mais s'étend à plusieurs personnages récurrents et suit plusieurs histoires qui se croisent au fil des épisodes.</desc>
+    <credits>
+      <director>Michaela Zschiechow</director>
+      <actor>Paul Boche</actor>
+      <actor>Luan Gummich</actor>
+      <actor>Michael Raphael Klein</actor>
+      <actor>Aykut Kayacik</actor>
+      <actor>Thomas Rühmann</actor>
+      <actor>Andrea Kathrin Loewig</actor>
+      <actor>Bernhard Bettermann</actor>
+      <actor>Annett Renneberg</actor>
+      <actor>Thomas Koch</actor>
+      <actor>Julian Weigend</actor>
+      <actor>Arzu Bazman</actor>
+      <actor>Christina Petersen</actor>
+      <writer>Andreas Püschel</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/15/568824fffd744d7ba41f547fc5336d1c.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">25.12.</episode-num>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215101500 +0100" channel="C59.api.telerama.fr" stop="20261215110500 +0100">
+    <title>En toute amitié</title>
+    <desc lang="fr">Saison:26 - Episode:14 - Série hospitalière allemande sur les vies personnelles et professionnelles du personnel soignant de la clinique Sachsenklinik à Leipzig. L'intrigue est basée sur l'amitié entre les docteurs Roland Heilmann, Achim Kreutzer et Maia Dietz mais s'étend à plusieurs personnages récurrents et suit plusieurs histoires qui se croisent au fil des épisodes.</desc>
+    <credits>
+      <director>Michaela Zschiechow</director>
+      <actor>Philip Günsch</actor>
+      <actor>Greta Galisch de Palma</actor>
+      <actor>Romina Küper</actor>
+      <actor>Leslie-Vanessa Lill</actor>
+      <actor>Michael Raphael Klein</actor>
+      <actor>Thomas Rühmann</actor>
+      <actor>Andrea Kathrin Loewig</actor>
+      <actor>Bernhard Bettermann</actor>
+      <actor>Annett Renneberg</actor>
+      <actor>Thomas Koch</actor>
+      <actor>Julian Weigend</actor>
+      <actor>Arzu Bazman</actor>
+      <writer>Ulrike Barlow</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/15/0fd8b43d66be47bcba0ade7ca5fe9348.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">25.13.</episode-num>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215110500 +0100" channel="C59.api.telerama.fr" stop="20261215114500 +0100">
+    <title>ECO Talk</title>
+    <desc lang="fr">Der Glühwein ist teuer, die Gassen sind voll. Die Schweiz ist das Land der Weihnachtsmärkte. Macht sie das für die Veranstalter zur Goldgrube?</desc>
+    <credits>
+      <presenter> Andi Lüscher </presenter>
+    </credits>
+    <category lang="fr">interview</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/21/bf7ada5c5c644a4b9ffe41f75548c892.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215114500 +0100" channel="C59.api.telerama.fr" stop="20261215122500 +0100">
+    <title>Puls</title>
+    <desc lang="fr">In der Klinik Hirslanden werden ätherische Öle ergänzend zur Behandlung eingesetzt. Die Aromatherapie kommt etwa bei Angst, Nervosität oder Übelkeit zum Einsatz und kann helfen, von Schmerzen abzulenken. Ziel ist es, das Wohlbefinden der Patienten zu stärken und so die Genesung zu unterstützen. Doch ätherische Öle enthalten hochkonzentrierte Wirkstoffe und können bei falscher Anwendung gesundheitliche Beschwerden auslösen.</desc>
+    <credits>
+      <presenter> Daniela Lager </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/b2455f3312f24d08bae8cdb4136a32e6.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215122500 +0100" channel="C59.api.telerama.fr" stop="20261215124500 +0100">
+    <title>Mini Chuchi, dini Chuchi</title>
+    <desc lang="fr">Bastian, 42, eröffnet die neue Woche "Mini Chuchi, dini Chuchi" im Zürcher Kreis 3. Am liebsten mag der gebürtige Bündner Ravioli. Ein Sternen-Raviolo setzt er auch mit dem weihnächtlichen Motto "Alles als Stern" in Szene und kann seine Gäste mit einer speziellen Füllung überraschen.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1dec18868bb746149a52390fce9e667e.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215124500 +0100" channel="C59.api.telerama.fr" stop="20261215125000 +0100">
+    <title>Tagesschau kompakt</title>
+    <category lang="fr">meteo</category>
+    <length units="minutes">5</length>
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215125000 +0100" channel="C59.api.telerama.fr" stop="20261215130000 +0100">
+    <title>Meteo</title>
+    <desc lang="fr">In der Sendung "Meteo" wird das Publikum hinsichtlich der aktuellen Wetterlage informiert und Prognosen zeigen, mit welchen Entwicklungen man in den nächsten Tagen rechnen darf. In Zeiten, in denen das Wetter immer häufiger verrückt spielt, ist es gut, die Prognosen aufmerksam zu verfolgen, um im Falle einer aufziehenden Schlechtwetterfront rechtzeitig gewarnt zu sein.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1aba79d2bf064da2bdddf6a61f616e8f.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215130000 +0100" channel="C59.api.telerama.fr" stop="20261215133500 +0100">
+    <title>So schmeckt die Schweiz</title>
+    <desc lang="fr">Saison:1 - Episode:16 - Immer, wenn das Feld an der Aare unter Wasser stand, machte Vater Gerber denselben Witz: "Wir könnten ja hier Reis anbauen!" Genau das machen jetzt seine fünf Söhne. Der Risottoreis ist ihre Passion. Dazu passt der Safran, der in ihrem Garten wächst, perfekt. Es ist klar, was es zum Zmittag gibt.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/46ea15f495774842948b4bebb5f8284e.jpg" />
+    <country lang="fr">Suisse</country>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215133500 +0100" channel="C59.api.telerama.fr" stop="20261215143000 +0100">
+    <title>Echte Tierhelden</title>
+    <desc lang="fr">Saison:1 - Episode:5 - Im Kinderzoo Rapperswil haben Ruedi Keller und Céline Blaser einen Spezialeinsatz. Ein Zebra muss betäubt und verarztet werden. Die Zwillinge Stefanie und Janina Sutter vom Tiergnadenhof Kaisten schicken die beiden Ferkel Peggy und Page auf Entdeckungsreise. Bald sollen die Jungtiere mit dem Hausschwein Paula zusammenleben. Und im Berner Oberland beginnt im Frühling bei Verena Stauffer die Hochsaison: Sie betreut Jungvögel, die aus den Nestern gefallen sind.</desc>
+    <date>2020</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/03/10b5ff3cd6c74a16921698ae140e9da2.jpg" />
+    <country lang="fr">Suisse</country>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215143000 +0100" channel="C59.api.telerama.fr" stop="20261215152500 +0100">
+    <title>Familiensache</title>
+    <desc lang="fr">Saison:16 - Episode:1 - "SRF bi de Lüt - Familiensache" begleitet zum 13. Mal drei Familien und erzählt ihre Geschichten: Da sind zwei Papis auf dem Weg zu einem zweiten Kind, eine alleinerziehende Mutter mit ihrer Tochter und ihrem unheilbar kranken Sohn und eine Familie mit einem ungewöhnlichem Bio- und Tiergnadenhof.</desc>
+    <date>2020</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/01/e8953ca1487b4cf4abf13caad07d6086.jpg" />
+    <country lang="fr">Suisse</country>
+    <episode-num system="xmltv_ns">15.0.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215152500 +0100" channel="C59.api.telerama.fr" stop="20261215155500 +0100">
+    <title>gesundheitheute</title>
+    <desc lang="fr">Ein Herzproblem hoch über den Wolken - was passiert, wenn in einem Flugzeug plötzlich medizinische Hilfe nötig ist? Ein betroffener Passagier und die Flugbegleiterin, die ihn betreute, erzählen von ihren Erfahrungen. Zudem: Wie lassen sich Stürze im Alter verhindern?</desc>
+    <credits>
+      <presenter> Jeanne Fürst </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/21/fc1b9d59512746b0b0ba270141cf867f.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215155500 +0100" channel="C59.api.telerama.fr" stop="20261215173000 +0100">
+    <title>Inga Lindström: Das Flüstern der Pferde</title>
+    <desc lang="fr">Nach einem Unfall wird das Springpferd Rasmus verstört und unberechenbar. Seine Reiterin Linn sucht Hilfe bei der Pferdeflüsterin Karla, wo sie ihren Jugendschwarm Nils wiedertrifft. Dieser reist mit seinem Sohn Peppe und einem Foodtruck durch die Welt. Während sich zwischen Linn und Nils erneut Gefühle entwickeln, müssen beide ihre Lebenspläne überdenken und ihre wahren Wünsche erkennen.</desc>
+    <credits>
+      <director> Oliver Dieckmann </director>
+      <actor>Mitsou Jung</actor>
+      <actor>Frédéric Brossier</actor>
+      <actor>Asterios Rose</actor>
+      <actor>Therese Hämer</actor>
+      <actor>Moritz Bäckerling</actor>
+      <actor>Hardy Krüger jr.</actor>
+      <actor>Joy Grant</actor>
+      <actor>Kiara Fakhoury</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">95</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/961cfd05f7d94462b1bac4f6779a021d.jpg" />
+    <country lang="fr">Allemagne</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215173000 +0100" channel="C59.api.telerama.fr" stop="20261215174000 +0100">
+    <title>Guetnachtgschichtli</title>
+    <desc lang="fr">Chlini malt die Portraits von Kiri und Lou, während Winzig etwas sehr Nützliches erfindet.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/c869b80f4c524a179787b1bfbd7eaabe.jpg" />
+    <country lang="fr">Suisse</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215174000 +0100" channel="C59.api.telerama.fr" stop="20261215180000 +0100">
+    <title>Telesguard</title>
+    <desc lang="fr">Die Sendung zeigt die romanische Schweiz in ihrer ganzen Vielfalt und berichtet über aktuelle Ereignisse im politischen, wirtschaftlichen, kulturellen, sozialen und gesellschaftspolitischen Bereich.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">20</length>
+    <country lang="fr">Suisse</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215180000 +0100" channel="C59.api.telerama.fr" stop="20261215180500 +0100">
+    <title>Tagesschau kompakt</title>
+    <category lang="fr">meteo</category>
+    <length units="minutes">5</length>
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215180500 +0100" channel="C59.api.telerama.fr" stop="20261215181000 +0100">
+    <title>Meteo</title>
+    <desc lang="fr">In der Sendung "Meteo" wird das Publikum hinsichtlich der aktuellen Wetterlage informiert und Prognosen zeigen, mit welchen Entwicklungen man in den nächsten Tagen rechnen darf. In Zeiten, in denen das Wetter immer häufiger verrückt spielt, ist es gut, die Prognosen aufmerksam zu verfolgen, um im Falle einer aufziehenden Schlechtwetterfront rechtzeitig gewarnt zu sein.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/14/ef480571b04d4f14843a71c07777f519.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215181000 +0100" channel="C59.api.telerama.fr" stop="20261215182500 +0100">
+    <title>Mini Chuchi, dini Chuchi</title>
+    <desc lang="fr">Am zweiten Tag bei "Mini Chuchi, dini Chuchi" kocht Valeria aus Dübendorf ZH für ihre Gäste ein Menu, bei dem "Alles als Stern" daherkommen soll. Die 26-Jährige bewegt sich gerne im Wasser, vor allem beim Synchronschwimmen. Für ihr Gericht wählt Valeria unter anderem Okra als Sterne.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1dec18868bb746149a52390fce9e667e.jpg" />
+    <country lang="fr">Suisse</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215182500 +0100" channel="C59.api.telerama.fr" stop="20261215190000 +0100">
+    <title>So schmeckt die Schweiz</title>
+    <desc lang="fr">Saison:1 - Episode:17 - Mischa Hofer und Nadja Trachsel züchten die Rinderrasse Zebu für den Fleischverkauf. Um die Tiere weniger zu stressen, setzen sie auf Hoftötung, für beide jeweils ein emotionaler Moment. Zum Znacht servieren sie den Mitarbeitenden Verschiedenes aus Zebufleisch und anderen Zutaten vom Hof.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/46ea15f495774842948b4bebb5f8284e.jpg" />
+    <country lang="fr">Suisse</country>
+    <episode-num system="xmltv_ns">0.16.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215190000 +0100" channel="C59.api.telerama.fr" stop="20261215192500 +0100">
+    <title>Schweiz aktuell</title>
+    <desc lang="fr">Das Magazin berichtet täglich über die wichtigsten kantonalen, regionalen und kommunalen Themen und Ereignisse aus Politik und Gesellschaft. Die Schweiz wird in ihrer ganzen Vielfalt gezeigt.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">25</length>
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215192500 +0100" channel="C59.api.telerama.fr" stop="20261215193000 +0100">
+    <title>SRF Börse</title>
+    <desc lang="fr">"SRF Börse" berichtet über die täglichen Entwicklungen an der Schweizer Börse. Sie beobachtet und analysiert Trends und Perspektiven und holt dazu die Meinung von Konzernchefs und anderen wichtigen Entscheidungsträgern der Wirtschaft ein.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">5</length>
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215193000 +0100" channel="C59.api.telerama.fr" stop="20261215195500 +0100">
+    <title>Tagesschau</title>
+    <desc lang="fr">Die "Tagesschau" berichtet über Themen aus Politik, Wirtschaft, Kultur, Sport, Gesellschaft und Wissenschaft aus dem In- und Ausland.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/4d7536faf64b44bd9ae84a9116b9e665.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215195500 +0100" channel="C59.api.telerama.fr" stop="20261215200500 +0100">
+    <title>Meteo</title>
+    <desc lang="fr">In der Sendung "Meteo" wird das Publikum hinsichtlich der aktuellen Wetterlage informiert und Prognosen zeigen, mit welchen Entwicklungen man in den nächsten Tagen rechnen darf. In Zeiten, in denen das Wetter immer häufiger verrückt spielt, ist es gut, die Prognosen aufmerksam zu verfolgen, um im Falle einer aufziehenden Schlechtwetterfront rechtzeitig gewarnt zu sein.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1aba79d2bf064da2bdddf6a61f616e8f.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215200500 +0100" channel="C59.api.telerama.fr" stop="20261215211000 +0100">
+    <title>Die Chefin</title>
+    <desc lang="fr">Saison:17 - Episode:2 - Série policière allemande basée sur les défis que doit relever au quotidien Vera Lanz, inspecteur en chef de la brigade homicide de Munich, mais aussi veuve et mère d'une fille, Zoe. Si elle remplit ses fonctions à merveille, sa vie personnelle se complique lorsqu'elle entreprend une liaison avec Marc, avocat d'Etat marié, s'attirant les foudres de sa fille et de l'ancien partenaire de son mari.</desc>
+    <credits>
+      <director>Andreas Senn</director>
+      <actor>Katharina Böhm</actor>
+      <actor>Jürgen Tonkel</actor>
+      <actor>Jonathan Hutter</actor>
+      <actor>Sophie Rogall</actor>
+      <actor>Adrián Castilla</actor>
+      <actor>Sophie Paasch</actor>
+      <actor>Jenny Kittmann</actor>
+      <actor>Julia Urban</actor>
+      <actor>Christian Heiner Wolf</actor>
+      <actor>Tatja Seibt</actor>
+      <actor>Anna Gesa-Raija Lappe</actor>
+      <writer>Mike Viebrock</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/68f85a12d4d343a99474c4a7c3c7744e.jpg" />
+    <country lang="fr">Allemagne</country>
+    <episode-num system="xmltv_ns">16.1.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215211000 +0100" channel="C59.api.telerama.fr" stop="20261215215000 +0100">
+    <title>Kassensturz</title>
+    <desc lang="fr">Als das Magazin über Konsum, Geld und Arbeit am 4. Januar 1974 erstmals über die Schweizer Bildschirme flimmerte, waren sich die Kritiker einig: Die Sendung hält sich nicht lange. Doch sie entwickelte sich zum Renner. Es werden Fakten geliefert und Meinungen eingeholt. Führende Leute aus der Wirtschaft äußern sich zu Themen, die gerade besondere Brisanz in sich bergen.</desc>
+    <credits>
+      <presenter> Bettina Ramseier </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/08/d3d5899f9c124f708123a3e018dcc0d3.jpg" />
+    <country lang="fr">Suisse</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215215000 +0100" channel="C59.api.telerama.fr" stop="20261215221500 +0100">
+    <title>10vor10</title>
+    <desc lang="fr">In den Nachrichten wird täglich vom aktuellen Geschehen in der Schweiz und rund um den Globus berichtet. Mit den wichtigsten Neuigkeiten aus Wirtschaft, Politik, Gesellschaft und Sport bleibt das Publikum stets auf dem Laufenden, was welt- oder lokalpolitische Vorgänge, die Finanzmärkte, Unglücke, Katastrophen, Jubiläen oder Neuigkeiten aus der vielfältigen Welt des Sports betrifft.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/11/13/d41425896c2a4d2ea232d21778b599d5.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215221500 +0100" channel="C59.api.telerama.fr" stop="20261215223000 +0100">
+    <title>Meteo</title>
+    <desc lang="fr">In der Sendung "Meteo" wird das Publikum hinsichtlich der aktuellen Wetterlage informiert und Prognosen zeigen, mit welchen Entwicklungen man in den nächsten Tagen rechnen darf. In Zeiten, in denen das Wetter immer häufiger verrückt spielt, ist es gut, die Prognosen aufmerksam zu verfolgen, um im Falle einer aufziehenden Schlechtwetterfront rechtzeitig gewarnt zu sein.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1aba79d2bf064da2bdddf6a61f616e8f.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215223000 +0100" channel="C59.api.telerama.fr" stop="20261215234000 +0100">
+    <title>Club</title>
+    <desc lang="fr">Der "Club" ist die prominente Diskussionssendung des Schweizer Radio und Fernsehens. Es werden Themen aus den unterschiedlichsten Lebensbereichen diskutiert. Interessante Gäste mit ihren authentischen Geschichten und ihrem Fachwissen prägen das Gesicht der Sendung.</desc>
+    <credits>
+      <presenter> Barbara Lüthi </presenter>
+    </credits>
+    <category lang="fr">debat</category>
+    <length units="minutes">70</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/198ce689d36a47f2969b8b5c48ec6169.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215234000 +0100" channel="C59.api.telerama.fr" stop="20261215235000 +0100">
+    <title>Newsflash</title>
+    <desc lang="fr">Hier werden die Zuschauer in wenigen Minuten auf den neuesten Stand gebracht. In kompakter Form berichtet "Newsflash" über alle wichtigen Ereignisse des Tages, die kurz und prägnant zusammengefasst werden. Zudem bietet die Sendung eine Aussicht auf die Wetterlage der kommenden Tage, kurze Interviews sowie Hintergrundinformationen aus Politik, Wirtschaft, Gesellschaft und Sport.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/10/11/e8ecdcc34fb853d28e02e0a50546ca01d0a28220.jpg" />
+    <country lang="fr">Suisse</country>
+    <audio>
+      <stereo>dolby</stereo>
+    </audio>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215235000 +0100" channel="C59.api.telerama.fr" stop="20261216025500 +0100">
+    <title>Drive My Car</title>
+    <desc lang="fr">Acteur et metteur en scène réputé, Yusuke est choisi pour diriger un festival de théâtre. Misaki, une jeune femme timide et discrète, se charge des trajets de l'artiste, et l'emmène tous les jours de son domicile jusqu'à son lieu de travail. Au fil des échanges, les sujets se font de plus en plus sensibles et intimes. Deux ans après le décès de son épouse, Yusuke éprouve pour la première fois une envie de communiquer et de s'ouvrir, séduit par l'éloquence de Misaki. Poursuivant leurs discussions, les deux finissent par faire ressurgir les démons du passé, et s'apercevoir que plusieurs détails ont pu finalement leur échapper...</desc>
+    <credits>
+      <director> Ryûsuke Hamaguchi </director>
+      <actor>Hidetoshi Nishijima</actor>
+      <actor>Tôko Miura</actor>
+      <actor>Masaki Okada</actor>
+      <actor>Reika Kirishima</actor>
+      <actor>Yoo-rim Park</actor>
+      <actor>Dae-Young Jin</actor>
+      <actor>Perry Dizon</actor>
+      <actor>Sonia Yuan</actor>
+      <actor>Satoko Abe</actor>
+      <actor>Ahn Hwitae</actor>
+      <actor>Hiroko Matsuda</actor>
+      <actor>Toshiaki Inomata</actor>
+      <writer> Ryûsuke Hamaguchi</writer>
+      <writer>Takamasa Oe </writer>
+    </credits>
+    <date> 2021 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">185</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/25/d1701a4f99ad4b0e99a467de66a17f18.jpg" />
+    <country lang="fr">Japon</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214231000 +0100" channel="C183.api.telerama.fr" stop="20261215002500 +0100">
+    <title>Le Retour du grand blond</title>
+    <desc lang="fr">Le capitaine Cambrai, des services de renseignements, reste persuadé que le colonel Toulouse s'est servi d'un innocent violoniste, François Perrin, alias le "Grand Blond", pour supprimer sans autre forme de procès son adjoint, Milan. Afin d'étayer son dossier d'accusation, Cambrai entreprend de prouver que ce brave citoyen, délicieusement distrait, ne fait pas et n'a jamais fait partie des services secrets. Averti, Toulouse n'a plus qu'une seule ressource : liquider le Grand Blond après l'avoir fait passer pour un James Bond "made in France". Mais l'affable musicien a déjà démontré qu'il était plus résistant qu'il n'y paraissait...</desc>
+    <credits>
+      <director> Yves Robert </director>
+      <actor>Pierre Richard</actor>
+      <actor>Mireille Darc</actor>
+      <actor>Jean Rochefort</actor>
+      <actor>Michel Duchaussoy</actor>
+      <actor>Jean Carmet</actor>
+      <actor>Paul Le Person</actor>
+      <actor>Colette Castel</actor>
+      <actor>Jean Bouise</actor>
+      <actor>Henri Guybet</actor>
+      <actor>Hervé Sand</actor>
+      <actor>Yves Robert</actor>
+      <actor>Xavier Gélin</actor>
+      <writer> Yves Robert</writer>
+      <writer>Francis Veber </writer>
+    </credits>
+    <category lang="fr">film</category>
+    <length units="minutes">75</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/21/56e3f69dbae9465693e81be5d7afdc4a.jpg" />
+    <country lang="fr">France</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>1/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215002500 +0100" channel="C183.api.telerama.fr" stop="20261215004000 +0100">
+    <title>Couleurs locales</title>
+    <desc lang="fr">Couleurs locales, c'est toute l'actualité locale en Suisse romande présentée sur le terrain. Un magazine d'information de proximité qui part chaque soir à la découverte des lieux et des gens qui font l'actualité dans les régions.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/57ca7fa9ec0e4d60952f23fe78cd4131.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215004000 +0100" channel="C183.api.telerama.fr" stop="20261215055500 +0100">
+    <title>Le 19h30</title>
+    <desc lang="fr">Téléjournal de la rédaction de la RTS qui présente l'actualité en Suisse et dans le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">315</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/c1fdcd1acc5a455cbdbe6d66fe5b2dea.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215055500 +0100" channel="C183.api.telerama.fr" stop="20261215070000 +0100">
+    <title>RTS Info</title>
+    <desc lang="fr">Boucle d'information vidéo composée des principaux rendez-vous d'actualité et de sport de la radio, de la télévision et du multimédia de la RTS. Outre les 3 journaux quotidiens, RTS Info en continu intégrera des éléments de Mise au Point, de Toutes Taxes Comprises, des émissions de sport ainsi que d'autres magazines de la RTS.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/09/fd080c6b1dac567328f4d2c0cf0dde9fa63563a7.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215055500 +0100" channel="C183.api.telerama.fr" stop="20261215070000 +0100">
+    <title>RTS Info</title>
+    <desc lang="fr">Boucle d'information vidéo composée des principaux rendez-vous d'actualité et de sport de la radio, de la télévision et du multimédia de la RTS. Outre les 3 journaux quotidiens, RTS Info en continu intégrera des éléments de Mise au Point, de Toutes Taxes Comprises, des émissions de sport ainsi que d'autres magazines de la RTS.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/09/fd080c6b1dac567328f4d2c0cf0dde9fa63563a7.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215070000 +0100" channel="C183.api.telerama.fr" stop="20261215080000 +0100">
+    <title>7h-8h de La Première</title>
+    <desc lang="fr">La Matinale de La Première en vidéo.</desc>
+    <category lang="fr">journal</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/01/01/c21e7942593158c23110b8d6a56e9b9a59e9d644_21145A8532E6B3A7BB26EDE628C84D4F.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215080000 +0100" channel="C183.api.telerama.fr" stop="20261215083000 +0100">
+    <title>Suisse en scène</title>
+    <desc lang="fr">Dans sa Colombie natale, Oscar Chacòn voulait être footballeur. C'est pourtant la danse qui le rattrapera et fera de lui le danseur principal du prestigieux Ballet Béjart Lausanne, imposant sa présence, qualifiée souvent de féline, instinctive, fruit d'un savant équilibre entre maîtrise et abandon...</desc>
+    <credits>
+      <presenter> Michel Cerutti </presenter>
+    </credits>
+    <category lang="fr">talk-show</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/a6f06ef6608f43fba2d6c4e584c454d3.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215083000 +0100" channel="C183.api.telerama.fr" stop="20261215090000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215090000 +0100" channel="C183.api.telerama.fr" stop="20261215100000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215100000 +0100" channel="C183.api.telerama.fr" stop="20261215110000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215110000 +0100" channel="C183.api.telerama.fr" stop="20261215120000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215120000 +0100" channel="C183.api.telerama.fr" stop="20261215123000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215123000 +0100" channel="C183.api.telerama.fr" stop="20261215124000 +0100">
+    <title>RTS Info</title>
+    <desc lang="fr">Boucle d'information vidéo composée des principaux rendez-vous d'actualité et de sport de la radio, de la télévision et du multimédia de la RTS. Outre les 3 journaux quotidiens, RTS Info en continu intégrera des éléments de Mise au Point, de Toutes Taxes Comprises, des émissions de sport ainsi que d'autres magazines de la RTS.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/09/fd080c6b1dac567328f4d2c0cf0dde9fa63563a7.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215124000 +0100" channel="C183.api.telerama.fr" stop="20261215130000 +0100">
+    <title>Couleurs locales</title>
+    <desc lang="fr">Couleurs locales, c'est toute l'actualité locale en Suisse romande présentée sur le terrain. Un magazine d'information de proximité qui part chaque soir à la découverte des lieux et des gens qui font l'actualité dans les régions.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/57ca7fa9ec0e4d60952f23fe78cd4131.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215130000 +0100" channel="C183.api.telerama.fr" stop="20261215140000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215140000 +0100" channel="C183.api.telerama.fr" stop="20261215150000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215150000 +0100" channel="C183.api.telerama.fr" stop="20261215160000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215160000 +0100" channel="C183.api.telerama.fr" stop="20261215170000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215170000 +0100" channel="C183.api.telerama.fr" stop="20261215180000 +0100">
+    <title>Coeur à coeur</title>
+    <credits>
+      <presenter> Tania Chytil </presenter>
+    </credits>
+    <category lang="fr">emission-speciale</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215180000 +0100" channel="C183.api.telerama.fr" stop="20261215190500 +0100">
+    <title>Forum</title>
+    <desc lang="fr">Magazine de décryptage, de débat et d'échange d'idées : l'actualité du jour, le grand débat d'approfondissement et la séquence initiative citoyenne.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/842be0163b7b44e8994151f507376cc2.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215190500 +0100" channel="C183.api.telerama.fr" stop="20261215193000 +0100">
+    <title>RTS Info</title>
+    <desc lang="fr">Boucle d'information vidéo composée des principaux rendez-vous d'actualité et de sport de la radio, de la télévision et du multimédia de la RTS. Outre les 3 journaux quotidiens, RTS Info en continu intégrera des éléments de Mise au Point, de Toutes Taxes Comprises, des émissions de sport ainsi que d'autres magazines de la RTS.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/09/fd080c6b1dac567328f4d2c0cf0dde9fa63563a7.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215193000 +0100" channel="C183.api.telerama.fr" stop="20261215195500 +0100">
+    <title>Le 19h30</title>
+    <desc lang="fr">Téléjournal de la rédaction de la RTS qui présente l'actualité en Suisse et dans le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/c1fdcd1acc5a455cbdbe6d66fe5b2dea.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215195500 +0100" channel="C183.api.telerama.fr" stop="20261215200500 +0100">
+    <title>PMU</title>
+    <desc lang="fr">Les derniers résultats des paris sportifs et hippiques du PMU.</desc>
+    <category lang="fr">hippisme</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/be6f4a2660e545868a3bda0398bc3292.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215200500 +0100" channel="C183.api.telerama.fr" stop="20261215210000 +0100">
+    <title>Des trains pas comme les autres</title>
+    <desc lang="fr">Saison:14 - Episode:1 - Philippe Gougler débute sa découverte de San Francisco par les emblématiques "cable cars", ces tramways qui grimpent les collines escarpées de la ville, offrant des vues panoramiques. Il découvre aussi d'autres moyens plus modernes de se déplacer, comme les voitures autonomes, des véhicules sans conducteur qui naviguent dans les rues de San Francisco. Philippe monte ensuite à bord du Coastal Starlight, une ligne mythique offrant des vues spectaculaires de la côte californienne jusqu'à Santa Barbara. Le voyage du globe-trotteur continue à San Francisco avec le Golden Gate Bridge, symbole de la ville. Enfin, il traverse les majestueuses forêts de séquoias géants en train à vapeur.</desc>
+    <credits>
+      <director>François Gall</director>
+      <director>Bernard d'Abrigeon</director>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/05/4fb2fae2cf7748fdafbf41e6314e5378.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">13.0.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215201000 +0100" channel="C183.api.telerama.fr" stop="20261215211500 +0100">
+    <title>Epreuve d'Arosa</title>
+    <desc lang="fr">Après Val Thorens, direction Arosa pour la 2e étape de la saison de coupe du monde de ski cross. Le Canadien Reece Howden et la Norvégienne Sandra Näslund, vainqueurs du classement général la saison dernière, remettent leur titre en jeu.</desc>
+    <credits>
+      <commentator> Cédric Moret </commentator>
+    </credits>
+    <category lang="fr">emission-sportive</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/03/d93a260e187544af87510309c5b7452c.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215210000 +0100" channel="C183.api.telerama.fr" stop="20261215223500 +0100">
+    <title>Open Season</title>
+    <desc lang="fr">Alexandre Maier est directeur financier de l'entreprise Walser, fabriquant suisse de pièces automobiles. Consciencieux et perfectionniste, il s'investit totalement pour son entreprise, jusqu'à négliger sa famille. Un jour, Hans-Werner Brockmann, cadre de Walser, est nommé à la tête de la compagnie. Débute alors une lutte de pouvoir entre Maier et Brockmann, qui culmine lors d'une introduction en bourse ratée. Maier est désigné responsable de cet échec.</desc>
+    <credits>
+      <director> Sabine Boss </director>
+      <actor>Stefan Kurt</actor>
+      <actor>Ulrich Tukur</actor>
+      <actor>Sarah Viktoria Frick</actor>
+      <actor>Pierre Siegenthaler</actor>
+      <actor>Therese Affolter</actor>
+      <actor>Anna Tenta</actor>
+      <actor>Roland Bonjour</actor>
+      <actor>Mike Müller</actor>
+      <actor>Sean Douglas</actor>
+      <actor>Werner Biermeier</actor>
+      <actor>Diane DelaCroix</actor>
+      <actor>Anita Dietz</actor>
+      <writer> Simone Schmid</writer>
+      <writer>Norbert Maass</writer>
+      <writer>Sabine Boss </writer>
+    </credits>
+    <category lang="fr">film</category>
+    <length units="minutes">95</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/01/11/2df9d196dfaf96b236d0f0fc84a2ba216a3ecbba.jpg" />
+    <country lang="fr">Suisse</country>
+    <country lang="fr">Luxembourg</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215223500 +0100" channel="C183.api.telerama.fr" stop="20261215224000 +0100">
+    <title>Zap RTS Sport</title>
+    <desc lang="fr">Les informations sportives en images, les résultats et les moments forts des principales rencontres du week-end.</desc>
+    <category lang="fr">magazine-sportif</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/90b89fa4c059474b97ab9b0ed11e4dd3.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215224000 +0100" channel="C183.api.telerama.fr" stop="20261216002000 +0100">
+    <title>Mi iubita mon amour</title>
+    <desc lang="fr">Alors que la date de son mariage approche à grands pas, Jeanne décide d'embarquer quelques amies proches pour aller fêter son enterrement de vie de jeune fille en Roumanie. A peine arrivé sur place, le groupe fait face à une rencontre inopportune qui les amène à partager leur séjour parmi des membres de la communauté rom locale. Au départ complètement abasourdie, Jeanne ne tarde pas à se découvrir des atomes crochus avec Nino, un jeune homme qui partage son quotidien entre France et Roumanie, au gré du vent et, surtout, de ses finances. L'alchimie prend si rapidement que cette dernière finit par douter de toutes ses certitudes...</desc>
+    <credits>
+      <director> Noémie Merlant </director>
+      <actor>Gimi-Nicole Covaci</actor>
+      <actor>Noémie Merlant</actor>
+      <actor>Sanda Codreanu</actor>
+      <actor>Clara Lama-Schmit</actor>
+      <actor>Alexia Lefaix</actor>
+      <actor>Kita Covaci</actor>
+      <actor>Jean Covaci</actor>
+      <actor>Giani Covaci</actor>
+      <actor>Wallerand Denormandie</actor>
+      <writer> Gimi-Nicole Covaci</writer>
+      <writer>Noémie Merlant </writer>
+    </credits>
+    <date> 2022 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">100</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/e5467d23c33c4dc68edffe87df68d137.jpg" />
+    <country lang="fr">France</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214235500 +0100" channel="C202.api.telerama.fr" stop="20261215005000 +0100">
+    <title>The Offer</title>
+    <desc lang="fr">Saison:1 - Episode:10 - Les critiques du "Parrain" s'enflamment et le film bat tous les records. Un drame se déroule à la 45e cérémonie des Oscars. Al Ruddy se tourne vers l'avenir et son prochain projet.</desc>
+    <credits>
+      <director>Adam Arkin</director>
+      <actor>Miles Teller</actor>
+      <actor>Matthew Goode</actor>
+      <actor>Dan Fogler</actor>
+      <actor>Burn Gorman</actor>
+      <actor>Colin Hanks</actor>
+      <actor>Giovanni Ribisi</actor>
+      <actor>Juno Temple</actor>
+      <actor>Patrick Gallo</actor>
+      <actor>Annie Funke</actor>
+      <actor>Meredith Garretson</actor>
+      <actor>Brandon Sklenar</actor>
+      <actor>Josh Zuckerman</actor>
+      <writer>Nikki Toscano</writer>
+      <writer>Russell Rothberg</writer>
+      <writer>Michael Tolkin</writer>
+    </credits>
+    <date>2022</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/ee3a5064be6b4283950589803e77cea1.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215005000 +0100" channel="C202.api.telerama.fr" stop="20261215013500 +0100">
+    <title>Lucky Hank</title>
+    <desc lang="fr">Saison:1 - Episode:8 - Pope, le président de l'université, exige de Hank qu'il fasse des coupes budgétaires dans son département, mais celui-ci ne parvient pas à décider qui il va licencier. Julie est de retour chez ses parents, et Russell tente de la reconquérir. Mais il n'est pas au bout de ses peines pour espérer effacer le courroux de son épouse. Pour sa part, Lily se fait à sa nouvelle vie à New York...</desc>
+    <credits>
+      <director>Nicole Holofcener</director>
+      <actor>Bob Odenkirk</actor>
+      <actor>Mireille Enos</actor>
+      <actor>Cedric Yarbrough</actor>
+      <actor>Diedrich Bader</actor>
+      <actor>Suzanne Cryer</actor>
+      <actor>Olivia Welch</actor>
+      <actor>Sara Amini</actor>
+      <actor>Catherine Keener</actor>
+      <actor>Kyle MacLachlan</actor>
+      <actor>Tom Bower</actor>
+      <actor>Nancy Robertson</actor>
+      <actor>Arthur Keng</actor>
+      <writer>Paul Lieberstein</writer>
+      <writer>Aaron Zelman</writer>
+      <writer>Jasmine Pierce</writer>
+      <writer>Richard Russo</writer>
+      <writer>Ben Philippe</writer>
+      <writer>Jean Kyoung Frazier</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/07/b76f8e090eb1451f82c5522b4b7e5da1.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215013500 +0100" channel="C202.api.telerama.fr" stop="20261215020000 +0100">
+    <title>Géopolitis</title>
+    <desc lang="fr">On savait l'Espace terrain de conquête, aujourd'hui l'enjeu est devenu hautement stratégique. Les satellites conditionnent la conduite des opérations militaires et de nombreuses puissances ont créé des commandements de l'Espace.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/6ae35fa4646845668296f4589c6e984b.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215020000 +0100" channel="C202.api.telerama.fr" stop="20261215021800 +0100">
+    <title>Couleurs locales</title>
+    <desc lang="fr">Couleurs locales, c'est toute l'actualité locale en Suisse romande présentée sur le terrain. Un magazine d'information de proximité qui part chaque soir à la découverte des lieux et des gens qui font l'actualité dans les régions.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">18</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/57ca7fa9ec0e4d60952f23fe78cd4131.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215021800 +0100" channel="C202.api.telerama.fr" stop="20261215021900 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Quel temps fera-t-il demain en Suisse ? Des informations météorologiques d'une grande exactitude pour toute la Suisse en général et pour la Romandie en particulier.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/25/a23b0df4215247ce93aca6b2ec1a408a.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215021900 +0100" channel="C202.api.telerama.fr" stop="20261215053000 +0100">
+    <title>Le 19h30</title>
+    <desc lang="fr">Téléjournal de la rédaction de la RTS qui présente l'actualité en Suisse et dans le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">191</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/c1fdcd1acc5a455cbdbe6d66fe5b2dea.jpg" />
+    <country lang="fr">Suisse</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215053000 +0100" channel="C202.api.telerama.fr" stop="20261215060000 +0100">
+    <title>La Suisse vue du ciel</title>
+    <desc lang="fr">Une série documentaire qui part à la découverte de la Suisse vue du ciel.</desc>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/27d0ca2f1d0f4fb6a20dbe0c8fabf0f4.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215060000 +0100" channel="C202.api.telerama.fr" stop="20261215060500 +0100">
+    <title>Pompon Ours</title>
+    <desc lang="fr">Saison:2 - Episode:28 - Alors qu'il rejoint ses amis pour jouer, Pompon se met à douter : et si son papa, parti sur la colline pour réparer l'éolienne, disparaissait dans le brouillard ?</desc>
+    <credits>
+      <director>Matthieu Gaillard</director>
+      <writer>Thierry Gaudin</writer>
+      <writer>Christelle Rosset</writer>
+      <writer>Benjamin Chaud</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/10/be38de7650d64e6f8f514584c277c514.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">1.27.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215060500 +0100" channel="C202.api.telerama.fr" stop="20261215061000 +0100">
+    <title>Pompon Ours</title>
+    <desc lang="fr">Saison:2 - Episode:29 - Linette part en excursion pour quelques jours. Pour rassurer Pompon, elle lui confie un foulard avec son odeur. Pompon en fait une cape de super héros.</desc>
+    <credits>
+      <director>Matthieu Gaillard</director>
+      <writer>Thierry Gaudin</writer>
+      <writer>Christelle Rosset</writer>
+      <writer>Benjamin Chaud</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/17/3412e06c8a374594a35654256b77a42f.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">1.28.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215061000 +0100" channel="C202.api.telerama.fr" stop="20261215062000 +0100">
+    <title>Pompon Ours</title>
+    <desc lang="fr">Saison:2 - Episode:30 - Pompon avait prévu de jouer aux pirates avec Rita, mais une tempête éclate. Il se lance dans un jeu d'aventure dans sa tanière, avec ses parents comme partenaires.</desc>
+    <credits>
+      <director>Matthieu Gaillard</director>
+      <writer>Thierry Gaudin</writer>
+      <writer>Christelle Rosset</writer>
+      <writer>Benjamin Chaud</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/17/347519d869b947f1af53ddc7a219c8be.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">1.29.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215062000 +0100" channel="C202.api.telerama.fr" stop="20261215063000 +0100">
+    <title>Migali</title>
+    <desc lang="fr">Les élèves sont si insupportables que Flamberge craque, victime d'un épuisement professionnel. Il est aussitôt remplacé par Scrutine, qui impose à la classe une méthode pédagogique régressive. Migali, Gredin et Lucile font tout pour que Flamberge reprenne sa place. Pas facile car l'intendant a décidé d'embrasser la carrière de chauve-pouliste ! Cependant, le Trio compte bien prouver à Flamberge qu'il est essentiel pour l'Académie et bien mieux que Scrutine...</desc>
+    <credits>
+      <director>Cédric Frémeaux</director>
+      <writer>Max Mamoud</writer>
+      <writer>Georges Tzanos</writer>
+      <writer>Cyril Deydier</writer>
+      <writer>Alexandre Arlène</writer>
+      <writer>Fabien öckto Lambert</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/09/c9f69d6689d64e9e8ca3c86d651384c0.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215063000 +0100" channel="C202.api.telerama.fr" stop="20261215064000 +0100">
+    <title>Migali</title>
+    <desc lang="fr">Saison:1 - Episode:32 - Migali dessine une caricature moqueuse du Magistral qui finit accidentellement dans le cahier de Lucile. Avec ses amis elle tente de récupérer le dessin.</desc>
+    <credits>
+      <director>Cédric Frémeaux</director>
+      <writer>Max Mamoud</writer>
+      <writer>Georges Tzanos</writer>
+      <writer>Cyril Deydier</writer>
+      <writer>Alexandre Arlène</writer>
+      <writer>Fabien öckto Lambert</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/18/20fdb6965f89461b8fe3dae8b3f32712.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.31.</episode-num>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215064000 +0100" channel="C202.api.telerama.fr" stop="20261215065000 +0100">
+    <title>Migali</title>
+    <desc lang="fr">Saison:1 - Episode:34 - Migali veut marquer l'histoire de l'Académie en publiant un journal sensationnel, mais ses articles exagérés déclenchent une série de catastrophes.</desc>
+    <credits>
+      <director>Cédric Frémeaux</director>
+      <writer>Max Mamoud</writer>
+      <writer>Georges Tzanos</writer>
+      <writer>Cyril Deydier</writer>
+      <writer>Alexandre Arlène</writer>
+      <writer>Fabien öckto Lambert</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/21/4e16ffdb70fa4750a64acdf892ba03f0.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.33.</episode-num>
+    <previously-shown />
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215065000 +0100" channel="C202.api.telerama.fr" stop="20261215070000 +0100">
+    <title>La famille Weasy</title>
+    <desc lang="fr">Saison:1 - Episode:34 - Pour avoir la paix, les canettes décident d'utiliser un système permettant de transférer la conscience de Weasy dans le corps d'un autre animal, un escargot.</desc>
+    <credits>
+      <director>Chris Drew</director>
+      <actor>Fanny Bloc</actor>
+      <actor>Jérémy Prévost</actor>
+      <writer>Josselin Charier</writer>
+      <writer>Arthur Moncla</writer>
+      <writer>Victor-Emmanuel Moulin</writer>
+      <writer>Erwan Nosal</writer>
+      <writer>Antoine Rodelet</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/18/6de848b5c1fb4fda99833e31fca92b8e.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.33.</episode-num>
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215070000 +0100" channel="C202.api.telerama.fr" stop="20261215070500 +0100">
+    <title>La famille Weasy</title>
+    <desc lang="fr">Saison:1 - Episode:35 - Weasy a pris l'habitude de grignoter des popcorns machinalement tout en regardant une vidéo. Il ne se rend pas compte qu'il prive ainsi les filles de leur petit déjeuner.</desc>
+    <credits>
+      <director>Victor Moulin</director>
+      <director>Arthur Moncla</director>
+      <director>Chris Drew</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/08/c8993935d00448069c8345b9e60b6bf2.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.34.</episode-num>
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215070500 +0100" channel="C202.api.telerama.fr" stop="20261215071500 +0100">
+    <title>La famille Weasy</title>
+    <desc lang="fr">Saison:1 - Episode:36 - Weasy et les filles s'affrontent sur une borne d'arcade d'un jeu vidéo de danse. Le Tamia met un terme à leur rivalité en faisant le meilleur score au jeu.</desc>
+    <credits>
+      <director>Chris Drew</director>
+      <actor>Jérémy Prévost</actor>
+      <actor>Fanny Bloc</actor>
+      <actor>Magali Rosenzweig</actor>
+      <writer>Cédric Lachenaud</writer>
+      <writer>Victor-Emmanuel Moulin</writer>
+      <writer>Erwan Nosal</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/18/6de848b5c1fb4fda99833e31fca92b8e.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.35.</episode-num>
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215071500 +0100" channel="C202.api.telerama.fr" stop="20261215073500 +0100">
+    <title>Les aventures fantastiques de Sacré Coeur</title>
+    <desc lang="fr">Saison:1 - Episode:17 - Lorsqu'Abigail se rend dans les catacombes, Lison la suit. Paniqués de voir une "vivante" chez eux, les fantômes prennent la fuite et se dispersent dans Paris.</desc>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/28/a595475b91b94c11af87aa0c11db301b.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.16.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215073500 +0100" channel="C202.api.telerama.fr" stop="20261215080000 +0100">
+    <title>Les aventures fantastiques de Sacré Coeur</title>
+    <desc lang="fr">Saison:1 - Episode:18 - Aujourd'hui, Sacré-Coeur et Abigail vont assister à l'atterrissage de la célèbre Gaby Jane Marlow, la première jeune femme à piloter un ballon dirigeable.</desc>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/28/310e38424d124b73ac60bef4018a68e5.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.17.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215080000 +0100" channel="C202.api.telerama.fr" stop="20261215082000 +0100">
+    <title>Bienvenue chez les Casagrandes</title>
+    <desc lang="fr">Saison:2 - Episode:4 - Ronnie Anne est pressée de vivre un Noël parfait, mais les visites impromptues des voisins retardent la Nochebuena de ses rêves.</desc>
+    <credits>
+      <director>Mike Nordstrom</director>
+      <director>Miguel Puga</director>
+      <writer>Michael Molina</writer>
+      <writer>Rebeca B. Delgado</writer>
+      <writer>Alejandro Bien-Willner</writer>
+      <writer>Rosemary Contreras</writer>
+      <writer>Alec Schwimmer</writer>
+      <writer>Chris Savino</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">dessin-anime</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/04/2b4922d0cc9246079e3352f8cd3f5cd7.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215082000 +0100" channel="C202.api.telerama.fr" stop="20261215083000 +0100">
+    <title>Oscar &amp; Malika, toujours en retard</title>
+    <desc lang="fr">Saison:3 - Episode:49 - Oscar a oublié son carnet de correspondance sur la table en partant à l'école, et sa mère Alice y découvre tous les mots de retard accumulés.</desc>
+    <credits>
+      <director>Jérémy Guiter</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/23/1199dab5a0424cd9b16a3aad0701bda6.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">2.48.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215083000 +0100" channel="C202.api.telerama.fr" stop="20261215084000 +0100">
+    <title>Oscar &amp; Malika, toujours en retard</title>
+    <desc lang="fr">Saison:3 - Episode:45 - Oscar et Malika rejoignent Winfred à l'école des vampires. Leur ami n'est pas comme d'habitude : il doit suivre un stage pour ne plus ressentir d'émotions.</desc>
+    <credits>
+      <director>Jérémy Guiter</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/23/1199dab5a0424cd9b16a3aad0701bda6.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">2.44.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215084000 +0100" channel="C202.api.telerama.fr" stop="20261215085500 +0100">
+    <title>Oscar &amp; Malika, toujours en retard</title>
+    <desc lang="fr">Saison:3 - Episode:47 - Sur le chemin de l'école, les enfants font une pause au musée pour échapper à la chaleur et découvrent une exposition sur les Nommos, des génies de l'eau.</desc>
+    <credits>
+      <director>Jérémy Guiter</director>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/23/1199dab5a0424cd9b16a3aad0701bda6.jpg" />
+    <country lang="fr">Australie</country>
+    <episode-num system="xmltv_ns">2.46.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215085500 +0100" channel="C202.api.telerama.fr" stop="20261215090000 +0100">
+    <title>Il était une fois... ces drôles d'objets</title>
+    <desc lang="fr">Saison:1 - Episode:49 - Maestro veut vendre tout le bric-à-brac qui encombre son grenier. Voulant calculer combien tout ça pourrait rapporter, il part à la recherche d'une calculatrice.</desc>
+    <credits>
+      <director>Luc Vinciguerra</director>
+      <writer>Vincent Bonjour</writer>
+      <writer>Pascal Mirleau</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/08/21/af23b631ab4948ff8fba70bfa0888951.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.48.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215090000 +0100" channel="C202.api.telerama.fr" stop="20261215090500 +0100">
+    <title>Il était une fois... ces drôles d'objets</title>
+    <desc lang="fr">Saison:1 - Episode:50 - En attendant le bus, Maestro se fait survoler par un avion télécommandé piloté par la petite Pierrette. Maestro décide de lui conter la grande histoire de l'aviation.</desc>
+    <credits>
+      <director>Luc Vinciguerra</director>
+      <writer>Vincent Bonjour</writer>
+      <writer>Pascal Mirleau</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/221594568dc2478cb4cbe8c1e95497e2.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.49.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215090500 +0100" channel="C202.api.telerama.fr" stop="20261215091500 +0100">
+    <title>Il était une fois... ces drôles d'objets</title>
+    <desc lang="fr">Saison:1 - Episode:51 - Maestro raconte l'histoire de la raquette de tennis, qui ne va cesser d'évoluer au fil du temps pour devenir un objet de haute technologie.</desc>
+    <credits>
+      <director>Luc Vinciguerra</director>
+      <writer>Vincent Bonjour</writer>
+      <writer>Pascal Mirleau</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/07/e0df0f059fcb44608e7d95debb140a6c.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.50.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215091500 +0100" channel="C202.api.telerama.fr" stop="20261215092000 +0100">
+    <title>Shaun le mouton</title>
+    <desc lang="fr">Saison:4 - Episode:18 - C'est parti ! Tout le monde se prépare avec enthousiasme à regarder un match à la télé lorsque, soudain, un avion télécommandé heurte l'antenne de la télévision et perturbe l'image...</desc>
+    <credits>
+      <director>Jay Grace</director>
+      <director>Lee Wilton</director>
+      <writer>Richard Starzak</writer>
+    </credits>
+    <date>2014</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/03/be7a78aeea3842e69111a02ba5d81ccc.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">3.17.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215092000 +0100" channel="C202.api.telerama.fr" stop="20261215093000 +0100">
+    <title>Shaun le mouton</title>
+    <desc lang="fr">Saison:4 - Episode:19 - Le fermier part en vacances, persuadé d'avoir laissé sa ferme entre de bonnes mains. Les animaux découvrent bientôt que le remplaçant ne s'intéresse qu'à sa petite personne.</desc>
+    <credits>
+      <director>Jay Grace</director>
+      <director>Lee Wilton</director>
+      <writer>Alison Snowden</writer>
+      <writer>Richard Starzak</writer>
+    </credits>
+    <date>2014</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/16/2e30f7bb8fc74718a1ecfac1a27f5e80.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">3.18.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215093000 +0100" channel="C202.api.telerama.fr" stop="20261215094000 +0100">
+    <title>Shaun le mouton</title>
+    <desc lang="fr">Saison:4 - Episode:20 - Il est presque l'heure du passage quotidien du marchand de glaces : Bitzer rêve de sa friandise bien méritée...</desc>
+    <credits>
+      <director>Richard Starzak</director>
+      <writer>Dan Berlinka</writer>
+      <writer>Nick Park</writer>
+      <writer>Bob Baker</writer>
+    </credits>
+    <date>2014</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/03/1d54a1d16f8a4dc0957212ca05f80805.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">3.19.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215094000 +0100" channel="C202.api.telerama.fr" stop="20261215094500 +0100">
+    <title>Quel temps fait-il ?</title>
+    <desc lang="fr">Magazine d'info sur le temps qu'il fait en Suisse et sur les différents titres de l'actualité.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/09/e49e11f3192af06f586585d9558bd3de541e4318.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215094500 +0100" channel="C202.api.telerama.fr" stop="20261215103000 +0100">
+    <title>Magnum</title>
+    <desc lang="fr">Saison:8 - Episode:12 - Magnum est parti en Virginie voir sa famille et assister à une réunion de sa classe navale. Alors qu'il réfléchit à la lettre de Michelle remise par Maggie Poole, qui lui annonce que Lily est sa fille, il reçoit un coup de fil l'informant que Linda Lee, une journaliste de télévision avec laquelle il avait eu une liaison amoureuse, a été attaquée. Il s'empresse de retourner à Hawaï traquer l'agresseur...</desc>
+    <credits>
+      <director>Burt Brinckerhoff</director>
+      <actor>Tom Selleck</actor>
+      <actor>John Hillerman</actor>
+      <actor>Roger E. Mosley</actor>
+      <actor>Larry Manetti</actor>
+      <actor>Gwen Verdon</actor>
+      <actor>Joe Regalbuto</actor>
+      <actor>Howard Duff</actor>
+      <actor>Brandon Call</actor>
+      <actor>Elisha Cook Jr.</actor>
+      <actor>Phyllis Davis</actor>
+      <actor>Gillian Dobb</actor>
+      <actor>Fay Hauser</actor>
+      <writer>Chris Abbott</writer>
+      <writer>Stephen A. Miller</writer>
+      <writer>Glen A. Larson</writer>
+    </credits>
+    <date>1987</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/06/24/c07054d62ee34f34ae687c84df96b255.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">7.11.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215103000 +0100" channel="C202.api.telerama.fr" stop="20261215111500 +0100">
+    <title>Magnum</title>
+    <desc lang="fr">Saison:8 - Episode:13 - Magnum est sollicité par une de ses amies, Linda Lee, qui a été victime d'une agression. Le détective décide de regagner Hawaii afin de démasquer le coupable.</desc>
+    <credits>
+      <director>Burt Brinckerhoff</director>
+      <actor>Tom Selleck</actor>
+      <actor>John Hillerman</actor>
+      <actor>Larry Manetti</actor>
+      <actor>Roger E. Mosley</actor>
+      <actor>Joe Regalbuto</actor>
+      <actor>Gwen Verdon</actor>
+      <actor>Howard Duff</actor>
+      <actor>Brandon Call</actor>
+      <actor>Julie Cobb</actor>
+      <actor>Elisha Cook Jr.</actor>
+      <actor>Phyllis Davis</actor>
+      <actor>Gillian Dobb</actor>
+      <writer>Stephen A. Miller</writer>
+      <writer>Chris Abbott</writer>
+      <writer>Donald P. Bellisario</writer>
+      <writer>Glen A. Larson</writer>
+    </credits>
+    <date>1987</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/04/30/926d61a8b549485fabd215488f6f2a24.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">7.12.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215111500 +0100" channel="C202.api.telerama.fr" stop="20261215114000 +0100">
+    <title>Amour, gloire et beauté</title>
+    <desc lang="fr">Les Forrester règnent sur le monde de la mode à Los Angeles mais ils ne sont pas les seuls. Au fil des années, d'autres famille, les Spectra, les Logan, les Marone et les Spencer leur font de l'ombre. Chaque clan regorge de sombres secrets souvent mal cachés. Les intrigues amoureuses se nouent avec une telle effervescence que les deux principales jeunes femmes de la famille Forrester, Brooke et Taylor, ne comptent ni ne distinguent plus leurs mariages, leurs amants et leurs enfants. Un soap-opera quasi-légendaire, entremêlant ses intrigues depuis sa création en 1987.</desc>
+    <credits>
+      <actor>Jacqueline MacInnes Wood</actor>
+      <actor>Matthew Atkinson</actor>
+      <actor>John McCook</actor>
+      <actor>Katherine Kelly Lang</actor>
+      <actor>Darin Brooks</actor>
+      <actor>Thorsten Kaye</actor>
+      <actor>Scott Clifton</actor>
+      <actor>Don Diamont</actor>
+      <writer> Bradley Bell</writer>
+      <writer>Michael Minnis</writer>
+      <writer>Mark Pinciotti </writer>
+    </credits>
+    <category lang="fr">feuilleton</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/16/d9e1762e116a4aa8bfa1e67c9cc6e030.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215114000 +0100" channel="C202.api.telerama.fr" stop="20261215120500 +0100">
+    <title>Plus belle la vie, encore plus belle</title>
+    <desc lang="fr">Après un revers judiciaire, les habitants commencent à perdre espoir. Au commissariat, les enquêteurs découvrent de nouveaux éléments inquiétants. Une parenthèse de luxe réserve à Barbara, Chloé et Emma quelques surprises...</desc>
+    <credits>
+      <director> Marion Lallier</director>
+      <director>Nicolas Viegeolat</director>
+      <director>Olivier Chapelle</director>
+      <director>Lionel Smila</director>
+      <director>Pascal Heylbroeck </director>
+      <actor>Laurent Kérusoré</actor>
+      <actor>Léa François</actor>
+      <actor>Stéphane Henon</actor>
+      <actor>Sylvie Flepp</actor>
+      <actor>Anne Décis</actor>
+      <actor>Cécilia Hornus</actor>
+    </credits>
+    <category lang="fr">feuilleton</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/27/d1ce171964e7499391f404963d479d80.jpg" />
+    <country lang="fr">France</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215120500 +0100" channel="C202.api.telerama.fr" stop="20261215124500 +0100">
+    <title>Demain nous appartient</title>
+    <desc lang="fr">Saison:10 - Episode:2357 - Un témoignage à la barre bouleverse la salle d'audience. Furieux, Milo interpelle Alex après ses cachotteries. Damien propose à Philippine d'emménager chez les Roussel.</desc>
+    <credits>
+      <director>Martin Day</director>
+      <director>Nicolas Herdt</director>
+      <director>Alexis Charrier</director>
+      <director>David Lanzmann</director>
+      <director>Yann Elmosnino</director>
+      <director>Sophie Vigneu</director>
+      <director>Dyna Gauzy</director>
+      <director>Marc Atgé</director>
+      <actor>Ingrid Chauvin</actor>
+      <actor>Alexandre Brasseur</actor>
+      <actor>Jennifer Lauret</actor>
+      <actor>Solène Hébert</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Xavier Deluc</actor>
+      <actor>Samy Gharbi</actor>
+      <actor>Emmanuel Moire</actor>
+      <actor>Charlotte Gaccio</actor>
+      <writer>Lise Barembaum</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/02/13/a38c31ad93511b4f10a5c9bf0e502e16cab7d716_0CB6B72D976D814E63DA378960E3D397.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">9.2356.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215124500 +0100" channel="C202.api.telerama.fr" stop="20261215131000 +0100">
+    <title>Le 12h45</title>
+    <desc lang="fr">Téléjournal de la rédaction de la RTS qui présente l'actualité en Suisse et dans le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/dadd0305475741f8b414c993905f18c7.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215131000 +0100" channel="C202.api.telerama.fr" stop="20261215131500 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Quel temps fera-t-il demain en Suisse ? Des informations météorologiques d'une grande exactitude pour toute la Suisse en général et pour la Romandie en particulier.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/25/a23b0df4215247ce93aca6b2ec1a408a.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215131500 +0100" channel="C202.api.telerama.fr" stop="20261215144500 +0100">
+    <title>La campagne de Noël</title>
+    <desc lang="fr">Des étincelles jaillissent en cette période de Noël lorsqu'un cadre supérieur et une stratège sont amenés à faire équipe pour élaborer un argumentaire de vente. Alors qu'ils s'affrontent, leur vie personnelle entre en conflit avec leurs ambitions professionnelles, et aucun des deux ne s'attend à ce que la clé du succès réside peut-être justement l'un dans l'autre.</desc>
+    <credits>
+      <director> David DeCoteau </director>
+      <actor>Chelsea Rose Cook</actor>
+      <actor>Austen Jaye</actor>
+      <actor>Vivica A. Fox</actor>
+      <actor>Jackee Harry</actor>
+      <actor>Yulia Belyaeva</actor>
+      <actor>Gregory Couch</actor>
+      <actor>Daniela Couso</actor>
+      <actor>Michael Gaglio</actor>
+      <actor>Brandon Gillard</actor>
+      <actor>Joseph Harold</actor>
+      <actor>Lorinda Hawkins</actor>
+      <actor>Lisa Holly</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">90</length>
+    <country lang="fr">Etats-Unis</country>
+    <premiere />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215144500 +0100" channel="C202.api.telerama.fr" stop="20261215163000 +0100">
+    <title>Les fabuleux miracles de Noël</title>
+    <desc lang="fr">Joy et Eric s'apprêtent à entrer dans la vie active. La jeune femme va être infirmière et Eric, journaliste, mais les choix sont difficiles à faire. Afin de prendre le temps de la réflexion, ils s'inscrivent dans un programme caritatif pour l'association Community Cares à Oshkosh, pendant la période des fêtes de Noël...</desc>
+    <credits>
+      <director> Heather Hawthorn Doyle </director>
+      <actor>Katherine Barrell</actor>
+      <actor>Alberto Frezza</actor>
+      <actor>Josh Ssettuba</actor>
+      <actor>Faith Wright</actor>
+      <actor>Christine Cattell</actor>
+      <actor>Malcolm Stewart</actor>
+      <actor>Nelson Wong</actor>
+      <actor>Linden Banks</actor>
+      <actor>Darien Martin</actor>
+      <actor>Lauren Bradley</actor>
+      <actor>Lesley Mirza</actor>
+      <actor>William MacDonald</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">105</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/20/ae17f258a76848b09a8a1676dff12bb5.jpg" />
+    <country lang="fr">Canada</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215163000 +0100" channel="C202.api.telerama.fr" stop="20261215173500 +0100">
+    <title>HPI</title>
+    <desc lang="fr">Saison:5 - Episode:5 - A peine remis de leur rupture, Morgane et Karadec doivent mener l'enquête ensemble sur le meurtre d'un champion de E-sport. De son côté, Céline tente de convaincre son ingérable consultante de passer le concours de la police, mais Morgane a d'autres préoccupations. L'ex-femme de son père, obsédée par un héritage inexistant, lui fait subir un véritable harcèlement. La gestion compliquée du doudou préféré de Léo, que Karadec lui a confié, en est une autre...</desc>
+    <credits>
+      <director>Jean-Philippe Amar</director>
+      <actor>Audrey Fleurot</actor>
+      <actor>Mehdi Nebbou</actor>
+      <actor>Bruno Sanches</actor>
+      <actor>Marie Denarnaud</actor>
+      <actor>Bérangère McNeese</actor>
+      <actor>Cédric Chevalme</actor>
+      <actor>Cypriane Gardin</actor>
+      <actor>Noé Vandevoorde</actor>
+      <actor>Mohamed Makhtoumi</actor>
+      <actor>Nicky Marbot</actor>
+      <actor>Caroline Rochefort</actor>
+      <actor>Nicolas Jacquens</actor>
+      <writer>Léonor Varone</writer>
+      <writer>Louise Collaray</writer>
+      <writer>Julien Anscutter</writer>
+      <writer>Alice Chegaray-Breugnot</writer>
+      <writer>Nicolas Jean</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/29/93134f2c8d4e42148156648b6e111193.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">4.4.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215173500 +0100" channel="C202.api.telerama.fr" stop="20261215180500 +0100">
+    <title>Ici tout commence</title>
+    <desc lang="fr">Saison:7 - Episode:1590 - Au pied du mur, Bianca prend des risques. Pour le secret Santa de L'institut, Tony et Nils s'emmêlent les pinceaux. Auprès de sa soeur, Solenn se sent scrutée.</desc>
+    <credits>
+      <director>Céline Guerraz</director>
+      <director>Thierry Peythieu</director>
+      <director>Jérôme Navarro</director>
+      <director>Liam Engle</director>
+      <director>Laurent de Vismes</director>
+      <actor>Benjamin Baroche</actor>
+      <actor>Elsa Lunghini</actor>
+      <actor>Catherine Marchal</actor>
+      <actor>Azize Diabaté Abdoulaye</actor>
+      <actor>Catherine Davydzenka</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Frédéric Diefenthal</actor>
+      <actor>Stéphane Blancafort</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/11/ab4d1b63dc364404a588af65daebc472.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">6.1589.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215180500 +0100" channel="C202.api.telerama.fr" stop="20261215183000 +0100">
+    <title>C'est ma question !</title>
+    <desc lang="fr">Ce jeu de culture générale reflète la diversité et les passions des Romands. Le public, représenté sur le plateau par un mur d'images, interrogera les candidats duo.</desc>
+    <credits>
+      <presenter> Sébastien Pasche </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/624bb90871f0418faaba72b8bfeb38cc.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215183000 +0100" channel="C202.api.telerama.fr" stop="20261215190100 +0100">
+    <title>Coeur à coeur</title>
+    <category lang="fr">emission-speciale</category>
+    <length units="minutes">31</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/12/04/08614c8dd513d2b135a62df3b756f4208e1bc834_A8E5FA5962F799422F4C0F0E681FB539.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215190100 +0100" channel="C202.api.telerama.fr" stop="20261215190500 +0100">
+    <title>Météo régionale</title>
+    <desc lang="fr">Prévisions météorologiques sur l'ensemble du territoire romand par les services de météo suisse.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">4</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/77f197e4bda74ef5a08bb12eef95ccdd.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215190500 +0100" channel="C202.api.telerama.fr" stop="20261215192000 +0100">
+    <title>Couleurs locales</title>
+    <desc lang="fr">Couleurs locales, c'est toute l'actualité locale en Suisse romande présentée sur le terrain. Un magazine d'information de proximité qui part chaque soir à la découverte des lieux et des gens qui font l'actualité dans les régions.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/57ca7fa9ec0e4d60952f23fe78cd4131.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215192000 +0100" channel="C202.api.telerama.fr" stop="20261215193000 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Quel temps fera-t-il demain en Suisse ? Des informations météorologiques d'une grande exactitude pour toute la Suisse en général et pour la Romandie en particulier.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/25/a23b0df4215247ce93aca6b2ec1a408a.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215193000 +0100" channel="C202.api.telerama.fr" stop="20261215195900 +0100">
+    <title>Le 19h30</title>
+    <desc lang="fr">Téléjournal de la rédaction de la RTS qui présente l'actualité en Suisse et dans le monde.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">29</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/08/c1fdcd1acc5a455cbdbe6d66fe5b2dea.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215195900 +0100" channel="C202.api.telerama.fr" stop="20261215200000 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Quel temps fera-t-il demain en Suisse ? Des informations météorologiques d'une grande exactitude pour toute la Suisse en général et pour la Romandie en particulier.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/25/a23b0df4215247ce93aca6b2ec1a408a.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215200000 +0100" channel="C202.api.telerama.fr" stop="20261215204500 +0100">
+    <title>A bon entendeur</title>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/14/27a20e1747d144b292b7cdd4344f148e.jpg" />
+    <country lang="fr">Suisse</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215204500 +0100" channel="C202.api.telerama.fr" stop="20261215213500 +0100">
+    <title>Joséphine, ange gardien</title>
+    <desc lang="fr">Saison:22 - Episode:4 - Alex, un magicien déchu, doit renouer avec son fils Gabin, victime de harcèlement scolaire, lorsque son ex-femme Charlotte lui en confie la garde. Grâce à l'intervention de Joséphine, père et fils se rapprochent autour de leur passion commune pour la magie, confrontant ensemble les problèmes de harcèlement de Gabin. Leur réconciliation culmine lors d'un spectacle de magie réussi, qui permet à Alex de retrouver sa vocation et d'obtenir la gérance d'un nouveau lieu dédié à la magie...</desc>
+    <credits>
+      <director>Nicolas Herdt</director>
+      <actor>Mimie Mathy</actor>
+      <actor>Lannick Gautry</actor>
+      <actor>Marie Guillard</actor>
+      <actor>Antonin Brunelle-Rémy</actor>
+      <actor>Sophie Staub</actor>
+      <actor>Louna Robin</actor>
+      <actor>Mëlo Yssembourg</actor>
+      <actor>Celia Diane</actor>
+      <actor>Ambrym Guedin</actor>
+      <actor>Juliette Poissonnier</actor>
+      <actor>JM Baron</actor>
+      <writer>Adeline Laffitte</writer>
+      <writer>Ariane Zantain</writer>
+      <writer>Laurent Chouchan</writer>
+      <writer>Michel Lengliney</writer>
+      <writer>Philippe Niang</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/de1be560f6454ac585381a27b4b5a95f.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">21.3.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215213500 +0100" channel="C202.api.telerama.fr" stop="20261215222500 +0100">
+    <title>Joséphine, ange gardien</title>
+    <desc lang="fr">Saison:22 - Episode:4 - Alex, un magicien déchu, doit renouer avec son fils Gabin, victime de harcèlement scolaire, lorsque son ex-femme Charlotte lui en confie la garde. Grâce à l'intervention de Joséphine, père et fils se rapprochent autour de leur passion commune pour la magie, confrontant ensemble les problèmes de harcèlement de Gabin. Leur réconciliation culmine lors d'un spectacle de magie réussi, qui permet à Alex de retrouver sa vocation et d'obtenir la gérance d'un nouveau lieu dédié à la magie...</desc>
+    <credits>
+      <director>Nicolas Herdt</director>
+      <actor>Mimie Mathy</actor>
+      <actor>Lannick Gautry</actor>
+      <actor>Marie Guillard</actor>
+      <actor>Antonin Brunelle-Rémy</actor>
+      <actor>Sophie Staub</actor>
+      <actor>Louna Robin</actor>
+      <actor>Mëlo Yssembourg</actor>
+      <actor>Celia Diane</actor>
+      <actor>Ambrym Guedin</actor>
+      <actor>Juliette Poissonnier</actor>
+      <actor>JM Baron</actor>
+      <writer>Adeline Laffitte</writer>
+      <writer>Ariane Zantain</writer>
+      <writer>Laurent Chouchan</writer>
+      <writer>Michel Lengliney</writer>
+      <writer>Philippe Niang</writer>
+    </credits>
+    <date>2023</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/06/25/061b4261ef17425ab19ae3493e28fc47.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">21.3.</episode-num>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215222500 +0100" channel="C202.api.telerama.fr" stop="20261215231000 +0100">
+    <title>New York Unité Spéciale</title>
+    <desc lang="fr">Une juge survit à une agression liée à une vidéo anonyme envoyée à la brigade des agressions sexuelles. Rollins, lui, apporte son soutien à une victime qui a du mal à accepter ce qui lui est arrivé...</desc>
+    <credits>
+      <director>Martha Mitchell</director>
+      <actor>Mariska Hargitay</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Kevin Kane</actor>
+      <actor>Aime Donna Kelly</actor>
+      <actor>Corey Cott</actor>
+      <actor>Kelli Giddish</actor>
+      <actor>David Zayas</actor>
+      <actor>Ross Partridge</actor>
+      <actor>Dan Thompson</actor>
+      <actor>Hannah Masi</actor>
+      <actor>Carter James McNeil</actor>
+      <writer>Brant Englestein</writer>
+      <writer>Dick Wolf</writer>
+      <writer>Nicholas Evangelista</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/582c639d4d62427ba78e8355028b9b0a.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215231000 +0100" channel="C202.api.telerama.fr" stop="20261215235500 +0100">
+    <title>New York Unité Spéciale</title>
+    <desc lang="fr">Le babyphone d'une famille capte un signal parasite indiquant qu'un garçon est en danger. Griffin cherche à le localiser tandis que Rollins affronte seule un prédateur.</desc>
+    <credits>
+      <director>Brenna Malloy</director>
+      <actor>Mariska Hargitay</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Kevin Kane</actor>
+      <actor>Aime Donna Kelly</actor>
+      <actor>Corey Cott</actor>
+      <actor>Kelli Giddish</actor>
+      <actor>Eric Edelstein</actor>
+      <actor>Joshua Hooks</actor>
+      <actor>Tom Degnan</actor>
+      <actor>Camden Kwok</actor>
+      <actor>Elizabeth Sun</actor>
+      <writer>Brant Englestein</writer>
+      <writer>Dick Wolf</writer>
+      <writer>Nicholas Evangelista</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/03/671fee8c92f54510a1e214f0f01f7518.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215235500 +0100" channel="C202.api.telerama.fr" stop="20261216003500 +0100">
+    <title>New York Unité Spéciale</title>
+    <desc lang="fr">Une plainte pour agression déposée lors d'un salon de fans débouche sur une affaire de meurtre. Tynan propose au capitaine Curry une promotion.</desc>
+    <credits>
+      <director>Michael Smith</director>
+      <actor>Mariska Hargitay</actor>
+      <actor> Ice-T</actor>
+      <actor>Peter Scanavino</actor>
+      <actor>Kevin Kane</actor>
+      <actor>Aime Donna Kelly</actor>
+      <actor>Corey Cott</actor>
+      <actor>Kelli Giddish</actor>
+      <actor>Lena Georgas</actor>
+      <actor>Toby Huss</actor>
+      <actor>Nicholas Dantes</actor>
+      <actor>Greg Keller</actor>
+      <actor>Anthony Ordonez</actor>
+      <writer>Kevin J. Hynes</writer>
+      <writer>Dick Wolf</writer>
+      <writer>Nicholas Evangelista</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/03/671fee8c92f54510a1e214f0f01f7518.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+</tv>

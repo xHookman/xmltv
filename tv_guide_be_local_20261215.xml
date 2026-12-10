@@ -1,0 +1,3131 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tv>
+  <channel id="C50.api.telerama.fr">
+    <display-name>RTL club</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-50.png" />
+  </channel>
+  <channel id="C164.api.telerama.fr">
+    <display-name>La Une</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-164.png" />
+  </channel>
+  <channel id="C168.api.telerama.fr">
+    <display-name>RTL tvi</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-168.png" />
+  </channel>
+  <channel id="C187.api.telerama.fr">
+    <display-name>Tipik</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-187.png" />
+  </channel>
+  <channel id="C377.api.telerama.fr">
+    <display-name>RTL plug</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-377.png" />
+  </channel>
+  <channel id="C892.api.telerama.fr">
+    <display-name>La Trois</display-name>
+    <icon src="https://focus.telerama.fr/500x500/0000/00/01/clear-892.png" />
+  </channel>
+  <programme start="20261214220500 +0100" channel="C50.api.telerama.fr" stop="20261215002000 +0100">
+    <title>Anna</title>
+    <desc lang="fr">En Russie, dans les années 1990. Derrière la beauté stupéfiante d'Anna Poliatova se cachent une force et un secret hors du commun. Du haut de ses 24 ans, celle qui vendait paisiblement des matriochkas, des célèbres poupées russes qui s'emboîtent les unes dans les autres, sur le marché de Moscou, est recrutée pour devenir mannequin à Paris. Mais en réalité, Anna n'est autre que l'un des assassins les plus redoutés au monde, dont l'objectif était de se rendre dans la capitale française pour atteindre sa cible et accomplir sa mission. Elle est tour à tour top model qui défile à Paris, tueuse qui ensanglante Milan, flic corrompu, agent double, mais toujours une impitoyable espionne</desc>
+    <credits>
+      <director> Luc Besson </director>
+      <actor>Sasha Luss</actor>
+      <actor>Helen Mirren</actor>
+      <actor>Luke Evans</actor>
+      <actor>Cillian Murphy</actor>
+      <actor>Lera Abova</actor>
+      <actor>Alexander Petrov</actor>
+      <actor>Eric Godon</actor>
+      <actor>Andrew Howard</actor>
+      <actor>Adrian Can</actor>
+      <actor>Alison Wheeler</actor>
+      <actor>Jean-Baptiste Puech</actor>
+      <actor>Nikita Pavlenko</actor>
+      <writer> Luc Besson </writer>
+    </credits>
+    <date> 2019 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">135</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/17/2f2bdd504a354be18165a947932f2b4e.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215002000 +0100" channel="C50.api.telerama.fr" stop="20261215010500 +0100">
+    <title>Dans le vestiaire !</title>
+    <desc lang="fr">Anne Ruwet et Vincenzo Ciuro ouvrent les portes du vestiaire de RTL sports. Chaque semaine, ils sont accompagnés d'une équipe de choc composée de Silvio Proto, Steven Defour et Emiliano Bonfigli, mais aussi des consultants RTL sports et des invités de renom. "Dans le vestiaire" propose un débriefing des matches, des analyses et des débats autour du football belge. Coups de coeur, coups de gueule, avis tranchés : ces experts n'auront pas leur langue en poche.</desc>
+    <credits>
+      <presenter> Vincenzo Ciuro </presenter>
+    </credits>
+    <category lang="fr">talk-show</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/22/ca14c6abcac44266867ca3cd473c6933.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215010500 +0100" channel="C50.api.telerama.fr" stop="20261215050000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">235</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215050000 +0100" channel="C50.api.telerama.fr" stop="20261215072500 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">145</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215050000 +0100" channel="C50.api.telerama.fr" stop="20261215072500 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">145</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215072500 +0100" channel="C50.api.telerama.fr" stop="20261215140000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">395</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215140000 +0100" channel="C50.api.telerama.fr" stop="20261215150500 +0100">
+    <title>Le juste prix</title>
+    <desc lang="fr">Cette nouvelle version du Juste Prix reprend les fondamentaux qui ont fait le succès du jeu et s'enrichit d'une formule plus feuilletonnante pour tenir les téléspectateurs en haleine tout au long de la semaine.</desc>
+    <credits>
+      <presenter> Eric Antoine </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/06/04/870115c6e3d64adc84b15831a0d4e96c.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215150500 +0100" channel="C50.api.telerama.fr" stop="20261215161000 +0100">
+    <title>Le juste prix</title>
+    <desc lang="fr">Cette nouvelle version du Juste Prix reprend les fondamentaux qui ont fait le succès du jeu et s'enrichit d'une formule plus feuilletonnante pour tenir les téléspectateurs en haleine tout au long de la semaine.</desc>
+    <credits>
+      <presenter> Eric Antoine </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/06/04/870115c6e3d64adc84b15831a0d4e96c.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215161000 +0100" channel="C50.api.telerama.fr" stop="20261215170500 +0100">
+    <title>Les experts</title>
+    <desc lang="fr">Saison:11 - Episode:21 - Gloria, l'ex-femme de Langston, et son nouvel époux, sont tombés dans les griffes du serial killer Nate Haskell et de Tina Vincent, sa diabolique complice. Catherine apprend à Raymond qu'un corps a été retrouvé dans une poubelle à Los Angeles : aidés par l'agent Morgan Brody de la police scientifique de Los Angeles, ils se rendent en Californie. Après avoir découvert un appartement plein de sang et de traces de lutte, Raymond Lansgton comprend que Gloria est séquestrée par le tueur et que lui seul peut la sauver. Pendant ce temps, Sara et Nick rejoignent Catherine et Raymond à Los Angeles...</desc>
+    <credits>
+      <director>Alec Smight</director>
+      <director>Jeffrey G. Hunt</director>
+      <actor>Marg Helgenberger</actor>
+      <actor>George Eads</actor>
+      <actor>Jorja Fox</actor>
+      <actor>Eric Szmanda</actor>
+      <actor>Robert David Hall</actor>
+      <actor>Wallace Langham</actor>
+      <actor>David Berman</actor>
+      <actor>Paul Guilfoyle</actor>
+      <actor>Tracee Ellis Ross</actor>
+      <actor>Elisabeth Harnois</actor>
+      <actor>Danny Nucci</actor>
+      <actor>Amanda Wyss</actor>
+      <writer>Christopher Barbour</writer>
+      <writer>Don McGill</writer>
+      <writer>Anthony E. Zuiker</writer>
+    </credits>
+    <date>2010</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">55</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/15/3edfaac5d4cb4da59f463b26ea826221.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">10.20.</episode-num>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215170500 +0100" channel="C50.api.telerama.fr" stop="20261215180500 +0100">
+    <title>L'agence tous risques</title>
+    <desc lang="fr">Saison:3 - Episode:5 - Samantha Lawrence et son frère John, qui détiennent une petite exploitation forestière, sont harcelés par Bull McEwan et ses hommes, car ils refusent d'intégrer leur syndicat et de payer une certaine contribution...</desc>
+    <credits>
+      <director>David Hemmings</director>
+      <director>Dennis Donnelly</director>
+      <actor>George Peppard</actor>
+      <actor>Dirk Benedict</actor>
+      <actor>Dwight Schultz</actor>
+      <actor> T</actor>
+      <actor>Joe Lambie</actor>
+      <actor>Tracy Brooks Swope</actor>
+      <actor>Beau Starr</actor>
+      <actor>Andre Gower</actor>
+      <actor>Wiley Harker</actor>
+      <actor>Shirley Slater</actor>
+      <actor>Cindy Roberts</actor>
+      <actor>Art LaFleur</actor>
+      <writer>Frank Lupo</writer>
+      <writer>Jeff Ray</writer>
+      <writer>Mark Jones</writer>
+      <writer>Stephen J. Cannell</writer>
+    </credits>
+    <date>1984</date>
+    <category lang="fr">serie</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/03/21/19ed261876ee409c9a6e4eb6c68dfd8c.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215180500 +0100" channel="C50.api.telerama.fr" stop="20261215185500 +0100">
+    <title>Magnum</title>
+    <desc lang="fr">Saison:3 - Episode:2 - Nuzo, un des vieux copains de la marine de Magnum, Rick et T. C. , débarque à Hawaï, persuadé qu'il est marqué par la mort et poursuivi par un ennemi, le colonel Ivan. Quand le lieutenant Mac est tué dans une explosion qui visait visiblement Magnum, le détective commence à prendre très au sérieux les peurs de Nuzo...</desc>
+    <credits>
+      <director>Ray Austin</director>
+      <actor>Tom Selleck</actor>
+      <actor>John Hillerman</actor>
+      <actor>Roger E. Mosley</actor>
+      <actor>Larry Manetti</actor>
+      <actor>Bo Svenson</actor>
+      <actor>James Whitmore jr.</actor>
+      <actor>Jeff MacKay</actor>
+      <actor>Jean Bruce Scott</actor>
+      <actor>Lance LeGault</actor>
+      <actor>Paul Burke</actor>
+      <actor>Marianne Bunch</actor>
+      <actor>Robert F. Hoy</actor>
+      <writer>Donald P. Bellisario</writer>
+      <writer>Glen A. Larson</writer>
+    </credits>
+    <date>1982</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/18/0181bf5578404d3cbcc8e7c63d910973.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215185500 +0100" channel="C50.api.telerama.fr" stop="20261215200500 +0100">
+    <title>Tous en cuisine, menus de fêtes avec Cyril Lignac</title>
+    <credits>
+      <presenter> Cyril Lignac </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">70</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/19/a0e7368f60e2416ca333f96f31a8dd94.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215200500 +0100" channel="C50.api.telerama.fr" stop="20261215220000 +0100">
+    <title>The Tourist</title>
+    <desc lang="fr">Frank Tupelo, professeur de mathématiques, s'offre un voyage à Venise pour se remettre d'une cruelle déception amoureuse. Dans le train qui, de Paris, l'emmène à la cité des Doges, il rencontre la ravissante Elise Clifton-Ward, qui le séduit instantanément. Ils passent la nuit ensemble dans un palace vénitien, mais au matin, la belle a disparu. Frank comprend alors qu'il a été piégé. Elise est un agent d'Interpol qui se sert de lui pour tromper un criminel avec qui elle a naguère entretenu une relation...</desc>
+    <credits>
+      <director> Florian Henckel von Donnersmarck </director>
+      <actor>Johnny Depp</actor>
+      <actor>Angelina Jolie</actor>
+      <actor>Paul Bettany</actor>
+      <actor>Timothy Dalton</actor>
+      <actor>Steven Berkoff</actor>
+      <actor>Rufus Sewell</actor>
+      <actor>Christian De Sica</actor>
+      <actor>Alessio Boni</actor>
+      <actor>Daniele Pecci</actor>
+      <actor>Giovanni Guidelli</actor>
+      <actor>Raoul Bova</actor>
+      <actor>Bruno Wolkowitch</actor>
+      <writer> Florian Henckel von Donnersmarck</writer>
+      <writer>Christopher McQuarrie</writer>
+      <writer>Julian Fellowes</writer>
+      <writer>Jérôme Salle </writer>
+    </credits>
+    <date> 2010 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">115</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/04/02/c5a75e10cf6640898a280744e258d530.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <country lang="fr">France</country>
+    <country lang="fr">Italie</country>
+    <country lang="fr">Grande-Bretagne</country>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215220000 +0100" channel="C50.api.telerama.fr" stop="20261215221000 +0100">
+    <title>Météo Club</title>
+    <desc lang="fr">Quel temps fera-t-il demain ? Les bulletins météo tiennent au courant des prévisions. La pluie et le beau temps, annoncés par des spécialistes.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">10</length>
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215221000 +0100" channel="C50.api.telerama.fr" stop="20261215235500 +0100">
+    <title>Bleu d'enfer 2</title>
+    <desc lang="fr">A Hawaii, dans un décor paradisiaque, Sebastian et Dani viennent de se marier. Les deux jeunes plongeurs professionnels sont endettés mais espèrent gagner beaucoup d'argent en menant à bien leur prochaine mission. Ils sont embauchés par Azra et Carlton, deux inconnus, qui leur proposent une expédition un peu particulière : le couple doit rechercher et remonter hors de l'eau le trésor englouti du célèbre navigateur et explorateur Christophe Colomb. La banale entreprise d'investigations sous-marines de Sebastian et Dani se transforme rapidement en une aventure des plus rocambolesques, où leurs vies vont être menacées...</desc>
+    <credits>
+      <director> Stephen Herek </director>
+      <actor>Chris Carmack</actor>
+      <actor>Laura Vandervoort</actor>
+      <actor>Marsha Thomason</actor>
+      <actor>David Anders</actor>
+      <actor>Michael Graziadei</actor>
+      <actor>Mircea Monroe</actor>
+      <actor>Audrina Patridge</actor>
+      <actor>Amanda Kimmel</actor>
+      <actor>Parvati Shallow</actor>
+      <actor>Rand Holdren</actor>
+      <actor>Mark Kubr</actor>
+      <actor>Timothy D. Lechner</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">105</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/09/2cb5b08b48894645868826de25364a51.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215235500 +0100" channel="C50.api.telerama.fr" stop="20261216050000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">305</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214234500 +0100" channel="C164.api.telerama.fr" stop="20261215001400 +0100">
+    <title>Viva for Life</title>
+    <desc lang="fr">Lancée par la RTBF et par Vivacité, l'opération Viva For Life a lieu tous les ans, du 17 au 23 décembre, depuis sa création en 2013. Elle donne lieu à une couverture rédactionnelle sur la question de la pauvreté en Belgique, et elle est suivie par une opération de solidarité en faveur des familles ayant des enfants en bas âge et vivant sous le seuil de pauvreté.</desc>
+    <credits>
+      <presenter> Adrien Devyver </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">29</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/07/bc45276a983a4e2d9578ce6a213e6830.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215001400 +0100" channel="C164.api.telerama.fr" stop="20261215010500 +0100">
+    <title>On n'est pas des pigeons</title>
+    <desc lang="fr">Un décryptage précieux des codes de la consommation et du marketing afin d'éclairer les consommateurs au quotidien. Les chroniqueurs dénichent les bons plans du moment et aident ainsi les téléspectateurs à économiser de l'argent.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">51</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/c4fb9da5adbd4eee8f33b9a63b138e6b.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215010500 +0100" channel="C164.api.telerama.fr" stop="20261215010800 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Les prévisions par le service météo de la rtbf.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">3</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/7f23f0cb87d3406b892c9b06a80b2e4f.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215010800 +0100" channel="C164.api.telerama.fr" stop="20261215014300 +0100">
+    <title>JT 19h30</title>
+    <desc lang="fr">Tous les jours, le JT de 19h30 informe de l'actualité et des faits de société, politiques, économiques, culturels et sportifs.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/29/43bce816967b4a459dac8973e2fe935b.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215014300 +0100" channel="C164.api.telerama.fr" stop="20261215025800 +0100">
+    <title>C'est pas fini</title>
+    <desc lang="fr">Patrick Weber épingle l'actualité. Avec une incroyable bande de débatteurs, il revient sur les moments forts de la journée dans la bonne humeur.</desc>
+    <category lang="fr">talk-show</category>
+    <length units="minutes">75</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/1e0cbe19287849218ab89d9d6dd2a967.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <premiere />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215025800 +0100" channel="C164.api.telerama.fr" stop="20261215034300 +0100">
+    <title>On n'est pas des pigeons</title>
+    <desc lang="fr">Un décryptage précieux des codes de la consommation et du marketing afin d'éclairer les consommateurs au quotidien. Les chroniqueurs dénichent les bons plans du moment et aident ainsi les téléspectateurs à économiser de l'argent.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/c4fb9da5adbd4eee8f33b9a63b138e6b.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215034300 +0100" channel="C164.api.telerama.fr" stop="20261215034500 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Les prévisions par le service météo de la rtbf.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">2</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/7f23f0cb87d3406b892c9b06a80b2e4f.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215034500 +0100" channel="C164.api.telerama.fr" stop="20261215043000 +0100">
+    <title>JT 19h30</title>
+    <desc lang="fr">Tous les jours, le JT de 19h30 informe de l'actualité et des faits de société, politiques, économiques, culturels et sportifs.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/29/43bce816967b4a459dac8973e2fe935b.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215043000 +0100" channel="C164.api.telerama.fr" stop="20261215055800 +0100">
+    <title>VivaCité Matin</title>
+    <desc lang="fr">Pour commencer la journée sur des chapeaux de roues, on vous parle du trafic, du temps qui vous attend et de plein d'infos pratiques ainsi que des moments forts de la journée qui débute. Le tout servi en musique et dans la bonne humeur.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">88</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/24/f815b4fe9b3449be97b388c9df1b405e.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215055800 +0100" channel="C164.api.telerama.fr" stop="20261215080000 +0100">
+    <title>Le 6-8</title>
+    <desc lang="fr">Très interactive, l'émission est animée par par Walid avec la complicité d'Alessia. Au sommaire: de l'info, le journal des sports, l'info-trafic, des reportages, ainsi que des chroniques de la vie quotidienne: les Buzz; Nos amis les animaux; Sexo; On s'bouge!; Beauté, mode &amp; bien-être; La télé d'avant; G testé pour vous; People; Enfants; Sport extrêmes; Un p'tit bout d'histoire et des News musicales.</desc>
+    <credits>
+      <presenter> Walid </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">122</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/03/6b396e49d27541e895de22cc1a041292.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215055800 +0100" channel="C164.api.telerama.fr" stop="20261215080000 +0100">
+    <title>Le 6-8</title>
+    <desc lang="fr">Très interactive, l'émission est animée par par Walid avec la complicité d'Alessia. Au sommaire: de l'info, le journal des sports, l'info-trafic, des reportages, ainsi que des chroniques de la vie quotidienne: les Buzz; Nos amis les animaux; Sexo; On s'bouge!; Beauté, mode &amp; bien-être; La télé d'avant; G testé pour vous; People; Enfants; Sport extrêmes; Un p'tit bout d'histoire et des News musicales.</desc>
+    <credits>
+      <presenter> Walid </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">122</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/03/6b396e49d27541e895de22cc1a041292.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215080000 +0100" channel="C164.api.telerama.fr" stop="20261215090000 +0100">
+    <title>Le 8-9</title>
+    <desc lang="fr">Humour, info régionale, nationale et internationale, invités, météo, info-services, billets d'humeur... Au sommaire, le grand journal de 8h, le billet d'humeur de Jérôme De Warzée, le journal régional, les chroniques, l'interview d'un invité qui fait l'actualité culturelle et...Le qui ka?</desc>
+    <credits>
+      <presenter> Jérémie Baise </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/10/11/7aa849d7a8c6541c01af67deaacf8ee08ac72ff1.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <premiere />
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215090000 +0100" channel="C164.api.telerama.fr" stop="20261215110000 +0100">
+    <title>C'est vous qui le dites</title>
+    <desc lang="fr">Le rendez-vous interactif et piquant de VivaCité est diffusé chaque matin sur La Une. Au menu: humour, réactivité, débat et mauvaise foi autour d'un sujet d'actualité.</desc>
+    <credits>
+      <presenter> Cyril Detaeye </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="hours">2</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/28/6e826a83b60f4d07a2d6e230b1e534e1.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215110000 +0100" channel="C164.api.telerama.fr" stop="20261215115200 +0100">
+    <title>On n'est pas des pigeons</title>
+    <desc lang="fr">Un décryptage précieux des codes de la consommation et du marketing afin d'éclairer les consommateurs au quotidien. Les chroniqueurs dénichent les bons plans du moment et aident ainsi les téléspectateurs à économiser de l'argent.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">52</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/c4fb9da5adbd4eee8f33b9a63b138e6b.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215115200 +0100" channel="C164.api.telerama.fr" stop="20261215115800 +0100">
+    <title>Fait maison</title>
+    <desc lang="fr">Place à la convivialité avec une fondue mêlant comté, gruyère et emmental. Les fromages fondent doucement dans du Chardonnay, tandis qu'un peu de Maïzena permet d'obtenir une texture homogène. Il ne reste qu'à y tremper des morceaux de pain. La viande des Grisons accompagne ce repas chaleureux à partager.</desc>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">6</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/02/28/25edacb6b822e8920664f04d03e6c2dc95d4c573.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215115800 +0100" channel="C164.api.telerama.fr" stop="20261215123800 +0100">
+    <title>Demain nous appartient</title>
+    <desc lang="fr">Saison:10 - Episode:2357 - Un témoignage à la barre bouleverse la salle d'audience. Furieux, Milo interpelle Alex après ses cachotteries. Damien propose à Philippine d'emménager chez les Roussel.</desc>
+    <credits>
+      <director>Martin Day</director>
+      <director>Nicolas Herdt</director>
+      <director>Alexis Charrier</director>
+      <director>David Lanzmann</director>
+      <director>Yann Elmosnino</director>
+      <director>Sophie Vigneu</director>
+      <director>Dyna Gauzy</director>
+      <director>Marc Atgé</director>
+      <actor>Ingrid Chauvin</actor>
+      <actor>Alexandre Brasseur</actor>
+      <actor>Jennifer Lauret</actor>
+      <actor>Solène Hébert</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Xavier Deluc</actor>
+      <actor>Samy Gharbi</actor>
+      <actor>Emmanuel Moire</actor>
+      <actor>Charlotte Gaccio</actor>
+      <writer>Lise Barembaum</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/02/13/a38c31ad93511b4f10a5c9bf0e502e16cab7d716_0CB6B72D976D814E63DA378960E3D397.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">9.2356.</episode-num>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215123800 +0100" channel="C164.api.telerama.fr" stop="20261215125800 +0100">
+    <title>Quel temps pour la planète</title>
+    <desc lang="fr">En 11 minutes et 30 secondes, un panorama complet des phénomènes météo, de l'évolution du climat, et des initiatives positives pour un avenir durable.</desc>
+    <credits>
+      <presenter> Stéphane Piedboeuf </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/15/de00a1f98b054fdd9cb0d51e39f214c7.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215125800 +0100" channel="C164.api.telerama.fr" stop="20261215132100 +0100">
+    <title>JT 13h (La Une)</title>
+    <desc lang="fr">Toute l'actualité internationale proposée et présentée par la rédaction de la RTBF.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">23</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/29/43bce816967b4a459dac8973e2fe935b.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215132100 +0100" channel="C164.api.telerama.fr" stop="20261215132700 +0100">
+    <title>Alors on sort ?</title>
+    <desc lang="fr">L'émission met à l'honneur les régions, leurs habitants, leurs langues régionales et leur humour. Un moment privilégié de proximité présenté par Fanny Jandrain, en compagnie d'un invité.</desc>
+    <credits>
+      <presenter> Joëlle Scoriels </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">6</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/30/120111e64f12f8f66d15709e9c54d2b3dbd40b5c.jpg" />
+    <country lang="fr">Belgique</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215132700 +0100" channel="C164.api.telerama.fr" stop="20261215133400 +0100">
+    <title>Météo &amp; Climat 13h30</title>
+    <desc lang="fr">Le bulletin complet des conditions météorologiques actuelles, avec un point sur l'état du climat.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">7</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/14/827f285a741a4a0e838e85904a262af9.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215133400 +0100" channel="C164.api.telerama.fr" stop="20261215142000 +0100">
+    <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
+    <desc lang="fr">Parce que les maisons sont remplies de babioles insolites qui ne demandent qu'à trouver acquéreurs, des spécialistes accompagnent les propriétaires d'objets tout au long des étapes susceptibles de les mener à la vente.</desc>
+    <credits>
+      <presenter> Julia Vignali </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">46</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/29/bc1cf844435940eb9d8ea8046f6300fe.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215142000 +0100" channel="C164.api.telerama.fr" stop="20261215150900 +0100">
+    <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
+    <desc lang="fr">Parce que les maisons sont remplies de babioles insolites qui ne demandent qu'à trouver acquéreurs, des spécialistes accompagnent les propriétaires d'objets tout au long des étapes susceptibles de les mener à la vente.</desc>
+    <credits>
+      <presenter> Julia Vignali </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">49</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/29/bc1cf844435940eb9d8ea8046f6300fe.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215150900 +0100" channel="C164.api.telerama.fr" stop="20261215160800 +0100">
+    <title>Call the Midwife</title>
+    <desc lang="fr">Saison:9 - Episode:3 - Turner et l'infirmière Crane doivent faire face à une épidémie alarmante de diphtérie. Fred trouve un bébé abandonné dans une poubelle, et l'équipe doit aider à localiser sa mère.</desc>
+    <credits>
+      <director>David O'Neill</director>
+      <actor>Linda Bassett</actor>
+      <actor>Emilia Williams</actor>
+      <actor>AHAAN GUPTA</actor>
+      <actor>Laura Main</actor>
+      <actor>Georgie Glen</actor>
+      <actor>Helen George</actor>
+      <actor>Judy Parfitt</actor>
+      <actor>Fenella Woolgar</actor>
+      <actor>Leonie Elliott</actor>
+      <actor>Jennifer Kirby</actor>
+      <actor>Jenny Agutter</actor>
+      <actor>Ella Bruccoleri</actor>
+      <writer>Helen Raynor</writer>
+      <writer>Heidi Thomas</writer>
+      <writer>Jennifer Worth</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">59</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/8b391499dbb643798c9f6e22c3d58e28.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">8.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215160800 +0100" channel="C164.api.telerama.fr" stop="20261215171100 +0100">
+    <title>Call the Midwife</title>
+    <desc lang="fr">Saison:9 - Episode:4 - Un voleur a pris du lait dans la réserve. Avec un peu d'espionnage, Fred et soeur Monica Joan sont en mesure d'attraper la voleuse, Tina, une jeune femme avec le vernis à ongles ébréché et le maquillage en couches. Elle supplie les soeurs Julienne et Monica de ne rien dire...</desc>
+    <credits>
+      <director>David O'Neill</director>
+      <actor>Jennifer Kirby</actor>
+      <actor>Leonie Elliott</actor>
+      <actor>Ella Bruccoleri</actor>
+      <actor>Fenella Woolgar</actor>
+      <actor>Linda Bassett</actor>
+      <actor>Jenny Agutter</actor>
+      <actor>Georgie Glen</actor>
+      <actor>Stephen McGann</actor>
+      <actor>Judy Parfitt</actor>
+      <actor>Helen George</actor>
+      <actor>Cliff Parisi</actor>
+      <actor>Phil Daniels</actor>
+      <writer>Paul Walker</writer>
+      <writer>Heidi Thomas</writer>
+      <writer>Jennifer Worth</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">63</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/8ccd54e1167543a483c9d5119e2b1222.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">8.3.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215171100 +0100" channel="C164.api.telerama.fr" stop="20261215174700 +0100">
+    <title>Ici tout commence</title>
+    <desc lang="fr">Saison:7 - Episode:1590 - Au pied du mur, Bianca prend des risques. Pour le secret Santa de L'institut, Tony et Nils s'emmêlent les pinceaux. Auprès de sa soeur, Solenn se sent scrutée.</desc>
+    <credits>
+      <director>Céline Guerraz</director>
+      <director>Thierry Peythieu</director>
+      <director>Jérôme Navarro</director>
+      <director>Liam Engle</director>
+      <director>Laurent de Vismes</director>
+      <actor>Benjamin Baroche</actor>
+      <actor>Elsa Lunghini</actor>
+      <actor>Catherine Marchal</actor>
+      <actor>Azize Diabaté Abdoulaye</actor>
+      <actor>Catherine Davydzenka</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Frédéric Diefenthal</actor>
+      <actor>Stéphane Blancafort</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">36</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/11/ab4d1b63dc364404a588af65daebc472.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">6.1589.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215174700 +0100" channel="C164.api.telerama.fr" stop="20261215182000 +0100">
+    <title>Demain nous appartient</title>
+    <desc lang="fr">Saison:10 - Episode:2358 - Soraya utilise sa botte secrète. En découvrant le pot aux roses, Gloria prend un malin plaisir à se jouer de Georges. A sa façon, Daniel fait un premier pas vers son frère.</desc>
+    <credits>
+      <director>Martin Day</director>
+      <director>Nicolas Herdt</director>
+      <director>Alexis Charrier</director>
+      <director>David Lanzmann</director>
+      <director>Yann Elmosnino</director>
+      <director>Sophie Vigneu</director>
+      <director>Dyna Gauzy</director>
+      <director>Marc Atgé</director>
+      <actor>Ingrid Chauvin</actor>
+      <actor>Alexandre Brasseur</actor>
+      <actor>Jennifer Lauret</actor>
+      <actor>Solène Hébert</actor>
+      <actor>Franck Monsigny</actor>
+      <actor>Xavier Deluc</actor>
+      <actor>Samy Gharbi</actor>
+      <actor>Emmanuel Moire</actor>
+      <actor>Charlotte Gaccio</actor>
+      <writer>Lise Barembaum</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">33</length>
+    <icon src="https://focus.telerama.fr/952x634/2023/02/13/a38c31ad93511b4f10a5c9bf0e502e16cab7d716_0CB6B72D976D814E63DA378960E3D397.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">9.2357.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215182000 +0100" channel="C164.api.telerama.fr" stop="20261215182500 +0100">
+    <title>Fait maison</title>
+    <desc lang="fr">Ce parmentier revisite un plat familial en mariant boudin noir, pommes dorées à la cannelle et oignons fondants au cidre. Une purée maison recouvre le tout. La touche finale ? Un mélange de chapelure et de spéculoos pour un dessus croustillant et légèrement épicé. Une association sucrée-salée pleine de caractère.</desc>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2022/02/28/25edacb6b822e8920664f04d03e6c2dc95d4c573.jpg" />
+    <country lang="fr">Belgique</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215182500 +0100" channel="C164.api.telerama.fr" stop="20261215191200 +0100">
+    <title>On n'est pas des pigeons</title>
+    <desc lang="fr">Un décryptage précieux des codes de la consommation et du marketing afin d'éclairer les consommateurs au quotidien. Les chroniqueurs dénichent les bons plans du moment et aident ainsi les téléspectateurs à économiser de l'argent.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">47</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/c4fb9da5adbd4eee8f33b9a63b138e6b.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215191200 +0100" channel="C164.api.telerama.fr" stop="20261215191300 +0100">
+    <title>Alors on sort ?</title>
+    <desc lang="fr">L'émission met à l'honneur les régions, leurs habitants, leurs langues régionales et leur humour. Un moment privilégié de proximité présenté par Fanny Jandrain, en compagnie d'un invité.</desc>
+    <credits>
+      <presenter> Joëlle Scoriels </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/30/120111e64f12f8f66d15709e9c54d2b3dbd40b5c.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215191300 +0100" channel="C164.api.telerama.fr" stop="20261215191800 +0100">
+    <title>Contacts express</title>
+    <desc lang="fr">Il s'agit d'approfondir nos connaissances en matière de sécurité routière à l'aide des différents tests ou essais menés par les meilleurs experts.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/02/18/8553d203b091444982543e22ea702c89.jpg" />
+    <country lang="fr">Belgique</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215191800 +0100" channel="C164.api.telerama.fr" stop="20261215192200 +0100">
+    <title>Ciel Partagé</title>
+    <desc lang="fr">Un bulletin météorologique pour tout savoir sur le temps qu'il fait et qu'il fera.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">4</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/10/af090d41339e4070a775aae0f7381973.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215192200 +0100" channel="C164.api.telerama.fr" stop="20261215193000 +0100">
+    <title>Home</title>
+    <desc lang="fr">Saison:1 - Episode:27 - Dans une maison de retraite dynamique, les résidents partagent leurs moments de complicité et affrontent les défis du quotidien avec humour. Qui a dit que les maisons de retraite rimaient avec ennui et naphtaline ? Entre fous rires, confidences et petits drames du quotidien, cette série courte casse les clichés et rappelle que la vie, c'est jusqu'au bout qu'elle se vit...</desc>
+    <credits>
+      <director>Joachim Weissmann</director>
+      <actor>Laetitia Mampaka</actor>
+      <actor>Nicolas Lacroix</actor>
+      <actor>Nicole Valberg</actor>
+      <actor>Chantal Pirotte</actor>
+      <actor>Jean-Michel Vovk</actor>
+      <writer>Mathieu Debaty</writer>
+      <writer>Sara De Paduwa</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">8</length>
+    <country lang="fr">Belgique</country>
+    <episode-num system="xmltv_ns">0.26.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215193000 +0100" channel="C164.api.telerama.fr" stop="20261215200300 +0100">
+    <title>JT 19h30</title>
+    <desc lang="fr">Tous les jours, le JT de 19h30 informe de l'actualité et des faits de société, politiques, économiques, culturels et sportifs.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">33</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/29/43bce816967b4a459dac8973e2fe935b.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215200300 +0100" channel="C164.api.telerama.fr" stop="20261215200900 +0100">
+    <title>Météo &amp; Climat 20h20</title>
+    <desc lang="fr">Un point sur la météo et sur l'actualité du climat en Belgique.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">6</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/14/827f285a741a4a0e838e85904a262af9.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215200900 +0100" channel="C164.api.telerama.fr" stop="20261215211300 +0100">
+    <title>Nourrices</title>
+    <desc lang="fr">Saison:1 - Episode:5 - L'affaire de la "nourrice sanguinaire" fait la une des journaux. Accusée de complicité de meurtre et recel de cadavre, Rose risque la peine de mort. En prison, elle reçoit la visite d'Hélène de Gersande et, avec émotion, se défend : si elle a menti, c'était uniquement pour protéger sa fille. Touchée, la comtesse se souvient d'un détail à propos du docteur Thibaudet. La nuit du drame, elle l'a croisé dans une rue voisine de leur hôtel particulier, comme s'il en sortait. Aurait-il vraiment quelque chose à se reprocher ? Duvernoy arrête le docteur, en plein discours à l'Académie de Médecine. Mais avec habileté, Thibaudet pare les attaques et reste en liberté. Pourtant, c'est bien lui qui a recruté les deux hommes de main qui ont kidnappé et tué Louise...</desc>
+    <credits>
+      <director>Vania Leturcq</director>
+      <actor>Anne Coesens</actor>
+      <actor>Lula Cotton-Frapier</actor>
+      <actor>Barbara Probst</actor>
+      <actor>Jonathan Zaccaï</actor>
+      <actor>David Kammenos</actor>
+      <actor>Cécile Rebboah</actor>
+      <actor>Olivia Côte</actor>
+      <actor>Alexia Giordano</actor>
+      <actor>Lauréna Thellier</actor>
+      <actor>David Talbot</actor>
+      <actor>Ralph Amoussou</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+      <writer>Alexandra Echkenazi</writer>
+      <writer>Vincent Robert</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">64</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/532ff6a23b3942159fdf981a0e0a045c.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215211300 +0100" channel="C164.api.telerama.fr" stop="20261215221000 +0100">
+    <title>Nourrices</title>
+    <desc lang="fr">Saison:1 - Episode:6 - Rose s'évade seule et, en cavale, court à l'hôpital pour confronter Thibaudet, puisque lui seul sait où est sa fille. Mais elle arrive trop tard : le docteur est mort, "suicidé" par l'homme de main qu'il avait recruté. Rose se réfugie chez monsieur Durier. Non sans se faire prier, il accepte de la cacher sous son toit car elle est la seule à parvenir à calmer son fils et à le nourrir. La comtesse surprend son mari en train de bruler un vêtement, en pleine nuit. Or c'est une fibre du même cachemire qui a étouffé leur fille. Est-ce à dire qu'il l'aurait tuée ? Dans les salons feutrés de l'hôtel particulier, Duvernoy fait éclater un terrible secret qui incrimine le comte autant que la marquise, sa mère...</desc>
+    <credits>
+      <director>Vania Leturcq</director>
+      <actor>Anne Coesens</actor>
+      <actor>Lula Cotton-Frapier</actor>
+      <actor>Barbara Probst</actor>
+      <actor>Jonathan Zaccaï</actor>
+      <actor>David Kammenos</actor>
+      <actor>Cécile Rebboah</actor>
+      <actor>Olivia Côte</actor>
+      <actor>Alexia Giordano</actor>
+      <actor>Lauréna Thellier</actor>
+      <actor>David Talbot</actor>
+      <actor>Ralph Amoussou</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+      <writer>Alexandra Echkenazi</writer>
+      <writer>Vincent Robert</writer>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">57</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/25/532ff6a23b3942159fdf981a0e0a045c.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-12</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins12svg/200px-Moins12.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215221000 +0100" channel="C164.api.telerama.fr" stop="20261215225900 +0100">
+    <title>Le Noël de Monsieur Hubert</title>
+    <desc lang="fr">Hubert, vieux garçon acariâtre et grincheux, déteste les gens, les enfants et surtout Noël. Plutôt embêtant quand on habite la plus jolie maison de Hochpfeiferheim, un joli village alsacien, qui, pour sa survie, participe à un concours d'illuminations de Noël. A l'approche du 24 décembre, Hubert se casse une jambe et le maire lui impose Nora, une mère célibataire joyeuse et grande gueule engagée comme aide à domicile. Et avec elle, son fils de 10 ans, une vraie tornade qui va chambouler la vie d'Hubert. La cohabitation promet d'être agitée...</desc>
+    <credits>
+      <director> Robin Sykes </director>
+      <actor>Bernard Le Coq</actor>
+      <actor>Barbara Cabrita</actor>
+      <actor>Vinnie Dargaud</actor>
+      <actor>Sacha Wangermée</actor>
+      <actor>Olympe Renard</actor>
+      <actor>Marie-Anne Chazel</actor>
+      <actor>Chantal Ladesou</actor>
+      <actor>Milan Finda Na Ntama</actor>
+      <actor>Victoria Rollin</actor>
+      <actor>Kevin Ringenbach</actor>
+      <actor>Fayssal Benbahmed</actor>
+      <actor>Pauline Vernier</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">49</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/03/1b595ce624cb4eb8afe8fe23b23c3ee8.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215225900 +0100" channel="C164.api.telerama.fr" stop="20261215235000 +0100">
+    <title>Le Noël de Monsieur Hubert</title>
+    <desc lang="fr">Dans le joli village alsacien de Hochpfeiferheim, à l'approche des fêtes, Nora et son fils parviendront-il à adoucir le caractère acariâtre de Hubert ?</desc>
+    <credits>
+      <director> Robin Sykes </director>
+      <actor>Bernard Le Coq</actor>
+      <actor>Barbara Cabrita</actor>
+      <actor>Vinnie Dargaud</actor>
+      <actor>Sacha Wangermée</actor>
+      <actor>Olympe Renard</actor>
+      <actor>Marie-Anne Chazel</actor>
+      <actor>Chantal Ladesou</actor>
+      <actor>Milan Finda Na Ntama</actor>
+      <actor>Victoria Rollin</actor>
+      <actor>Kevin Ringenbach</actor>
+      <actor>Fayssal Benbahmed</actor>
+      <actor>Pauline Vernier</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">51</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/03/1b595ce624cb4eb8afe8fe23b23c3ee8.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215235000 +0100" channel="C164.api.telerama.fr" stop="20261215235400 +0100">
+    <title>EuroMillions</title>
+    <desc lang="fr">Tirage au sort de l'EuroMillions, loterie transnationale qui est proposée dans douze pays européens.</desc>
+    <category lang="fr">loterie</category>
+    <length units="minutes">4</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/09/aa7de12a55944d16825e6e057a7da47e.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215235400 +0100" channel="C164.api.telerama.fr" stop="20261216003000 +0100">
+    <title>Caramba</title>
+    <desc lang="fr">Joëlle Scoriels et son équipe proposent leurs coups de coeur du moment ou les coulisses des prochains événements : backstage d'un concert, la répétition d'un spectacle, le montage d'une expo, le travail d'un dessinateur de BD ou encore le tournage d'une série. Un tour d'horizon de l'actualité culturelle.</desc>
+    <credits>
+      <presenter> Joëlle Scoriels </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">36</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/8e7a3041163148a8b326428d34adeca2.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214234000 +0100" channel="C168.api.telerama.fr" stop="20261215002500 +0100">
+    <title>RTL info 19 heures</title>
+    <desc lang="fr">L'information est le coeur d'activité de la chaîne RTL tvi. L'ensemble des équipes de la rédaction se mobilise afin de donner aux téléspectateurs les informations les plus fraîches lors de chaque édition de son journal quotidien. Information nationale et internationale, faits divers locaux, événements sportif ou festifs, rien de ce qui concerne l'actualité n'échappe aux journalistes de la rédaction.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/12/25/087e887dff9e44199db652ba12bbff55.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215002500 +0100" channel="C168.api.telerama.fr" stop="20261215004000 +0100">
+    <title>15 minutes pour comprendre</title>
+    <desc lang="fr">Chaque jour, Jim Nejman décrypte un grand sujet d'actualité avec des experts, chercheurs et journalistes pour expliquer les enjeux et permettre de se forger sa propre opinion.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/02/0ba6b1e0e5c743c9b32fd60cb80acf53.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215004000 +0100" channel="C168.api.telerama.fr" stop="20261215023000 +0100">
+    <title>Moments d'évasion</title>
+    <desc lang="fr">Chaque nuit, cette émission transporte le téléspectateur de chez lui vers les plus beaux endroits de la planète. Confortablement installés dans leur salon, devant leur écran, les adeptes de voyages, de beaux paysages et de nature sont happés par les images et reportages spectaculaires qui sont proposés. Une invitation à l'évasion et au rêve, destinée à toutes les générations, à la découverte de nombreuses merveilles, aux quatre coins du monde.</desc>
+    <category lang="fr">jeu</category>
+    <length units="minutes">110</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/edb02ee559874ed0912cf86643289f63.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215023000 +0100" channel="C168.api.telerama.fr" stop="20261215050000 +0100">
+    <title>Boucle de nuit</title>
+    <desc lang="fr">Retrouvez le programme diffusé en boucle du journal, des magazines, des séries pendant toute la nuit jusqu'au matin.</desc>
+    <category lang="fr">emission-speciale</category>
+    <length units="minutes">150</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/16/c047cfcfc1214ca79d1021a12cefe4a4.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215050000 +0100" channel="C168.api.telerama.fr" stop="20261215100000 +0100">
+    <title>bel RTL matin</title>
+    <desc lang="fr">Retrouvez les programmes de la radio</desc>
+    <category lang="fr">magazine</category>
+    <length units="hours">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/28/411f9cc1a8c443c4b6cc643a04ab0940.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215050000 +0100" channel="C168.api.telerama.fr" stop="20261215100000 +0100">
+    <title>bel RTL matin</title>
+    <desc lang="fr">Retrouvez les programmes de la radio</desc>
+    <category lang="fr">magazine</category>
+    <length units="hours">5</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/28/411f9cc1a8c443c4b6cc643a04ab0940.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215100000 +0100" channel="C168.api.telerama.fr" stop="20261215120000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="hours">2</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215120000 +0100" channel="C168.api.telerama.fr" stop="20261215124100 +0100">
+    <title>Images à l'appui</title>
+    <credits>
+      <presenter> Salima Belabbas </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">41</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/22/e4b9c727f9044e59ad8d0cb6eb2c6aec.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215124100 +0100" channel="C168.api.telerama.fr" stop="20261215124200 +0100">
+    <title>Dans votre canap'</title>
+    <desc lang="fr">Chaque jour, Sophie Pendeville fait part aux téléspectateurs des moments forts de la journée en présentant les émissions des trois chaînes, les contenus RTL play, l'actualité des radios, des actions concours, ainsi que les sorties cinéma et certains événements.</desc>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/b7b059e508394e9490742d0bd13ef79f.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215124200 +0100" channel="C168.api.telerama.fr" stop="20261215125500 +0100">
+    <title>Accès VIP</title>
+    <desc lang="fr">Une personnalité issue du cinéma, de la musique, de la littérature, du théâtre, de l'humour ou encore des arts visuels, partage son actualité, mais aussi son parcours.</desc>
+    <credits>
+      <presenter> Sandrine Dans </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">13</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/02/bfb1d9bdb6fd460f96f95010eee5f3e5.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215125500 +0100" channel="C168.api.telerama.fr" stop="20261215132000 +0100">
+    <title>RTL info 13 heures</title>
+    <desc lang="fr">L'information est au cœur de RTL TVI. Cette année plus que jamais, l'ensemble des équipes de la rédaction se mobilise afin de faire preuve de réactivité dans n'importe quelles circonstances.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">25</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/6f34fb59526d47e0a13e6f9addf9db23.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215132000 +0100" channel="C168.api.telerama.fr" stop="20261215134000 +0100">
+    <title>15 minutes pour comprendre</title>
+    <desc lang="fr">Chaque jour, Jim Nejman décrypte un grand sujet d'actualité avec des experts, chercheurs et journalistes pour expliquer les enjeux et permettre de se forger sa propre opinion.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/02/0ba6b1e0e5c743c9b32fd60cb80acf53.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215134000 +0100" channel="C168.api.telerama.fr" stop="20261215135000 +0100">
+    <title>Météo midi</title>
+    <desc lang="fr">Le bulletin météo de la mi-journée.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/14/827f285a741a4a0e838e85904a262af9.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215135000 +0100" channel="C168.api.telerama.fr" stop="20261215155000 +0100">
+    <title>Père Noël incognito</title>
+    <desc lang="fr">Sydney Larkin, journaliste et mère célibataire d'un petit garçon, Oliver, brigue un poste au sein d'une chaîne de télévision. Mais pour cela, il lui faudrait décrocher un scoop. La chance lui sourit grâce aux actions surprises d'un mystérieux et généreux Père Noël. Celui-ci est en réalité Cole Hauer, un riche homme d'affaires. Mais, soucieux de conserver l'anonymat, il se fait passer pour un confrère auprès de Sydney...</desc>
+    <credits>
+      <director> Marita Grabiak </director>
+      <actor>Erin Cahill</actor>
+      <actor>Kevin McGarry</actor>
+      <actor>Jaden Oehr</actor>
+      <actor>Hamza Fouad</actor>
+      <actor>Patrick Duffy</actor>
+      <actor>Jaclyn Smith</actor>
+      <actor>Catherine Lough Haggquist</actor>
+      <actor>Paralee Cook</actor>
+      <actor>Ronald Patrick Thompson</actor>
+      <actor>Ron Kologie</actor>
+      <actor>Jasmine Lukuku</actor>
+      <actor>Heather-Claire Nortey</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="hours">2</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/04/cd570c8b519340d1874a1581bbc432c5.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215155000 +0100" channel="C168.api.telerama.fr" stop="20261215165500 +0100">
+    <title>La meilleure boulangerie de France</title>
+    <desc lang="fr">Bruno Cormerais, Noëmie Honiat et Michel Sarran se lancent à nouveau à la découverte des meilleures boulangeries de France. En les mettant à l'épreuve dans leurs établissements, et au travers de défis taillés sur mesure, ils les jugeront avec appétit, gourmandise et bienveillance.</desc>
+    <category lang="fr">jeu</category>
+    <length units="minutes">65</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/17/260badd922d0421c9fb9f65b2e8ba8ea.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215165500 +0100" channel="C168.api.telerama.fr" stop="20261215171500 +0100">
+    <title>Plus belle la vie, encore plus belle</title>
+    <desc lang="fr">Après un revers judiciaire, les habitants commencent à perdre espoir. Au commissariat, les enquêteurs découvrent de nouveaux éléments inquiétants. Une parenthèse de luxe réserve à Barbara, Chloé et Emma quelques surprises...</desc>
+    <credits>
+      <director> Marion Lallier</director>
+      <director>Nicolas Viegeolat</director>
+      <director>Olivier Chapelle</director>
+      <director>Lionel Smila</director>
+      <director>Pascal Heylbroeck </director>
+      <actor>Laurent Kérusoré</actor>
+      <actor>Léa François</actor>
+      <actor>Stéphane Henon</actor>
+      <actor>Sylvie Flepp</actor>
+      <actor>Anne Décis</actor>
+      <actor>Cécilia Hornus</actor>
+    </credits>
+    <category lang="fr">feuilleton</category>
+    <length units="minutes">20</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/27/d1ce171964e7499391f404963d479d80.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215171500 +0100" channel="C168.api.telerama.fr" stop="20261215181800 +0100">
+    <title>La roue de la fortune</title>
+    <desc lang="fr">Des candidats vont tenter leur chance pour dénicher les mots et expressions cachés, tout en espérant décrocher le...</desc>
+    <credits>
+      <presenter> Eric Antoine </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">63</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/04/dd1331e2e7e646f5a8f77e07e7b6e720.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215181800 +0100" channel="C168.api.telerama.fr" stop="20261215182000 +0100">
+    <title>Dans votre canap'</title>
+    <desc lang="fr">Chaque jour, Sophie Pendeville fait part aux téléspectateurs des moments forts de la journée en présentant les émissions des trois chaînes, les contenus RTL play, l'actualité des radios, des actions concours, ainsi que les sorties cinéma et certains événements.</desc>
+    <credits>
+      <presenter> Sophie Pendeville </presenter>
+    </credits>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">2</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/b7b059e508394e9490742d0bd13ef79f.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215182000 +0100" channel="C168.api.telerama.fr" stop="20261215190000 +0100">
+    <title>Septante et un</title>
+    <desc lang="fr">Un candidat unique affronte un public en studio. Pour gagner, il doit avoir éliminé la totalité du public à la fin de la dixième épreuve.</desc>
+    <credits>
+      <presenter> Jean-Michel Zecca </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/22/197ec40d440f4ccc86a8c71cb1425df3.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215190000 +0100" channel="C168.api.telerama.fr" stop="20261215194000 +0100">
+    <title>RTL info 19 heures</title>
+    <desc lang="fr">L'information est le coeur d'activité de la chaîne RTL tvi. L'ensemble des équipes de la rédaction se mobilise afin de donner aux téléspectateurs les informations les plus fraîches lors de chaque édition de son journal quotidien. Information nationale et internationale, faits divers locaux, événements sportif ou festifs, rien de ce qui concerne l'actualité n'échappe aux journalistes de la rédaction.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/12/25/087e887dff9e44199db652ba12bbff55.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215194000 +0100" channel="C168.api.telerama.fr" stop="20261215195000 +0100">
+    <title>Météo d'avant-soirée</title>
+    <desc lang="fr">Le bulletin météo du soir.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/14/827f285a741a4a0e838e85904a262af9.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215195000 +0100" channel="C168.api.telerama.fr" stop="20261215202000 +0100">
+    <title>Enquêtes</title>
+    <desc lang="fr">"Enquêtes" propose de revenir sur diverses interventions à Bruxelles avec des arrestations et interpellations en tout genre. C'est également l'occasion de découvrir, ou redécouvrir, divers reportages réalisés sur les équipes des pompiers de Liège et de Charleroi avec des images embarquées prises lors des opérations de secours.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/01/5d0d1bcac9c64d8a8e58cc2013e60f03.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215202000 +0100" channel="C168.api.telerama.fr" stop="20261215221000 +0100">
+    <title>Mes très chers enfants</title>
+    <desc lang="fr">Chantal et Christian, deux retraités, ne voient leurs enfants, Sandrine et Stéphane, qu'à de très rares occasions. Ces derniers les évitent même au téléphone. Dernier affront : ils ne passeront pas Noël avec leurs parents ! Pour se venger, Chantal et Christian décident de leur faire croire à un gain exceptionnel à la loterie. Evidemment, Sandrine et Stéphane arrivent dare-dare. Mais pour être crédible, le couple va devoir créer toute une mise en scène ; une débauche d'énergie qui pourrait au final leur coûter cher...</desc>
+    <credits>
+      <director> Alexandra Leclère </director>
+      <actor>Josiane Balasko</actor>
+      <actor>Didier Bourdon</actor>
+      <actor>Marilou Berry</actor>
+      <actor> Ben</actor>
+      <actor>Laurent Stocker</actor>
+      <actor>Joséphine de Meaux</actor>
+      <actor> Estéban</actor>
+      <actor>Julia Boutteville</actor>
+      <actor>Lise Lamétrie</actor>
+      <actor>Jean-Noël Martin</actor>
+      <actor>Mustapha Abourachid</actor>
+      <actor>Nicolas Ballay</actor>
+      <writer> Alexandra Leclère </writer>
+    </credits>
+    <date> 2021 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">110</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/12/01/e35a4510eee1433ea2d84baabab30e8c.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215221000 +0100" channel="C168.api.telerama.fr" stop="20261215225000 +0100">
+    <title>Lucky Luke</title>
+    <desc lang="fr">Saison:1 - Episode:7 - Luke, Charlie et Louise ont fini par découvrir que Zee voulait assassiner le Président des Etats-Unis lors d'une soirée mondaine au ranch Herrero. S'y infiltrant, ils réalisent qu'ils sont tombés dans un nid de serpents. Cernés de toutes parts, ils cherchent leur salut auprès du plus instable des alliés, l'excentrique Don Herrero, un homme que Luke a connu sous le nom d'Empereur Smith...</desc>
+    <credits>
+      <director>Mathieu Leblanc</director>
+      <director>Thomas Mansuy</director>
+      <actor>Alban Lenoir</actor>
+      <actor>Billie Blain</actor>
+      <actor>Alice Taglioni</actor>
+      <actor>Jérôme Niel</actor>
+      <actor>Victor Le Blond</actor>
+      <actor>Camille Chamoux</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">40</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/73d48785c236448b94d56e951648720f.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215225000 +0100" channel="C168.api.telerama.fr" stop="20261215233600 +0100">
+    <title>Lucky Luke</title>
+    <desc lang="fr">Saison:1 - Episode:8 - Luke, Charlie et Louise se sont mis en travers de la route de Zee et de son attentat. Ils sont désormais coincés avec le Président Lincoln et son escorte, en pleine embuscade au coeur des montagnes. Mais le pire est à venir. L'homme que Zee a placé à la tête de son armée est celui qui a volé à Luke son amour et sa jeunesse. Le seul homme que le cow-boy craint est la Foudre...</desc>
+    <credits>
+      <director>Mathieu Leblanc</director>
+      <director>Thomas Mansuy</director>
+      <director>Benjamin Rocher</director>
+      <actor>Alban Lenoir</actor>
+      <actor>Billie Blain</actor>
+      <actor>Alice Taglioni</actor>
+      <actor>Jérôme Niel</actor>
+      <actor>Victor Le Blond</actor>
+      <actor>Camille Chamoux</actor>
+      <actor>Sarah Suco</actor>
+      <actor>Arnaud Binard</actor>
+      <actor>Bruno Gouery</actor>
+      <actor>Benjamin Georjon</actor>
+      <actor>Esteban Vial</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">46</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/c88decbfc73e442eb295350e7da717d7.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215233600 +0100" channel="C168.api.telerama.fr" stop="20261215234000 +0100">
+    <title>Météo soir</title>
+    <desc lang="fr">Quel temps fera-t-il demain ? Les bulletins météo tiennent au courant des prévisions. La pluie et le beau temps, annoncés par des spécialistes.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">4</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/14/827f285a741a4a0e838e85904a262af9.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215234000 +0100" channel="C168.api.telerama.fr" stop="20261215235000 +0100">
+    <title>Accès VIP</title>
+    <desc lang="fr">Une personnalité issue du cinéma, de la musique, de la littérature, du théâtre, de l'humour ou encore des arts visuels, partage son actualité, mais aussi son parcours.</desc>
+    <credits>
+      <presenter> Sandrine Dans </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">10</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/02/bfb1d9bdb6fd460f96f95010eee5f3e5.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215235000 +0100" channel="C168.api.telerama.fr" stop="20261216003500 +0100">
+    <title>RTL info 19 heures</title>
+    <desc lang="fr">L'information est le coeur d'activité de la chaîne RTL tvi. L'ensemble des équipes de la rédaction se mobilise afin de donner aux téléspectateurs les informations les plus fraîches lors de chaque édition de son journal quotidien. Information nationale et internationale, faits divers locaux, événements sportif ou festifs, rien de ce qui concerne l'actualité n'échappe aux journalistes de la rédaction.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/12/25/087e887dff9e44199db652ba12bbff55.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214233100 +0100" channel="C187.api.telerama.fr" stop="20261215002400 +0100">
+    <title>Europa et Conference League Magazine</title>
+    <desc lang="fr">Toute l'actualité de la Ligue Europa et de la Ligue Conférence de football. Résumé des matches et actualité.</desc>
+    <category lang="fr">magazine-sportif</category>
+    <length units="minutes">53</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/07/a3d58f96f6584189b461c77dacaa5fa9.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215002400 +0100" channel="C187.api.telerama.fr" stop="20261215005500 +0100">
+    <title>Ici tout commence</title>
+    <desc lang="fr">Saison:7 - Episode:1589 - Ninon et Loup soutiennent Bianca, coûte que coûte. Au Secret Santa de l'Institut, Nils s'amuse à jouer les trouble-fête. Carla fait le lien entre sa mère et sa tante.</desc>
+    <credits>
+      <director>Céline Guerraz</director>
+      <director>Thierry Peythieu</director>
+      <director>Jérôme Navarro</director>
+      <director>Liam Engle</director>
+      <director>Laurent de Vismes</director>
+      <actor>Benjamin Baroche</actor>
+      <actor>Elsa Lunghini</actor>
+      <actor>Catherine Marchal</actor>
+      <actor>Azize Diabaté Abdoulaye</actor>
+      <actor>Catherine Davydzenka</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Frédéric Diefenthal</actor>
+      <actor>Stéphane Blancafort</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">31</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/11/ab4d1b63dc364404a588af65daebc472.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">6.1588.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215005500 +0100" channel="C187.api.telerama.fr" stop="20261215060000 +0100">
+    <title>Boucle de nuit</title>
+    <desc lang="fr">Rediffusion du programme en boucle toute la nuit jusqu'au matin.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">305</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/26/4561dd784aba4f1fb931ecb9920ca1c0.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215060000 +0100" channel="C187.api.telerama.fr" stop="20261215090600 +0100">
+    <title>Le réveil de Tipik</title>
+    <desc lang="fr">Réveillez-vous tous les matins de avec Marco Hélo et François et la team du morning, qui relève le défi de offrir une matinée de 6h à 9h dans la joie et bonne humeur, parce qu'on en a tous besoin ! Participez également vous-même à cette matinale encore plus intéractive avec au programme, des sujets de notre quotidien, sans filtre et sans pression, mais également des chroniques d'humour, plein de jeux, et le tout accompagné par le meilleur de la playlist Tipik.</desc>
+    <credits>
+      <presenter> Marco Leulier </presenter>
+    </credits>
+    <category lang="fr">talk-show</category>
+    <length units="minutes">186</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/06/18/5f20195904814592a15a50bee6879a15.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215090600 +0100" channel="C187.api.telerama.fr" stop="20261215094100 +0100">
+    <title>Ici tout commence</title>
+    <desc lang="fr">Saison:7 - Episode:1589 - Ninon et Loup soutiennent Bianca, coûte que coûte. Au Secret Santa de l'Institut, Nils s'amuse à jouer les trouble-fête. Carla fait le lien entre sa mère et sa tante.</desc>
+    <credits>
+      <director>Céline Guerraz</director>
+      <director>Thierry Peythieu</director>
+      <director>Jérôme Navarro</director>
+      <director>Liam Engle</director>
+      <director>Laurent de Vismes</director>
+      <actor>Benjamin Baroche</actor>
+      <actor>Elsa Lunghini</actor>
+      <actor>Catherine Marchal</actor>
+      <actor>Azize Diabaté Abdoulaye</actor>
+      <actor>Catherine Davydzenka</actor>
+      <actor>Vanessa Demouy</actor>
+      <actor>Frédéric Diefenthal</actor>
+      <actor>Stéphane Blancafort</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/11/ab4d1b63dc364404a588af65daebc472.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">6.1588.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215094100 +0100" channel="C187.api.telerama.fr" stop="20261215103100 +0100">
+    <title>Call the Midwife</title>
+    <desc lang="fr">Saison:9 - Episode:1 - Les médecins et les sages-femmes de Nonnatus House entreprennent un voyage sur une île écossaise, isolée mais idyllique, où les résidents ont désespérément besoin de leurs services. Exposés aux éléments déchaînés, ils opèrent dans des conditions difficiles avec un accès limité à l'eau et à l'électricité pour aider leurs patients. Ils doivent se dépêcher pour revenir à temps pour se réunir à Poplar pour Noël...</desc>
+    <credits>
+      <director>Syd Macartney</director>
+      <actor>Miriam Margolyes</actor>
+      <actor>Ella Bruccoleri</actor>
+      <actor>Cliff Parisi</actor>
+      <actor>Annabelle Apsion</actor>
+      <actor>Jennifer Kirby</actor>
+      <actor>Helen George</actor>
+      <actor>Leonie Elliott</actor>
+      <actor>Jenny Agutter</actor>
+      <actor>Linda Bassett</actor>
+      <actor>Alice Brown</actor>
+      <actor>April Rae Hoang</actor>
+      <actor>Georgie Glen</actor>
+      <writer>Heidi Thomas</writer>
+      <writer>Jennifer Worth</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">50</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/48e604ba1d19493bb667eb69ee7d473f.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">8.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215103100 +0100" channel="C187.api.telerama.fr" stop="20261215112300 +0100">
+    <title>Call the Midwife</title>
+    <desc lang="fr">Saison:9 - Episode:2 - Les médecins et les sages-femmes de Nonnatus House entreprennent un voyage sur une île écossaise, isolée mais idyllique, où les résidents ont désespérément besoin de leurs services. Exposés aux éléments déchaînés, ils opèrent dans des conditions difficiles avec un accès limité à l'eau et à l'électricité pour aider leurs patients. Ils doivent se dépêcher pour revenir à temps pour se réunir à Poplar pour Noël...</desc>
+    <credits>
+      <director>Syd Macartney</director>
+      <actor>Miriam Margolyes</actor>
+      <actor>Ella Bruccoleri</actor>
+      <actor>Cliff Parisi</actor>
+      <actor>Annabelle Apsion</actor>
+      <actor>Jennifer Kirby</actor>
+      <actor>Helen George</actor>
+      <actor>Leonie Elliott</actor>
+      <actor>Jenny Agutter</actor>
+      <actor>Linda Bassett</actor>
+      <actor>Alice Brown</actor>
+      <actor>April Rae Hoang</actor>
+      <actor>Georgie Glen</actor>
+      <writer>Heidi Thomas</writer>
+      <writer>Jennifer Worth</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">52</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/02/97d526a8ab7649df8545a85c98cc9c6d.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">8.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215112300 +0100" channel="C187.api.telerama.fr" stop="20261215120800 +0100">
+    <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
+    <desc lang="fr">Parce que les maisons sont remplies de babioles insolites qui ne demandent qu'à trouver acquéreurs, des spécialistes accompagnent les propriétaires d'objets tout au long des étapes susceptibles de les mener à la vente.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/29/bc1cf844435940eb9d8ea8046f6300fe.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215112300 +0100" channel="C187.api.telerama.fr" stop="20261215120800 +0100">
+    <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
+    <desc lang="fr">Parce que les maisons sont remplies de babioles insolites qui ne demandent qu'à trouver acquéreurs, des spécialistes accompagnent les propriétaires d'objets tout au long des étapes susceptibles de les mener à la vente.</desc>
+    <credits>
+      <presenter> Julia Vignali </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/29/bc1cf844435940eb9d8ea8046f6300fe.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215120800 +0100" channel="C187.api.telerama.fr" stop="20261215125900 +0100">
+    <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
+    <desc lang="fr">Parce que les maisons sont remplies de babioles insolites qui ne demandent qu'à trouver acquéreurs, des spécialistes accompagnent les propriétaires d'objets tout au long des étapes susceptibles de les mener à la vente.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">51</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/29/bc1cf844435940eb9d8ea8046f6300fe.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215120800 +0100" channel="C187.api.telerama.fr" stop="20261215125900 +0100">
+    <title>Affaire conclue, tout le monde a quelque chose à vendre</title>
+    <desc lang="fr">Parce que les maisons sont remplies de babioles insolites qui ne demandent qu'à trouver acquéreurs, des spécialistes accompagnent les propriétaires d'objets tout au long des étapes susceptibles de les mener à la vente.</desc>
+    <credits>
+      <presenter> Julia Vignali </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">51</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/29/bc1cf844435940eb9d8ea8046f6300fe.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215125900 +0100" channel="C187.api.telerama.fr" stop="20261215133000 +0100">
+    <title>N'oubliez pas les paroles</title>
+    <desc lang="fr">Nagui invite tous les amoureux de chanson française à venir chanter pour décrocher le micro d'argent. Dans *N'oubliez pas les paroles*, le plateau devient un grand karaoké où bien retenir les paroles peut tout changer !</desc>
+    <credits>
+      <presenter> Nagui </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">31</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/26/8e37820f84cf40e09282160a545927a7.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215133000 +0100" channel="C187.api.telerama.fr" stop="20261215140400 +0100">
+    <title>N'oubliez pas les paroles</title>
+    <desc lang="fr">Nagui invite tous les amoureux de chanson française à venir chanter pour décrocher le micro d'argent. Dans *N'oubliez pas les paroles*, le plateau devient un grand karaoké où bien retenir les paroles peut tout changer !</desc>
+    <credits>
+      <presenter> Nagui </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">34</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/26/8e37820f84cf40e09282160a545927a7.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215140400 +0100" channel="C187.api.telerama.fr" stop="20261215143200 +0100">
+    <title>Plus belle la vie</title>
+    <desc lang="fr">Episode 3880 Le piège tendu à Pavel échoue à cause d'une taupe. Barbara n'a pas totalement conscience de la responsabilité qu'elle a vis-à-vis de Rémi.</desc>
+    <credits>
+      <director> David Chamak</director>
+      <director>Didier Grousset </director>
+      <actor>Laurent Kérusoré</actor>
+    </credits>
+    <category lang="fr">feuilleton</category>
+    <length units="minutes">28</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/07/7600f9dbbcdd43a78e3ec76392fcef8d.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215143200 +0100" channel="C187.api.telerama.fr" stop="20261215150500 +0100">
+    <title>Plus belle la vie</title>
+    <desc lang="fr">Episode 3881 Alors que César se retrouve en mauvaise posture, Boher va-t-il réussir à raisonner l'intrus qu'il a découvert chez lui ? De son côté, Tom se retrouve en plein yo-yo émotionnel le jour de son épreuve de français.</desc>
+    <credits>
+      <director> Marie-Pascale Laurencelle</director>
+      <director>Frantz Koenig </director>
+    </credits>
+    <category lang="fr">feuilleton</category>
+    <length units="minutes">33</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/07/7600f9dbbcdd43a78e3ec76392fcef8d.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215150500 +0100" channel="C187.api.telerama.fr" stop="20261215154900 +0100">
+    <title>En vrai de vrai</title>
+    <desc lang="fr">En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team.</desc>
+    <credits>
+      <presenter> Mariam Alard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">44</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/21/fbdf75b6054d4856a811f91f4b45a3a7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215154900 +0100" channel="C187.api.telerama.fr" stop="20261215172200 +0100">
+    <title>Coup de foudre au village de Noël</title>
+    <desc lang="fr">Alors qu'elle concilie déjà difficilement un emploi très prenant et son rôle de mère célibataire, Summer apprend une bien mauvaise nouvelle à quelques jours de Noël. En effet, la jeune femme découvre que sa mère, Vivian, vient d'être mise à la porte de son logement. Malgré sa vie bien remplie, Summer n'hésite pas un seul instant et propose d'accueillir cette dernière sous le toit qu'elle partage avec Chloé, sa fille âgée de neuf ans. A peine arrivée, Vivian insiste pour installer un mystérieux et fort encombrant village de Noël en plein milieu du salon. Réticente, Summer finit par accepter, ignorant que l'objet possède des pouvoirs magiques...</desc>
+    <credits>
+      <director> Jason Furukawa </director>
+      <actor>Alison Sweeney</actor>
+      <actor>Luke MacFarlane</actor>
+      <actor>Marlo Thomas</actor>
+      <actor>Maesa Nicholson</actor>
+      <actor>Maria Turner</actor>
+      <actor>Alaysia Jackson</actor>
+      <actor>Trae Maridadi</actor>
+      <actor>Ryan Mah</actor>
+      <actor>Suzanne Ristic</actor>
+      <actor>Kareem Malcolm</actor>
+      <actor>Madonna Gonzalez</actor>
+      <actor>Todd Matthews</actor>
+    </credits>
+    <category lang="fr">telefilm</category>
+    <length units="minutes">93</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/17/ea8fb90fdee14cd1a511444c305fc4c1.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215172200 +0100" channel="C187.api.telerama.fr" stop="20261215175300 +0100">
+    <title>N'oubliez pas les paroles</title>
+    <desc lang="fr">Nagui invite tous les amoureux de chanson française à venir chanter pour décrocher le micro d'argent. Dans *N'oubliez pas les paroles*, le plateau devient un grand karaoké où bien retenir les paroles peut tout changer !</desc>
+    <credits>
+      <presenter> Nagui </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">31</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/26/8e37820f84cf40e09282160a545927a7.jpg" />
+    <country lang="fr">France</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215175300 +0100" channel="C187.api.telerama.fr" stop="20261215182900 +0100">
+    <title>N'oubliez pas les paroles</title>
+    <desc lang="fr">Nagui invite tous les amoureux de chanson française à venir chanter pour décrocher le micro d'argent. Dans *N'oubliez pas les paroles*, le plateau devient un grand karaoké où bien retenir les paroles peut tout changer !</desc>
+    <credits>
+      <presenter> Nagui </presenter>
+    </credits>
+    <category lang="fr">jeu</category>
+    <length units="minutes">36</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/26/8e37820f84cf40e09282160a545927a7.jpg" />
+    <country lang="fr">France</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215182900 +0100" channel="C187.api.telerama.fr" stop="20261215191400 +0100">
+    <title>Un hiver à petits prix : les astuces pour dépenser moins</title>
+    <desc lang="fr">En 2024, un Français sur cinq disait souffrir du froid pendant les mois d'hiver. Un chiffre qui s'explique par l'augmentation constante des prix de l'énergie. Alors à l'approche de l'hiver, de plus en plus de Français sont prêts à tout essayer pour éviter de voir leur facture de chauffage exploser.</desc>
+    <credits>
+      <director> Vincent Martin </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">45</length>
+    <country lang="fr">France</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215191400 +0100" channel="C187.api.telerama.fr" stop="20261215200500 +0100">
+    <title>Van ou camping-car : ils ont fait leur choix</title>
+    <desc lang="fr">Fourgons aménagés, camping-cars XXL, accessoires ultra optimisés : la van life séduit de plus en plus de Français en quête de liberté et d'évasion. Du véhicule compact aux véritables maisons sur roues, chacun cherche la formule idéale pour voyager autrement. Mais derrière cet engouement, un véritable marché s'est développé. Aménageurs, fabricants et nouvelles marques rivalisent d'ingéniosité pour séduire des clients prêts à investir parfois des sommes considérables. ️Confort, mobilité, nouvelles tendances : derrière ces choix de vie, une question centrale : van compact ou camping-car tout équipé, quel modèle séduit vraiment les Français ?</desc>
+    <credits>
+      <director> Alex Pittavino </director>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">51</length>
+    <country lang="fr">Belgique</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215200500 +0100" channel="C187.api.telerama.fr" stop="20261215205000 +0100">
+    <title>En vrai de vrai</title>
+    <desc lang="fr">En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team.</desc>
+    <credits>
+      <presenter> Mariam Alard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">45</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/21/fbdf75b6054d4856a811f91f4b45a3a7.jpg" />
+    <country lang="fr">Belgique</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215205000 +0100" channel="C187.api.telerama.fr" stop="20261215220700 +0100">
+    <title>C'est quoi notre problème avec l'alimentation ?</title>
+    <desc lang="fr">Manger n'a jamais été aussi accessible, ni aussi déroutant. Dans ce récit, le journaliste Tristan Godaert décrypte comment nous avons progressivement perdu le contrôle de nos assiettes. Du téléphone qui nous bombarde d'injonctions contradictoires aux rayons des supermarchés saturés de produits ultra-transformés, il expose les rouages d'un système qui oriente nos envies à notre insu. Entre le culte de la performance dicté par la salle de sport et l'éclatement des repères autour de la table familiale, il révèle l'urgence de reprendre le pouvoir sur notre alimentation.</desc>
+    <credits>
+      <director> Quentin Moll-Van Roye</director>
+      <director>Gilles Dej</director>
+      <director>Léa Dubuc </director>
+      <writer> Léa Dubuc </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">77</length>
+    <country lang="fr">Belgique</country>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215220700 +0100" channel="C187.api.telerama.fr" stop="20261215230400 +0100">
+    <title>Pharma : qui fixe le prix de la vie ?</title>
+    <desc lang="fr">Aux quatre coins du monde, les diplômés en médecine prêtent le serment d'Hippocrate, qui promet des soins de santé accessibles à tous : ces mots, répétés en écho, sonnent bientôt comme une promesse trahie. Un homme sur deux, une femme sur trois sera un jour frappé par un cancer ou une maladie dévastatrice. Les traitements existent, thérapies géniques ou immunothérapies ciblées, mais naissent surtout dans les laboratoires américains, et, ironie de l'affaire, ils sont inventés par des Européens expatriés. Or l'administration Trump a bouleversé le financement de la recherche. Alors que de nombreux scientifiques reviennent sur le vieux continent, l'Europe saura-t-elle saisir cette opportunité tout en développant des traitements accessibles à tous ?</desc>
+    <credits>
+      <director> Arnaud Zajtman </director>
+      <writer> Arnaud Zajtman </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">57</length>
+    <country lang="fr">Belgique</country>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215230400 +0100" channel="C187.api.telerama.fr" stop="20261215234700 +0100">
+    <title>En vrai de vrai</title>
+    <desc lang="fr">En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team.</desc>
+    <credits>
+      <presenter> Mariam Alard </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">43</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/21/fbdf75b6054d4856a811f91f4b45a3a7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215234700 +0100" channel="C187.api.telerama.fr" stop="20261216013900 +0100">
+    <title>Louise Violet</title>
+    <desc lang="fr">1889. Envoyée dans un village de la campagne française, Louise Violet, une institutrice idéaliste et ex-communarde, est chargée d'y imposer l'école de la République, devenue gratuite, laïque, et surtout obligatoire depuis le vote des lois Ferry. Elle saisit immédiatement que sa mission sera difficile. En effet, les habitants de la bourgade, pour la plupart des paysans, considèrent l'éducation comme une perte de temps et ont besoin des bras de leurs enfants pour les travaux agricoles. A force de courage et d'abnégation, Louise parvient progressivement à les convaincre d'adhérer à son noble projet...</desc>
+    <credits>
+      <director> Eric Besnard </director>
+      <actor>Alexandra Lamy</actor>
+      <actor>Grégory Gadebois</actor>
+      <actor>Jérôme Kircher</actor>
+      <actor>Jérémy Lopez</actor>
+      <actor>Patrick Pineau</actor>
+      <actor>Annie Mercier</actor>
+      <actor>Julie Moulier</actor>
+      <actor>Géraldine Martineau</actor>
+      <actor>Grégoire Tachnakian</actor>
+      <actor>Pauline Serieys</actor>
+      <actor>Manon Maindivide</actor>
+      <actor>Ernest Mourier</actor>
+      <writer> Eric Besnard </writer>
+    </credits>
+    <date> 2024 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">112</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/20/e27d63a179ac442cad500edf31fba71a.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+    <star-rating system="Telerama">
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214235000 +0100" channel="C377.api.telerama.fr" stop="20261215050000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">310</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215050000 +0100" channel="C377.api.telerama.fr" stop="20261215060000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="hours">1</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215060000 +0100" channel="C377.api.telerama.fr" stop="20261215100000 +0100">
+    <title>Le Good Morning</title>
+    <desc lang="fr">Pour démarrer la journée en mode #FeelGood avec Maria, Olivier, Valentino et Gary.</desc>
+    <category lang="fr">clips</category>
+    <length units="hours">4</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/29/57e8c5626ed641129902afb3032882db.jpg" />
+    <country lang="fr">Belgique</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215100000 +0100" channel="C377.api.telerama.fr" stop="20261215131500 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">195</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215131500 +0100" channel="C377.api.telerama.fr" stop="20261215134500 +0100">
+    <title>Plus belle la vie, encore plus belle</title>
+    <desc lang="fr">Au Mistral, les choix d'un membre du collectif pourraient bien lui coûter cher. Jennifer, quant à elle, s'interroge sur l'attitude troublante de son nouveau superviseur. Pour Baptiste et Djawad, les vacances de Noël se jouent sur un coup de dés...</desc>
+    <credits>
+      <director> Marion Lallier</director>
+      <director>Nicolas Viegeolat</director>
+      <director>Olivier Chapelle</director>
+      <director>Lionel Smila</director>
+      <director>Pascal Heylbroeck </director>
+      <actor>Laurent Kérusoré</actor>
+      <actor>Léa François</actor>
+      <actor>Stéphane Henon</actor>
+      <actor>Sylvie Flepp</actor>
+      <actor>Anne Décis</actor>
+      <actor>Cécilia Hornus</actor>
+    </credits>
+    <category lang="fr">feuilleton</category>
+    <length units="minutes">30</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/27/d1ce171964e7499391f404963d479d80.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215134500 +0100" channel="C377.api.telerama.fr" stop="20261215151000 +0100">
+    <title>Cyril et la famille</title>
+    <desc lang="fr">Autour de Cyril Hanouna, une bande aux caractères bien trempés et aux profils variés, débat et parle sans langue de bois de tous les sujets qui préoccupent les Français.</desc>
+    <credits>
+      <presenter> Cyril Hanouna </presenter>
+    </credits>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">85</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/20/a7855d32721b413997b8d79984fe4ab6.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215151000 +0100" channel="C377.api.telerama.fr" stop="20261215165000 +0100">
+    <title>Tout beau, tout n9uf</title>
+    <desc lang="fr">L'animateur Cyril Hanouna fait son grand retour à la télévision avec le talk-show "Tout beau, tout n9uf" (#TBT9) et l'envie de faire rire, réagir et rassembler avec un concentré d'énergie, de liberté et de bonne humeur dans lequel les news, les chroniques et les happenings les plus surprenants se succèdent pour offrir près de trois heures de divertissement quotidien.</desc>
+    <credits>
+      <presenter> Cyril Hanouna </presenter>
+    </credits>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">100</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/c570f14f3d9846fa9ef45081b70217c8.jpg" />
+    <country lang="fr">France</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215165000 +0100" channel="C377.api.telerama.fr" stop="20261215182000 +0100">
+    <title>Cyril et la famille</title>
+    <desc lang="fr">Autour de Cyril Hanouna, une bande aux caractères bien trempés et aux profils variés, débat et parle sans langue de bois de tous les sujets qui préoccupent les Français.</desc>
+    <credits>
+      <presenter> Cyril Hanouna </presenter>
+    </credits>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/20/a7855d32721b413997b8d79984fe4ab6.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215182000 +0100" channel="C377.api.telerama.fr" stop="20261215200000 +0100">
+    <title>Tout beau, tout n9uf</title>
+    <desc lang="fr">L'animateur Cyril Hanouna fait son grand retour à la télévision avec le talk-show "Tout beau, tout n9uf" (#TBT9) et l'envie de faire rire, réagir et rassembler avec un concentré d'énergie, de liberté et de bonne humeur dans lequel les news, les chroniques et les happenings les plus surprenants se succèdent pour offrir près de trois heures de divertissement quotidien.</desc>
+    <credits>
+      <presenter> Cyril Hanouna </presenter>
+    </credits>
+    <category lang="fr">divertissement</category>
+    <length units="minutes">100</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/11/30/c570f14f3d9846fa9ef45081b70217c8.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215200000 +0100" channel="C377.api.telerama.fr" stop="20261215220000 +0100">
+    <title>Y'a que la vérité qui compte</title>
+    <desc lang="fr">Pascal Bataille et Laurent Fontaine, toujours complices et sincères, portent l'émission avec bienveillance et engagement et offrent un espace rare où la parole se libère. A leurs côtés, deux figures incontournables : Rebecca Hampton, soutien des invités en coulisses, et Sam, qui ouvre la voie vers la vérité.</desc>
+    <credits>
+      <presenter> Laurent Bataille </presenter>
+    </credits>
+    <category lang="fr">divertissement</category>
+    <length units="hours">2</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/09/27/8ff1e2ae87be4d8ab470f23e2621e9d9.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215220000 +0100" channel="C377.api.telerama.fr" stop="20261215233000 +0100">
+    <title>Les secrets du paranormal</title>
+    <desc lang="fr">Au sommaire : "Extra-terrestres : Ces preuves que les Etats-Unis cachent au monde entier". - "L'Arche d'Alliance", - "Lac Piru : Les noyades inexpliquées d'un lieu maudit". - "Arne Johnson : l'effrayante histoire d'une possession démoniaque".</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">90</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/17/43fa7592e0554eab88105223b440b3ce.jpg" />
+    <country lang="fr">France</country>
+    <rating system="CSA">
+      <value>-10</value>
+      <icon src="http://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Moins10svg/200px-Moins10.svg.png" />
+    </rating>
+  </programme>
+  <programme start="20261215233000 +0100" channel="C377.api.telerama.fr" stop="20261216050000 +0100">
+    <title>Shopping Hours</title>
+    <desc lang="fr">Tous vos produits préférés pour la cuisine, la salle de bain, votre voiture et votre bien-être. De quoi améliorer votre vie au quotidien, tout cela présenté en détail. Avec convivialité et pédagogie, les animateurs accueillent les téléspectateurs pour un moment sympathique et amusant, grâce à un enthousiasme communicatif.</desc>
+    <category lang="fr">magazine</category>
+    <length units="minutes">330</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/13/ec268c70bc5a41dcb46a352b18585ab7.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261214235400 +0100" channel="C892.api.telerama.fr" stop="20261215002100 +0100">
+    <title>Matière grise</title>
+    <desc lang="fr">Les émotions qui, d'ordinaire, permettent de vivre en harmonie avec notre environnement, peuvent aussi parfois rendre malades. Ces dérèglements émotionnels peuvent causer des phobies, un syndrome de stress post-traumatique ou de la dépression de même que certains troubles alimentaires.</desc>
+    <credits>
+      <presenter> Patrice Goldberg </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">27</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/01/01/7c18788d213b4952a871fa64eb4a1879.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215002100 +0100" channel="C892.api.telerama.fr" stop="20261215005700 +0100">
+    <title>Caramba</title>
+    <desc lang="fr">Joëlle Scoriels et son équipe proposent leurs coups de coeur du moment ou les coulisses des prochains événements : backstage d'un concert, la répétition d'un spectacle, le montage d'une expo, le travail d'un dessinateur de BD ou encore le tournage d'une série. Un tour d'horizon de l'actualité culturelle.</desc>
+    <credits>
+      <presenter> Joëlle Scoriels </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">36</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/8e7a3041163148a8b326428d34adeca2.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215005700 +0100" channel="C892.api.telerama.fr" stop="20261215012900 +0100">
+    <title>JT 19h30 avec interprétation en langue des signes</title>
+    <desc lang="fr">Un gros plan est fait sur les événements clés, avec un tour complet de l'actualité locale, nationale et internationale à suivre au cours de cette édition du journal télévisé avec interprétation en langue des signes. Au programme, tous les sujets qui font la une de l'actualité sur des thèmes divers et variés tels que la politique, l'économie et la culture, ou encore le sport.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">32</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/17/924c6ba154795ad3e3b86b3ed368fe4be337e198.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215012900 +0100" channel="C892.api.telerama.fr" stop="20261215055900 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Les prévisions par le service météo de la rtbf.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">270</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/7f23f0cb87d3406b892c9b06a80b2e4f.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215055900 +0100" channel="C892.api.telerama.fr" stop="20261215100000 +0100">
+    <title>Matin Première</title>
+    <desc lang="fr">Focus sur l'actualité du moment, avec une revue de presse détaillée, des débats contradictoires et variés, une information claire et précise.</desc>
+    <credits>
+      <presenter> François Heureux </presenter>
+    </credits>
+    <category lang="fr">journal</category>
+    <length units="minutes">241</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/08/28/b40557a2afda44d98f5929fe0d2d7b25.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215055900 +0100" channel="C892.api.telerama.fr" stop="20261215100000 +0100">
+    <title>Matin Première</title>
+    <desc lang="fr">Focus sur l'actualité du moment, avec une revue de presse détaillée, des débats contradictoires et variés, une information claire et précise.</desc>
+    <credits>
+      <presenter> François Heureux </presenter>
+    </credits>
+    <category lang="fr">journal</category>
+    <length units="minutes">241</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/08/28/b40557a2afda44d98f5929fe0d2d7b25.jpg" />
+    <country lang="fr">Belgique</country>
+    <new />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215100000 +0100" channel="C892.api.telerama.fr" stop="20261215103500 +0100">
+    <title>Caramba</title>
+    <desc lang="fr">Joëlle Scoriels et son équipe proposent leurs coups de coeur du moment ou les coulisses des prochains événements : backstage d'un concert, la répétition d'un spectacle, le montage d'une expo, le travail d'un dessinateur de BD ou encore le tournage d'une série. Un tour d'horizon de l'actualité culturelle.</desc>
+    <credits>
+      <presenter> Joëlle Scoriels </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">35</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/18/8e7a3041163148a8b326428d34adeca2.jpg" />
+    <country lang="fr">Belgique</country>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215103500 +0100" channel="C892.api.telerama.fr" stop="20261215112100 +0100">
+    <title>Saumon, comment on nous enfume</title>
+    <desc lang="fr">Comment l'industrie du saumon d'élevage cache-t-elle la réalité de ses pratiques aux consommateurs ? Don Stanford, activiste écossais, dénonce depuis 25 ans les conditions d'élevage désastreuses du saumon. Malgré une mortalité record atteignant parfois 85% dans certaines fermes, l'industrie continue de croître, dominée par des géants norvégiens comme Mowi. En Norvège, Ruben Oddekalv documente l'impact dévastateur des cages en mer sur l'environnement. Non seulement les rejets des élevages polluent les fjords, mais en 20 ans, 90% des inspections réalisées font le constat de violations commises dans les écloseries norvégiennes. Malgré leurs déclarations de bonnes intentions, les industriels du secteur continuent de causer des ravages écologiques et des souffrances animales.</desc>
+    <credits>
+      <director> Marie-Laure Widmer Baggiolini </director>
+      <writer> Françoise Weilhammer </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">46</length>
+    <country lang="fr">Suisse</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215112100 +0100" channel="C892.api.telerama.fr" stop="20261215123200 +0100">
+    <title>Le grand dossier - Le débat</title>
+    <desc lang="fr">A moins de cinq mois du premier tour de l'élection présidentielle en France, les sondages donnent Marine Le Pen et Jean-Luc Mélenchon en tête. Un candidat peut-il encore émerger au centre ? En cas de deuxième tour Le Pen/Mélenchon, cela mettrait-il la France "au bord de la guerre civile", comme l'a prétendu le ministre Gérald Darmanin ?</desc>
+    <credits>
+      <presenter> Julie Morelle </presenter>
+    </credits>
+    <category lang="fr">debat</category>
+    <length units="minutes">71</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/10/23/71f33b3c1534429fb17838398f425938.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215123200 +0100" channel="C892.api.telerama.fr" stop="20261215132400 +0100">
+    <title>Cap sur l'Elysée</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Le 7 juillet 2026 a marqué le lancement de la campagne présidentielle. Ce jour-là, Marine Le Pen a vu son horizon électoral se dégager. La favorite des sondages peut enfin se lancer dans la conquête de l'Elysée. A Hayange, ville de Moselle naguère fief de la gauche, le RN suscite aujourd'hui un grand espoir. A l'autre bout du pays, dans le Gard, les élus RN se mobilisent pour défendre les traditions taurines, ce qui leur vaut une certaine popularité. A Saumur, dans l'Ouest, un patron de PME s'inquiète. A Alfortville, une enseignante de français regrette qu'une classe de l'établissement a encore été fermée. Pour beaucoup de citoyens, la politique se vit au quotidien, loin des slogans et des intrigues de pouvoir. Cela ne les empêche pas de suivre la campagne présidentielle et d'avoir un avis sur les candidats et leurs programmes.</desc>
+    <credits>
+      <director>Stéphane Haumant</director>
+    </credits>
+    <date>2026</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">52</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/10/18/941d6820b98a4c35a6d53327b0b1322a.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215132400 +0100" channel="C892.api.telerama.fr" stop="20261215150100 +0100">
+    <title>Je ne suis pas un héros</title>
+    <desc lang="fr">Disponible, dévoué, incapable de dire non, Louis Ifergan, avocat junior dans un grand cabinet parisien, subit en permanence les conséquences de sa timidité et de sa trop grande gentillesse. Un jour, le trentenaire, sous le choc, apprend lors d'une banale consultation chez son médecin qu'il souffre d'une grave maladie. Après avoir annoncé la terrible nouvelle à son entourage, il constate que le comportement de ses proches change et que ces derniers sont désormais aux petits soins car très inquiets pour lui. Ravi de voir qu'il existe enfin aux yeux du monde, Louis hésite à avouer qu'il a en réalité été victime d'une erreur de diagnostic...</desc>
+    <credits>
+      <director> Rudy Milstein </director>
+      <actor>Vincent Dedienne</actor>
+      <actor>Géraldine Nakache</actor>
+      <actor>Clémence Poésy</actor>
+      <actor>Isabelle Nanty</actor>
+      <actor>Sam Karmann</actor>
+      <actor>Rabah Nait Oufella</actor>
+      <actor>Johann Dionnet</actor>
+      <actor>Rudy Milstein</actor>
+      <actor>Anna Cervinka</actor>
+      <actor>Sébastien Castro</actor>
+      <actor>Erwan Téréné</actor>
+      <actor>Marie-Sohna Condé</actor>
+      <writer> Rudy Milstein</writer>
+      <writer>Théo Courtial </writer>
+    </credits>
+    <date> 2023 </date>
+    <category lang="fr">film</category>
+    <length units="minutes">97</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/13/d9b5ab3d301d4b629b0feb6749292c4a.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215150100 +0100" channel="C892.api.telerama.fr" stop="20261215153000 +0100">
+    <title>C'est du belge</title>
+    <desc lang="fr">A bord de l'Amadeus Brillant, Gerald Watelet part à la découverte des trésors de la Moselle, de Coblence à Sarrelouis en passant par Trèves.</desc>
+    <credits>
+      <presenter> Gerald Watelet </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">29</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/ece476ef34054c5abf7fbc45827246ac.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215153000 +0100" channel="C892.api.telerama.fr" stop="20261215154500 +0100">
+    <title>Paw Patrol, la Pat'Patrouille</title>
+    <desc lang="fr">Saison:6 - Episode:10 - La Pat' Patrouille doit conduire un lamantin jusqu'au marais, avec l'aide du fermier Al et de la fermière Yumi.</desc>
+    <credits>
+      <director>Charles E. Bastien</director>
+      <writer>Ursula Ziegler-Sullivan</writer>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/05/13/b8f21c6a598241668938c3fb0c2a6d94.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">5.9.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215154500 +0100" channel="C892.api.telerama.fr" stop="20261215155600 +0100">
+    <title>Paw Patrol, la Pat'Patrouille</title>
+    <desc lang="fr">Saison:6 - Episode:6 - Harold a des supers pouvoirs grâce à un morceau de météorite. Lorsqu'il menace de transformer la Grande Vallée en île, la Super Patrouille intervient.</desc>
+    <credits>
+      <director>Charles E. Bastien</director>
+      <writer>Ursula Ziegler-Sullivan</writer>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">11</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/05/13/b8f21c6a598241668938c3fb0c2a6d94.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">5.5.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215155600 +0100" channel="C892.api.telerama.fr" stop="20261215160800 +0100">
+    <title>Paw Patrol, la Pat'Patrouille</title>
+    <desc lang="fr">Saison:6 - Episode:11 - Ryder et la Pat'patrouille partent pour un entraînement de parachute, mais Marcus préfère rester à la tour de contrôle. Katie a un problème : les chatons se sont échappés, et elle a besoin d'aide pour les récupérer. Marcus va donc endosser le rôle de chaque Pat'patrouilleur pour résoudre ce problème. - Le Capitaine Turbot pêche sur la mer gelée. Il aperçoit au loin deux cerfs coincés sur la glace et se retrouve bloqué à son tour en voulant les secourir. C'est là que la Pat'patrouille intervient et sauve tout le monde...</desc>
+    <credits>
+      <director>Charles E. Bastien</director>
+      <actor>Lukas Engel</actor>
+      <actor>Solomon Brown</actor>
+      <actor>Peter Cugno</actor>
+      <actor>Ron Pardo</actor>
+      <actor>Wyatt White</actor>
+      <writer>Louise Moon</writer>
+      <writer>Ursula Ziegler-Sullivan</writer>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">12</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/05/13/b8f21c6a598241668938c3fb0c2a6d94.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">5.10.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215160800 +0100" channel="C892.api.telerama.fr" stop="20261215162000 +0100">
+    <title>Paw Patrol, la Pat'Patrouille</title>
+    <desc lang="fr">Saison:6 - Episode:11 - La Pat' Patrouille sauve le capitaine Turbot et François lors d'un concours d'observation d'oiseaux.</desc>
+    <credits>
+      <director>Charles E. Bastien</director>
+      <writer>Ursula Ziegler-Sullivan</writer>
+    </credits>
+    <date>2019</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">12</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/4ed7834774604122a9863c0cd435cc39.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">5.10.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215162000 +0100" channel="C892.api.telerama.fr" stop="20261215163100 +0100">
+    <title>Alice &amp; Lewis</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Suite à un malencontreux accident, Lewis intoxique le lac en faisant tomber un Tweeboudchou fétide dedans. Dérangée par l'odeur nauséabonde, la Reine ne peut plus vivre dans son château… Elle décide d'emménager chez Lewis ! Et la collocation s'avérant très vite chaotique, elle n'hésite pas à mettre nos héros dehors ! Alice et Lewis mettent alors tout en œuvre pour récupérer le foyer, quitte à pourrir la vie de sa Majesté !...</desc>
+    <credits>
+      <director>Bernard Ling</director>
+      <writer>Romain Gadiou</writer>
+      <writer>Hervé Nadler</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">11</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/08/27/cc522c68c530418091a95065571037ea.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215163100 +0100" channel="C892.api.telerama.fr" stop="20261215164400 +0100">
+    <title>Alice &amp; Lewis</title>
+    <desc lang="fr">Saison:1 - Episode:1 - Suite à un malencontreux accident, Lewis intoxique le lac en faisant tomber un Tweeboudchou fétide dedans. Dérangée par l'odeur nauséabonde, la Reine ne peut plus vivre dans son château… Elle décide d'emménager chez Lewis ! Et la collocation s'avérant très vite chaotique, elle n'hésite pas à mettre nos héros dehors ! Alice et Lewis mettent alors tout en œuvre pour récupérer le foyer, quitte à pourrir la vie de sa Majesté !...</desc>
+    <credits>
+      <director>Bernard Ling</director>
+      <writer>Romain Gadiou</writer>
+      <writer>Hervé Nadler</writer>
+    </credits>
+    <date>2020</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">13</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/21/b3482cdd64e4421199948ab7c4356352.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215164400 +0100" channel="C892.api.telerama.fr" stop="20261215165500 +0100">
+    <title>Migali</title>
+    <desc lang="fr">Un grand concours de pâtisserie Royal a lieu. Migali, qui a décidé d'improviser pour sa recette, ne collecte pas avec minutie le pollen d'une fleur, qui provoque de l'allergie.</desc>
+    <credits>
+      <director>Cédric Frémeaux</director>
+      <writer>Max Mamoud</writer>
+      <writer>Georges Tzanos</writer>
+      <writer>Cyril Deydier</writer>
+      <writer>Alexandre Arlène</writer>
+      <writer>Fabien öckto Lambert</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">11</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/09/c9f69d6689d64e9e8ca3c86d651384c0.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215165500 +0100" channel="C892.api.telerama.fr" stop="20261215170600 +0100">
+    <title>Migali</title>
+    <desc lang="fr">Les élèves sont si insupportables que Flamberge craque, victime d'un épuisement professionnel. Il est aussitôt remplacé par Scrutine, qui impose à la classe une méthode pédagogique régressive. Migali, Gredin et Lucile font tout pour que Flamberge reprenne sa place. Pas facile car l'intendant a décidé d'embrasser la carrière de chauve-pouliste ! Cependant, le Trio compte bien prouver à Flamberge qu'il est essentiel pour l'Académie et bien mieux que Scrutine...</desc>
+    <credits>
+      <director>Cédric Frémeaux</director>
+      <writer>Max Mamoud</writer>
+      <writer>Georges Tzanos</writer>
+      <writer>Cyril Deydier</writer>
+      <writer>Alexandre Arlène</writer>
+      <writer>Fabien öckto Lambert</writer>
+    </credits>
+    <category lang="fr">serie</category>
+    <length units="minutes">11</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/09/c9f69d6689d64e9e8ca3c86d651384c0.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215170600 +0100" channel="C892.api.telerama.fr" stop="20261215172800 +0100">
+    <title>20, allée de la Danse</title>
+    <desc lang="fr">Saison:1 - Episode:15 - Bilal est anxieux du retour de Mehdi de New York. Espérant renouer avec lui, il prépare des surprises, mais des révélations inattendues vont tout compromettre.</desc>
+    <credits>
+      <director>Romy Yao</director>
+      <writer>Christel Gonnard</writer>
+      <writer>Pierre Doublier</writer>
+      <writer>Elisabeth Barféty</writer>
+    </credits>
+    <date>2025</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">22</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/a24e7f519681477e954b53675f083f21.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215172800 +0100" channel="C892.api.telerama.fr" stop="20261215174000 +0100">
+    <title>Les Sisters</title>
+    <desc lang="fr">Saison:1 - Episode:47 - Pour se débarrasser de Marine, Wendy fait croire à sa petite soeur qu'elle a attrapé le virus de l'adolecence qui rend idiot. Marine veut la guérir.</desc>
+    <credits>
+      <director>Luc Vinciguerra</director>
+      <writer>Christophe Cazenove</writer>
+      <writer>William Maury</writer>
+    </credits>
+    <date>2017</date>
+    <category lang="fr">dessin-anime</category>
+    <length units="minutes">12</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/10/08/d3f58770a5694ad28da1a60c4cd6215d.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.46.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215174000 +0100" channel="C892.api.telerama.fr" stop="20261215175500 +0100">
+    <title>Les Sisters</title>
+    <desc lang="fr">Saison:1 - Episode:48 - Pour convaincre les parents qu'il est absolument indispensable d'avoir un chien, les sisters organisent un faux cambriolage de leur propre maison.</desc>
+    <credits>
+      <director>Luc Vinciguerra</director>
+      <writer>Christophe Cazenove</writer>
+      <writer>William Maury</writer>
+    </credits>
+    <date>2017</date>
+    <category lang="fr">dessin-anime</category>
+    <length units="minutes">15</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/19/f7f2c37fa6e448ea8d542a1405978fb1.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">0.47.</episode-num>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215175500 +0100" channel="C892.api.telerama.fr" stop="20261215181900 +0100">
+    <title>Trolls : en avant la musique !</title>
+    <desc lang="fr">Saison:1 - Episode:24 - Lors de son spectacle de magie, Smidge est surprise par ses propres pouvoirs. DJ Suki tente d'impressionner sa nièce pendant la semaine des talents.</desc>
+    <credits>
+      <director>Naz Ghodrati-Azadi</director>
+      <director>Zesung Kang</director>
+      <director>Jim Mortensen</director>
+      <writer>John D'Arco</writer>
+      <writer>Julia Yorks</writer>
+      <writer>Lindsay Kerns</writer>
+      <writer>Gabe Delahaye</writer>
+      <writer>Aaron Ho</writer>
+      <writer>Garrett Frawley</writer>
+      <writer>Brian Turner</writer>
+    </credits>
+    <date>2018</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">24</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/03/25/3f6f2d1df2df4f9694b2930756a1f7bf.jpg" />
+    <country lang="fr">Etats-Unis</country>
+    <episode-num system="xmltv_ns">0.23.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215181900 +0100" channel="C892.api.telerama.fr" stop="20261215183000 +0100">
+    <title>C'est dans la boîte !</title>
+    <desc lang="fr">L'axolotl ne ressemble à aucun autre animal. A l'état sauvage, on ne le trouve que dans certains lacs du Mexique. Il est de moins en moins nombreux et doit être protégé.</desc>
+    <credits>
+      <presenter> Aurélie Martinez </presenter>
+    </credits>
+    <category lang="fr">emission-jeunesse</category>
+    <length units="minutes">11</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/02/26/08ce2bb15aef42fe968c4f4d2e182bf9.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215183000 +0100" channel="C892.api.telerama.fr" stop="20261215183900 +0100">
+    <title>Les Niouzz</title>
+    <desc lang="fr">Tous les jours de la semaine, Les Niouzz vous donnent rendez-vous pour faire le tour de l'info en 7 minutes, de manière dynamique et simplifiée.</desc>
+    <credits>
+      <presenter> Hélène Annet </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">9</length>
+    <icon src="https://focus.telerama.fr/952x634/2024/05/15/fe6e13e1285b495aa8865d97a4f872e2.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <premiere />
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215183900 +0100" channel="C892.api.telerama.fr" stop="20261215184600 +0100">
+    <title>Grizzy et les lemmings</title>
+    <desc lang="fr">Saison:4 - Episode:27 - Quand une noix de coco roule jusqu'aux pieds de Grizzy, il y voit une sorte de visage. L'ours décide de prendre soin d'elle comme un enfant avec sa poupée.</desc>
+    <credits>
+      <director>Camille Scarella</director>
+      <actor>Josselin Charier</actor>
+      <actor>Pierre-Alain de Garrigues</actor>
+      <writer>Josselin Charier</writer>
+      <writer>Victor-Emmanuel Moulin</writer>
+      <writer>Antoine Rodelet</writer>
+      <writer>Camille Scarella</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">7</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/11/c5c576963dcc4891b6ef78a2a8f3d337.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">3.26.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215184600 +0100" channel="C892.api.telerama.fr" stop="20261215185300 +0100">
+    <title>Grizzy et les lemmings</title>
+    <desc lang="fr">Saison:4 - Episode:28 - En pleine dispute avec les Lemmings pour le contrôle de la télévision, Grizzy trouve une idée astucieuse dans un livre médical. Il décide de simuler une grave blessure à la cheville pour se faire dorloter. Les Lemmings tombent dans le panneau et décident de le soigner pour bien vite s'en débarrasser.</desc>
+    <credits>
+      <director>Alexis de Jesus Costa</director>
+      <director>Timothée Mironneau</director>
+      <writer>Josselin Charier</writer>
+      <writer>Alexis de Jesus Costa</writer>
+      <writer>Victor-Emmanuel Moulin</writer>
+      <writer>Antoine Rodelet</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">7</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/05/11/386d3bceb51141a7ba45e2164db72d88.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">3.27.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215185300 +0100" channel="C892.api.telerama.fr" stop="20261215190100 +0100">
+    <title>Grizzy et les lemmings</title>
+    <desc lang="fr">Saison:4 - Episode:29 - Les Lemmings organisent une mini-fête foraine. Chaque attraction permet de gagner des tickets qui servent à récupérer les lots dans un distributeur automatique.</desc>
+    <credits>
+      <director>Camille Scarella</director>
+      <director>Victor-Emmanuel Moulin</director>
+      <writer>Antoine Rodelet</writer>
+      <writer>Josselin Charier</writer>
+    </credits>
+    <date>2024</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">8</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/07/03/9807b9c3913b4e1380cdaf7e97fb4ccc.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">3.28.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215190100 +0100" channel="C892.api.telerama.fr" stop="20261215192800 +0100">
+    <title>Une saison au zoo</title>
+    <desc lang="fr">Saison:13 - Episode:2 - C'est une grosse journée qui s'annonce au zoo de La flèche. Maoli, l'une des girafes, doit quitter le parc ce matin. Et c'est le cœur lourd que Geoffrey et Margaux s'occupent du chargement de la girafe. Un moment fort aussi pour tous les soigneurs du parc qui viennent leur prêter main forte et dire au revoir à la jeune femelle née au parc. Cet hiver, le bassin du complexe aquatique a fait peau neuve. Mais les otaries ont perdu leurs repères : il faut les entraîner.</desc>
+    <credits>
+      <director>Chrystel Rebours</director>
+      <director>Juliette Ronteix</director>
+    </credits>
+    <date>2021</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">27</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/24/1cb00d9c5f7545298a25b8a5be7d7151.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">12.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215192800 +0100" channel="C892.api.telerama.fr" stop="20261215195600 +0100">
+    <title>Une saison au zoo</title>
+    <desc lang="fr">Saison:13 - Episode:3 - Une journée chargée s'annonce au zoo. Les soigneurs s'occupent des différentes espèces : préparation de l'enclos et entraînement des éléphants, gestion délicate des lémuriens et macacos, pesée des ours polaires. La vétérinaire procède à l'implantation contraceptive d'un ocelot, profitant de l'occasion pour un bilan de santé complet. Pendant ce temps, les travaux sur la pampa compliquent la tâche, obligeant à déplacer les animaux vers des abris temporaires. Ces activités variées illustrent la complexité du travail quotidien dans un parc zoologique, entre soins, gestion et adaptations aux imprévus.</desc>
+    <credits>
+      <director>Chrystel Rebours</director>
+      <director>Juliette Ronteix</director>
+    </credits>
+    <date>2021</date>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">28</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/09/24/1cb00d9c5f7545298a25b8a5be7d7151.jpg" />
+    <country lang="fr">France</country>
+    <episode-num system="xmltv_ns">12.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215195600 +0100" channel="C892.api.telerama.fr" stop="20261215200000 +0100">
+    <title>Météo</title>
+    <desc lang="fr">Les prévisions par le service météo de la rtbf.</desc>
+    <category lang="fr">meteo</category>
+    <length units="minutes">4</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/11/19/7f23f0cb87d3406b892c9b06a80b2e4f.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <subtitles type="teletext">
+      <language>fr</language>
+    </subtitles>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215200000 +0100" channel="C892.api.telerama.fr" stop="20261215203400 +0100">
+    <title>JT 19h30 avec interprétation en langue des signes</title>
+    <desc lang="fr">Un gros plan est fait sur les événements clés, avec un tour complet de l'actualité locale, nationale et internationale à suivre au cours de cette édition du journal télévisé avec interprétation en langue des signes. Au programme, tous les sujets qui font la une de l'actualité sur des thèmes divers et variés tels que la politique, l'économie et la culture, ou encore le sport.</desc>
+    <category lang="fr">journal</category>
+    <length units="minutes">34</length>
+    <icon src="https://focus.telerama.fr/952x634/2021/08/17/924c6ba154795ad3e3b86b3ed368fe4be337e198.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215203400 +0100" channel="C892.api.telerama.fr" stop="20261215212200 +0100">
+    <title>Downton Abbey</title>
+    <desc lang="fr">Saison:6 - Episode:2 - Violet et Isobel campent sur leur position dans le débat concernant l'avenir de l'hôpital, et les échanges s'enveniment. Cora décide de s'impliquer dans cette discussion. Tom parti aux Etats-Unis, Mary reprend la gestion de la ferme et décide d'aller voir les cochons. Elle emmène les enfants avec elle, sans se douter de l'effet de cette visite sur la femme du métayer. Tandis qu'Edith doit composer avec un rédacteur en chef capricieux qui ne supporte pas d'avoir des comptes à rendre à une femme, madame Hugues préfèrerait célébrer son mariage ailleurs que sur son lieu de travail. Quant à Barrow, il cherche un nouveau poste...</desc>
+    <credits>
+      <director>Minkie Spiro</director>
+      <actor>Hugh Bonneville</actor>
+      <actor>Elizabeth McGovern</actor>
+      <actor>Michelle Dockery</actor>
+      <actor>Laura Carmichael</actor>
+      <actor>Maggie Smith</actor>
+      <actor>Jim Carter</actor>
+      <actor>Raquel Cassidy</actor>
+      <actor>Brendan Coyle</actor>
+      <actor>Kevin Doyle</actor>
+      <actor>Michael Fox</actor>
+      <actor>Joanne Froggatt</actor>
+      <actor>Rob James-Collier</actor>
+      <writer>Julian Fellowes</writer>
+    </credits>
+    <date>2016</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">48</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/06/18/4804e359d5684fae876072f3f658aa45.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">5.1.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215212200 +0100" channel="C892.api.telerama.fr" stop="20261215221100 +0100">
+    <title>Downton Abbey</title>
+    <desc lang="fr">Saison:6 - Episode:3 - A Londres, Edith a de nouveau maille à partir avec son rédacteur en chef, qui finit par claquer la porte alors que le prochain numéro doit partir chez l'imprimeur le soir-même. Par ailleurs, la jeune femme croise une ancienne connaissance. Les préparatifs du mariage de Carson et madame Hughes vont bon train : une fois le lieu des réjouissances arrêté, il faut encore trouver une robe pour la future mariée. Toujours en quête d'un nouveau poste, Barrow rend visite à un vieillard excentrique dont le domaine s'avère complètement en ruine. La polémique concernant l'avenir de l'hôpital local enfle...</desc>
+    <credits>
+      <director>Philip John</director>
+      <actor>Hugh Bonneville</actor>
+      <actor>Elizabeth McGovern</actor>
+      <actor>Michelle Dockery</actor>
+      <actor>Laura Carmichael</actor>
+      <actor>Maggie Smith</actor>
+      <actor>Jim Carter</actor>
+      <actor>Brendan Coyle</actor>
+      <actor>Raquel Cassidy</actor>
+      <actor>Kevin Doyle</actor>
+      <actor>Michael Fox</actor>
+      <actor>Joanne Froggatt</actor>
+      <actor>Rob James-Collier</actor>
+      <writer>Julian Fellowes</writer>
+    </credits>
+    <date>2016</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">49</length>
+    <icon src="https://focus.telerama.fr/952x634/2025/06/18/4804e359d5684fae876072f3f658aa45.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">5.2.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215221100 +0100" channel="C892.api.telerama.fr" stop="20261215225900 +0100">
+    <title>Downton Abbey</title>
+    <desc lang="fr">Saison:6 - Episode:4 - Violet invite lady Shackleton et compte sur elle pour la soutenir dans le vif débat qui l'oppose à Isobel quant au devenir de l'hôpital. Son amie arrive à Downton Abbey accompagnée par son neveu Henry, un fringant coureur automobile. Le sergent Willis demande à Phyllis Baxter de témoigner contre l'homme qui l'a incitée à voler un précédent employeur. Rosamund convie monsieur et madame Harding, qui oeuvrent pour l'éducation des jeunes femmes. La nouvelle venue est une ancienne femme de chambre de la famille. Quant à Daisy, elle craint de voir les Crawley revenir sur l'obtention de la ferme pour son beau-père...</desc>
+    <credits>
+      <director>Philip John</director>
+      <actor>Hugh Bonneville</actor>
+      <actor>Elizabeth McGovern</actor>
+      <actor>Michelle Dockery</actor>
+      <actor>Jim Carter</actor>
+      <actor>Brendan Coyle</actor>
+      <actor>Laura Carmichael</actor>
+      <actor>Maggie Smith</actor>
+      <actor>Raquel Cassidy</actor>
+      <actor>Kevin Doyle</actor>
+      <actor>Michael Fox</actor>
+      <actor>Joanne Froggatt</actor>
+      <actor>Matthew Goode</actor>
+      <writer>Julian Fellowes</writer>
+    </credits>
+    <date>2016</date>
+    <category lang="fr">serie</category>
+    <length units="minutes">48</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/12/09/80a00b0afdfa4d6f8c96a5c08fee8210.jpg" />
+    <country lang="fr">Grande-Bretagne</country>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+    <star-rating system="Telerama">
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261215225900 +0100" channel="C892.api.telerama.fr" stop="20261215235200 +0100">
+    <title>De Louxor à Paris : l'incroyable voyage de l'obélisque de la Concorde</title>
+    <desc lang="fr">En 1830, la France reçoit un cadeau exceptionnel : l'un des obélisques du temple de Louxor. Mais un obstacle de taille se dresse : comment acheminer jusqu'à Paris un monument vieux de plus de 3 000 ans, haut de 23 mètres et pesant 230 tonnes ? Extraire, transporter puis ériger cet immense monolithe au coeur de la capitale constitue un défi colossal, qui deviendra l'une des plus grandes prouesses d'ingénierie du XIXe siècle. Grâce à des reconstitutions exceptionnelles et à des documents conservés depuis près de deux siècles, ce documentaire fait revivre, étape par étape, cette incroyable odyssée, de Louxor jusqu'à la place de la Concorde.</desc>
+    <credits>
+      <director> Jean-Baptiste Erreca </director>
+      <writer> Alain Zenou </writer>
+    </credits>
+    <category lang="fr">documentaire</category>
+    <length units="minutes">53</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/06/20/f7206f84068843e587aec7433d02b23f.jpg" />
+    <country lang="fr">France</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+  <programme start="20261215235200 +0100" channel="C892.api.telerama.fr" stop="20261216002300 +0100">
+    <title>Hep taxi !</title>
+    <desc lang="fr">Aux côtés de Jérôme Colin, le groupe de pop rock français Feu! Chatterton, formé en 2011, revient sur les moments forts de sa carrière.</desc>
+    <credits>
+      <presenter> Laure Verheye </presenter>
+    </credits>
+    <category lang="fr">magazine</category>
+    <length units="minutes">31</length>
+    <icon src="https://focus.telerama.fr/952x634/2026/01/28/bd0c66f135d44bbc9508d155e47157ac.jpg" />
+    <country lang="fr">Belgique</country>
+    <video>
+      <quality>HDTV</quality>
+    </video>
+    <previously-shown />
+    <rating system="CSA">
+      <value>Tout public</value>
+    </rating>
+  </programme>
+</tv>
